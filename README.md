@@ -1,5 +1,7 @@
 # Quran Gate MCP server and open dataset
 
+[![quran-gate-mcp MCP server](https://glama.ai/mcp/servers/masaatchi1372/quran-gate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/masaatchi1372/quran-gate-mcp)
+
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants Quran reading
 plans and reference data: a khatam planner, surah and juz facts, Ramadan dates, and du'a
 and dhikr with their sources. The same data is published here as JSON under

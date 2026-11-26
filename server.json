@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.masaatchi1372/quran-gate-mcp",
+  "title": "Quran Gate",
+  "description": "Quran khatam planner, surah and juz facts, Ramadan dates and sourced duas. No Quran text.",
+  "repository": {
+    "url": "https://github.com/masaatchi1372/quran-gate-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://qurangate.app",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "quran-gate-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

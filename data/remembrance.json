@@ -1,0 +1,1623 @@
+{
+  "name": "Quran Gate open dataset",
+  "description": "Du'a and dhikr from the Quran Gate app library, each with its source and grade (Quran, sahih, hasan or a Companion report).",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Quran Gate (https://qurangate.app)",
+  "source": "https://github.com/masaatchi1372/quran-gate-mcp",
+  "generated": "2026-11-26",
+  "notes": [
+    "Only Quran, sahih and hasan sources (plus two clearly labelled Companion reports) are included.",
+    "Entries sourced from the Quran give the verse reference and a link, not the verse text or a translation.",
+    "Arabic text of hadith du'as is classical and public domain; transliterations, meanings and virtue summaries are Quran Gate's."
+  ],
+  "items": [
+    {
+      "id": "subhanallah-wa-bihamdihi",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "SubhanAllahi wa bihamdihi",
+        "ar": "سبحان الله وبحمده"
+      },
+      "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "transliteration": "Subḥānallāhi wa biḥamdih",
+      "meaning": {
+        "en": "Glory be to Allah, and praise be to Him.",
+        "ar": "أُنزِّه الله عن كل نقص، وأحمده على كل كمال ونعمة."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ said that whoever says it a hundred times in a day has his sins wiped away, even if they were like the foam of the sea.",
+        "ar": "أخبر النبي ﷺ أن من قالها في يومٍ مئة مرة حُطَّت خطاياه وإن كانت مثل زَبَد البحر."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 6405 · Sahih Muslim 2691",
+        "refAr": "صحيح البخاري 6405 ، صحيح مسلم 2691",
+        "grade": "sahih"
+      },
+      "repeat": [
+        100
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/subhanallah-wa-bihamdihi",
+        "ar": "https://qurangate.app/ar/dhikr/subhanallah-wa-bihamdihi"
+      }
+    },
+    {
+      "id": "tahlil-100",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "La ilaha illallah wahdahu…",
+        "ar": "لا إله إلا الله وحده…"
+      },
+      "arabic": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lā ilāha illallāhu waḥdahū lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr",
+      "meaning": {
+        "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
+        "ar": "لا معبود بحقٍّ إلا الله وحده لا شريك له، له المُلك كله وله الحمد كله، وهو على كل شيء قدير."
+      },
+      "virtue": {
+        "en": "Said a hundred times in a day, it equals freeing ten slaves. A hundred good deeds are written, a hundred sins erased, and it is a protection from Shaytan for that day until evening.",
+        "ar": "من قالها في يومٍ مئة مرة كانت له عِدل عشر رقاب، وكُتبت له مئة حسنة، ومُحيت عنه مئة سيئة، وكانت له حِرزًا من الشيطان يومه ذلك حتى يُمسي."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 3293 · Sahih Muslim 2691",
+        "refAr": "صحيح البخاري 3293 ، صحيح مسلم 2691",
+        "grade": "sahih"
+      },
+      "repeat": [
+        100
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/la-ilaha-illallah-wahdahu-la-sharika-lah",
+        "ar": "https://qurangate.app/ar/dhikr/la-ilaha-illallah-wahdahu-la-sharika-lah"
+      }
+    },
+    {
+      "id": "istighfar-100",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Astaghfirullah wa atubu ilayh",
+        "ar": "أستغفر الله وأتوب إليه"
+      },
+      "arabic": "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ",
+      "transliteration": "Astaghfirullāha wa atūbu ilayh",
+      "meaning": {
+        "en": "I seek Allah’s forgiveness and I turn back to Him.",
+        "ar": "أطلب من الله أن يستر ذنبي ويعفو عنه، وأرجع إليه تائبًا."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ, who was already forgiven, said: “O people, repent to Allah, for I repent to Him a hundred times a day.”",
+        "ar": "قال النبي ﷺ وهو المغفور له: «يا أيها الناس توبوا إلى الله، فإني أتوب إليه في اليوم مئة مرة»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2702 · Sahih al-Bukhari 6307",
+        "refAr": "صحيح مسلم 2702 ، صحيح البخاري 6307",
+        "grade": "sahih"
+      },
+      "repeat": [
+        100
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/astaghfirullah",
+        "ar": "https://qurangate.app/ar/dhikr/astaghfirullah"
+      }
+    },
+    {
+      "id": "tasbih-fatimah",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Tasbih of Fatimah",
+        "ar": "تسبيح فاطمة"
+      },
+      "arabic": "سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ",
+      "transliteration": "SubḥānAllāh ×33 · Alḥamdulillāh ×33 · Allāhu akbar ×34",
+      "meaning": {
+        "en": "Glory be to Allah (33), all praise is for Allah (33), Allah is the Greatest (34).",
+        "ar": "تنزيه الله ٣٣ مرة، وحمده ٣٣ مرة، وتكبيره ٣٤ مرة."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ taught it to Fatimah and Ali for bedtime and said it is better for them than a servant.",
+        "ar": "علّمه النبي ﷺ فاطمة وعليًّا رضي الله عنهما عند النوم، وقال إنه خيرٌ لهما من خادم."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 3705 · Sahih Muslim 2727",
+        "refAr": "صحيح البخاري 3705 ، صحيح مسلم 2727",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33,
+        33,
+        34
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/tasbih-fatimah",
+        "ar": "https://qurangate.app/ar/dhikr/tasbih-fatimah"
+      }
+    },
+    {
+      "id": "two-light-words",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Two words heavy on the Scale",
+        "ar": "كلمتان ثقيلتان في الميزان"
+      },
+      "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، سُبْحَانَ اللهِ الْعَظِيمِ",
+      "transliteration": "Subḥānallāhi wa biḥamdih, subḥānallāhil-'aẓīm",
+      "meaning": {
+        "en": "Glory and praise be to Allah. Glory be to Allah, the Magnificent.",
+        "ar": "تنزيه الله مع حمده، وتنزيه الله العظيم."
+      },
+      "virtue": {
+        "en": "“Two words that are light on the tongue, heavy on the Scale, and beloved to the Most Merciful.”",
+        "ar": "«كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 6682 · Sahih Muslim 2694",
+        "refAr": "صحيح البخاري 6682 ، صحيح مسلم 2694",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/two-words-heavy-on-the-scale",
+        "ar": "https://qurangate.app/ar/dhikr/two-words-heavy-on-the-scale"
+      }
+    },
+    {
+      "id": "juwayriyah",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "The words of Juwayriyah",
+        "ar": "كلمات جويرية"
+      },
+      "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+      "transliteration": "Subḥānallāhi wa biḥamdih, 'adada khalqih, wa riḍā nafsih, wa zinata 'arshih, wa midāda kalimātih",
+      "meaning": {
+        "en": "Glory and praise be to Allah: as many times as the number of His creation, as much as pleases Him, as heavy as His Throne, and as vast as the ink of His words.",
+        "ar": "أُسبّح الله وأحمده عددَ مخلوقاته، وبقدر ما يرضيه، وبوزن عرشه، وبقدر مِداد كلماته التي لا تنفد."
+      },
+      "virtue": {
+        "en": "Said three times, these words outweighed a whole morning of remembrance.",
+        "ar": "هذه الكلمات ثلاث مرات رجحت بذِكر صباحٍ كامل."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2726",
+        "refAr": "صحيح مسلم 2726",
+        "grade": "sahih"
+      },
+      "repeat": [
+        3
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "hawqala",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "La hawla wa la quwwata illa billah",
+        "ar": "لا حول ولا قوة إلا بالله"
+      },
+      "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+      "transliteration": "Lā ḥawla wa lā quwwata illā billāh",
+      "meaning": {
+        "en": "There is no power and no strength except through Allah.",
+        "ar": "لا تحوُّل من حال إلى حال، ولا قدرة على شيء، إلا بعون الله."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ called it “a treasure from the treasures of Paradise.”",
+        "ar": "وصفها النبي ﷺ بأنها «كنزٌ من كنوز الجنة»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 4205 · Sahih Muslim 2704",
+        "refAr": "صحيح البخاري 4205 ، صحيح مسلم 2704",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/la-hawla-wala-quwwata-illa-billah",
+        "ar": "https://qurangate.app/ar/dhikr/la-hawla-wala-quwwata-illa-billah"
+      }
+    },
+    {
+      "id": "salawat-10",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Salawat on the Prophet ﷺ",
+        "ar": "الصلاة على النبي ﷺ"
+      },
+      "arabic": "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ",
+      "transliteration": "Allāhumma ṣalli 'alā Muḥammadin wa 'alā āli Muḥammad",
+      "meaning": {
+        "en": "O Allah, send Your blessings upon Muhammad and upon the family of Muhammad.",
+        "ar": "اللهم أثنِ على نبيك محمد ﷺ وأهله، وارفع ذكرهم."
+      },
+      "virtue": {
+        "en": "“Whoever sends one blessing upon me, Allah sends ten blessings upon him.”",
+        "ar": "«من صلّى عليّ واحدة صلّى الله عليه بها عشرًا»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 408",
+        "refAr": "صحيح مسلم 408",
+        "grade": "sahih"
+      },
+      "repeat": [
+        10
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "subhanallah-100",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "SubhanAllah",
+        "ar": "سبحان الله"
+      },
+      "arabic": "سُبْحَانَ اللهِ",
+      "transliteration": "SubḥānAllāh",
+      "meaning": {
+        "en": "Glory be to Allah, far above any flaw.",
+        "ar": "تنزيه الله عن كل نقص وعيب."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ asked: “Can any of you not earn a thousand good deeds a day?” He explained: glorify Allah a hundred times, and a thousand good deeds are written for you, or a thousand sins are removed.",
+        "ar": "قال النبي ﷺ: «أيعجز أحدكم أن يكسب كل يوم ألف حسنة؟» ثم بيّن أن من سبّح مئة تسبيحة كُتبت له ألف حسنة أو حُطّت عنه ألف خطيئة."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2698",
+        "refAr": "صحيح مسلم 2698",
+        "grade": "sahih"
+      },
+      "repeat": [
+        100
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "dhun-nun",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "The call of Yunus",
+        "ar": "دعوة ذي النون"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "The Prophet ﷺ said that no Muslim calls upon his Lord with these words for anything except that Allah answers him.",
+        "ar": "أخبر النبي ﷺ أنه لم يَدْعُ بها رجلٌ مسلم في شيءٍ قطّ إلا استجاب الله له."
+      },
+      "isQuranVerse": true,
+      "quranRef": "21:87",
+      "source": {
+        "ref": "Qur'an 21:87 · Jami' at-Tirmidhi 3505",
+        "refAr": "القرآن 21:87 ، جامع الترمذي 3505",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dua/dua-of-yunus",
+        "ar": "https://qurangate.app/ar/dua/dua-of-yunus"
+      }
+    },
+    {
+      "id": "alhamdulillah",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Alhamdulillah",
+        "ar": "الحمد لله"
+      },
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Alḥamdulillāh",
+      "meaning": {
+        "en": "All praise and thanks belong to Allah.",
+        "ar": "كل الثناء والشكر لله وحده."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ said: “Alhamdulillah fills the Scale.”",
+        "ar": "قال النبي ﷺ: «والحمد لله تملأ الميزان»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 223",
+        "refAr": "صحيح مسلم 223",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "hasbunallah",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Hasbunallahu wa ni‘mal-wakil",
+        "ar": "حسبنا الله ونعم الوكيل"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Ibn Abbas said: Ibrahim said it when he was thrown into the fire, and Muhammad ﷺ said it when people warned that armies had gathered against him.",
+        "ar": "قال ابن عباس رضي الله عنهما: قالها إبراهيم عليه السلام حين أُلقي في النار، وقالها محمد ﷺ حين قيل له إن الناس قد جمعوا لكم."
+      },
+      "isQuranVerse": true,
+      "quranRef": "3:173",
+      "source": {
+        "ref": "Qur'an 3:173 · Sahih al-Bukhari 4563",
+        "refAr": "القرآن 3:173 ، صحيح البخاري 4563",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr/hasbunallahu-wa-nimal-wakil",
+        "ar": "https://qurangate.app/ar/dhikr/hasbunallahu-wa-nimal-wakil"
+      }
+    },
+    {
+      "id": "four-beloved-words",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "The four most beloved words",
+        "ar": "أحب الكلام إلى الله"
+      },
+      "arabic": "سُبْحَانَ اللهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَٰهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ",
+      "transliteration": "SubḥānAllāh, walḥamdulillāh, wa lā ilāha illallāh, wallāhu akbar",
+      "meaning": {
+        "en": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest.",
+        "ar": "تنزيه الله، وحمده، وتوحيده، وتكبيره."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ said these are the most beloved words to Allah, and that saying them is dearer to him than everything the sun rises over.",
+        "ar": "أخبر النبي ﷺ أنها أحب الكلام إلى الله، وأن قولها أحب إليه مما طلعت عليه الشمس."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2137 · Sahih Muslim 2695",
+        "refAr": "صحيح مسلم 2137 ، صحيح مسلم 2695",
+        "grade": "sahih"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "allahu-akbar-kabira",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Allahu akbaru kabira",
+        "ar": "الله أكبر كبيرًا"
+      },
+      "arabic": "اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللهِ بُكْرَةً وَأَصِيلًا",
+      "transliteration": "Allāhu akbaru kabīrā, walḥamdu lillāhi kathīrā, wa subḥānallāhi bukratan wa aṣīlā",
+      "meaning": {
+        "en": "Allah is the Greatest, truly great. Much praise is for Allah. Glory be to Allah, morning and evening.",
+        "ar": "الله أكبر تكبيرًا عظيمًا، والحمد لله حمدًا كثيرًا، وسبحان الله أول النهار وآخره."
+      },
+      "virtue": {
+        "en": "When a man said these words in prayer, the Prophet ﷺ said: “I marvelled at them. The gates of the heavens were opened for them.”",
+        "ar": "لما قالها رجل في الصلاة قال النبي ﷺ: «عجبتُ لها، فُتحت لها أبواب السماء»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 601",
+        "refAr": "صحيح مسلم 601",
+        "grade": "sahih"
+      },
+      "repeat": [
+        10
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "hamdan-kathiran",
+      "kind": "dhikr",
+      "group": "daily",
+      "title": {
+        "en": "Hamdan kathiran tayyiban",
+        "ar": "حمدًا كثيرًا طيبًا"
+      },
+      "arabic": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+      "transliteration": "Alḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīh",
+      "meaning": {
+        "en": "Praise be to Allah: abundant, pure and blessed praise.",
+        "ar": "الحمد لله حمدًا كثيرًا، خالصًا طيبًا، فيه البركة."
+      },
+      "virtue": {
+        "en": "A man said this in prayer and the Prophet ﷺ said he saw more than thirty angels racing to be the first to write it down.",
+        "ar": "قالها رجل في الصلاة، فأخبر النبي ﷺ أنه رأى بضعةً وثلاثين ملَكًا يبتدرونها أيّهم يكتبها أول."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 799",
+        "refAr": "صحيح البخاري 799",
+        "grade": "sahih"
+      },
+      "repeat": [
+        10
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "rabbana-atina",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Good in this world and the next",
+        "ar": "حسنة الدنيا والآخرة"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Anas said this was the dua the Prophet ﷺ made most often.",
+        "ar": "قال أنس رضي الله عنه: كان أكثر دعاء النبي ﷺ هذا الدعاء."
+      },
+      "isQuranVerse": true,
+      "quranRef": "2:201",
+      "source": {
+        "ref": "Qur'an 2:201 · Sahih al-Bukhari 6389",
+        "refAr": "القرآن 2:201 ، صحيح البخاري 6389",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/rabbana-atina",
+        "ar": "https://qurangate.app/ar/dua/rabbana-atina"
+      }
+    },
+    {
+      "id": "sayyid-al-istighfar",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The master of seeking forgiveness",
+        "ar": "سيد الاستغفار"
+      },
+      "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "transliteration": "Allāhumma anta rabbī lā ilāha illā ant, khalaqtanī wa ana 'abduk, wa ana 'alā 'ahdika wa wa'dika mastaṭa't, a'ūdhu bika min sharri mā ṣana't, abū'u laka bini'matika 'alayy, wa abū'u laka bidhanbī, faghfir lī, fa innahū lā yaghfirudh-dhunūba illā ant",
+      "meaning": {
+        "en": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant. I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I admit Your blessings upon me, and I admit my sin. So forgive me, for none forgives sins but You.",
+        "ar": "اعتراف كامل بربوبية الله وبنعمه، وإقرار بالتقصير، وطلب المغفرة ممن لا يغفر الذنوب سواه."
+      },
+      "virtue": {
+        "en": "Whoever says it in the day with firm faith and dies before evening is among the people of Paradise, and whoever says it at night with firm faith and dies before morning is among the people of Paradise.",
+        "ar": "من قاله من النهار موقنًا به فمات من يومه قبل أن يُمسي فهو من أهل الجنة، ومن قاله من الليل موقنًا به فمات قبل أن يُصبح فهو من أهل الجنة."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 6306",
+        "refAr": "صحيح البخاري 6306",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/sayyidul-istighfar",
+        "ar": "https://qurangate.app/ar/dua/sayyidul-istighfar"
+      }
+    },
+    {
+      "id": "musa-faqir",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Musa at Madyan",
+        "ar": "دعاء موسى في مدين"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah answered it right away: food, shelter, work, a family and a safe home all followed.",
+        "ar": "استجاب الله له في الحال، فجاءه الطعام والمأوى والعمل والزوجة والأمان."
+      },
+      "isQuranVerse": true,
+      "quranRef": "28:24",
+      "source": {
+        "ref": "Qur'an 28:24",
+        "refAr": "القرآن 28:24",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qasas#ayah-24",
+        "ar": "https://qurangate.app/ar/surah/al-qasas#ayah-24"
+      }
+    },
+    {
+      "id": "musa-sharh-sadr",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Expand my chest",
+        "ar": "رب اشرح لي صدري"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah replied to Musa at once: “You have been granted your request, O Musa.” (20:36)",
+        "ar": "أجابه الله فورًا: ﴿قَدْ أُوتِيتَ سُؤْلَكَ يَا مُوسَىٰ﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "20:25–28",
+      "source": {
+        "ref": "Qur'an 20:25–28",
+        "refAr": "القرآن 20:25–28",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/taha#ayah-25",
+        "ar": "https://qurangate.app/ar/surah/taha#ayah-25"
+      }
+    },
+    {
+      "id": "ayyub",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Ayyub",
+        "ar": "دعاء أيوب"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "“So We answered him and removed his harm, and gave him back his family and as many more with them, as mercy from Us.” (21:84)",
+        "ar": "﴿فَاسْتَجَبْنَا لَهُ فَكَشَفْنَا مَا بِهِ مِن ضُرٍّ ۖ وَآتَيْنَاهُ أَهْلَهُ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "21:83–84",
+      "source": {
+        "ref": "Qur'an 21:83–84",
+        "refAr": "القرآن 21:83–84",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-anbiya#ayah-83",
+        "ar": "https://qurangate.app/ar/surah/al-anbiya#ayah-83"
+      }
+    },
+    {
+      "id": "adam-repentance",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Adam",
+        "ar": "دعاء آدم"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "The first repentance in human history. Allah accepted it: “Then Adam received words from his Lord, and He accepted his repentance.” (2:37)",
+        "ar": "أول توبة في تاريخ البشر، وقد قبلها الله: ﴿فَتَلَقَّىٰ آدَمُ مِن رَّبِّهِ كَلِمَاتٍ فَتَابَ عَلَيْهِ﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "7:23",
+      "source": {
+        "ref": "Qur'an 7:23",
+        "refAr": "القرآن 7:23",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-araf#ayah-23",
+        "ar": "https://qurangate.app/ar/surah/al-araf#ayah-23"
+      }
+    },
+    {
+      "id": "ibrahim-salah",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Make me steadfast in prayer",
+        "ar": "رب اجعلني مقيم الصلاة"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "A dua of Ibrahim, the friend of Allah, asking for the most important thing for himself and his children.",
+        "ar": "دعاء خليل الله إبراهيم عليه السلام، سأل فيه أهمّ شيء لنفسه ولذريته."
+      },
+      "isQuranVerse": true,
+      "quranRef": "14:40",
+      "source": {
+        "ref": "Qur'an 14:40",
+        "refAr": "القرآن 14:40",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ibrahim#ayah-40",
+        "ar": "https://qurangate.app/ar/surah/ibrahim#ayah-40"
+      }
+    },
+    {
+      "id": "zakariyya",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Zakariyya",
+        "ar": "دعاء زكريا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah answered him and gave him Yahya, though he was very old and his wife was barren. (21:90)",
+        "ar": "استجاب الله له فوهب له يحيى، مع كِبَر سنّه وعُقم امرأته."
+      },
+      "isQuranVerse": true,
+      "quranRef": "21:89–90",
+      "source": {
+        "ref": "Qur'an 21:89–90",
+        "refAr": "القرآن 21:89–90",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-anbiya#ayah-89",
+        "ar": "https://qurangate.app/ar/surah/al-anbiya#ayah-89"
+      }
+    },
+    {
+      "id": "sulayman-shukr",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Sulayman",
+        "ar": "دعاء سليمان"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Sulayman had a kingdom no one after him would have, yet his response to blessings was gratitude and humility.",
+        "ar": "أوتي سليمان مُلكًا لا ينبغي لأحد من بعده، ومع ذلك كان جوابه على النعمة الشكر والتواضع."
+      },
+      "isQuranVerse": true,
+      "quranRef": "27:19",
+      "source": {
+        "ref": "Qur'an 27:19",
+        "refAr": "القرآن 27:19",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-naml#ayah-19",
+        "ar": "https://qurangate.app/ar/surah/an-naml#ayah-19"
+      }
+    },
+    {
+      "id": "parents-mercy",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Mercy for parents",
+        "ar": "الدعاء للوالدين"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah Himself taught us these words, right after commanding kindness to parents.",
+        "ar": "علّمنا الله هذه الكلمات بنفسه، بعد أن أمر بالإحسان إلى الوالدين."
+      },
+      "isQuranVerse": true,
+      "quranRef": "17:24",
+      "source": {
+        "ref": "Qur'an 17:24",
+        "refAr": "القرآن 17:24",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/dua-for-parents",
+        "ar": "https://qurangate.app/ar/dua/dua-for-parents"
+      }
+    },
+    {
+      "id": "zidni-ilma",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Increase me in knowledge",
+        "ar": "رب زدني علمًا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "The only thing Allah told His Prophet ﷺ to ask for more of.",
+        "ar": "الشيء الوحيد الذي أمر الله نبيّه ﷺ أن يطلب منه الزيادة."
+      },
+      "isQuranVerse": true,
+      "quranRef": "20:114",
+      "source": {
+        "ref": "Qur'an 20:114",
+        "refAr": "القرآن 20:114",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/dua-for-knowledge",
+        "ar": "https://qurangate.app/ar/dua/dua-for-knowledge"
+      }
+    },
+    {
+      "id": "la-tuzigh",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Keep our hearts firm",
+        "ar": "لا تزغ قلوبنا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "The dua of “those firmly grounded in knowledge”: the more they knew, the more they feared losing guidance.",
+        "ar": "دعاء ﴿الرَّاسِخُونَ فِي الْعِلْمِ﴾؛ كلما ازدادوا علمًا ازدادوا خوفًا على هدايتهم."
+      },
+      "isQuranVerse": true,
+      "quranRef": "3:8",
+      "source": {
+        "ref": "Qur'an 3:8",
+        "refAr": "القرآن 3:8",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-imran#ayah-8",
+        "ar": "https://qurangate.app/ar/surah/al-imran#ayah-8"
+      }
+    },
+    {
+      "id": "qurrata-ayun",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Coolness of our eyes",
+        "ar": "قرة أعين"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "One of the duas of “the servants of the Most Merciful” described at the end of Surah al-Furqan.",
+        "ar": "من دعاء ﴿عِبَادُ الرَّحْمَٰنِ﴾ الذين وصفهم الله في آخر سورة الفرقان."
+      },
+      "isQuranVerse": true,
+      "quranRef": "25:74",
+      "source": {
+        "ref": "Qur'an 25:74",
+        "refAr": "القرآن 25:74",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-furqan#ayah-74",
+        "ar": "https://qurangate.app/ar/surah/al-furqan#ayah-74"
+      }
+    },
+    {
+      "id": "muqallib-al-qulub",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Turner of hearts",
+        "ar": "يا مقلب القلوب"
+      },
+      "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ",
+      "transliteration": "Yā muqallibal-qulūb, thabbit qalbī 'alā dīnik",
+      "meaning": {
+        "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+        "ar": "يا من يقلّب القلوب، ثبّت قلبي على دينك."
+      },
+      "virtue": {
+        "en": "Anas said the Prophet ﷺ said this often. When asked why, he explained that every heart is between two of the fingers of the Most Merciful, and He turns it as He wills.",
+        "ar": "قال أنس رضي الله عنه: كان النبي ﷺ يُكثر أن يقول ذلك، فلما سُئل بيّن أن القلوب بين إصبعين من أصابع الرحمن يقلّبها كيف يشاء."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Jami' at-Tirmidhi 2140",
+        "refAr": "جامع الترمذي 2140",
+        "grade": "hasan"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "muadh-help",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua taught to Mu‘adh",
+        "ar": "وصية معاذ"
+      },
+      "arabic": "اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+      "transliteration": "Allāhumma a'innī 'alā dhikrika wa shukrika wa ḥusni 'ibādatik",
+      "meaning": {
+        "en": "O Allah, help me to remember You, to thank You, and to worship You well.",
+        "ar": "اللهم أعنّي على ذكرك وشكرك وإحسان عبادتك."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ advised Mu‘adh not to leave it at the end of every prayer.",
+        "ar": "أوصى النبي ﷺ معاذًا ألّا يدعه دبر كل صلاة."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sunan Abi Dawud 1522",
+        "refAr": "سنن أبي داود 1522",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "afiyah",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Ask for well-being",
+        "ar": "سؤال العافية"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "transliteration": "Allāhumma innī as'alukal-'āfiyata fid-dunyā wal-ākhirah",
+      "meaning": {
+        "en": "O Allah, I ask You for well-being in this world and the Hereafter.",
+        "ar": "اللهم إني أسألك السلامة من كل شرّ وبلاء في الدنيا والآخرة."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ told his uncle al-Abbas, more than once, that this was the thing to ask Allah for.",
+        "ar": "أرشد النبي ﷺ عمّه العباس أكثر من مرة إلى سؤال الله العافية."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Jami' at-Tirmidhi 3514",
+        "refAr": "جامع الترمذي 3514",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "worry-and-grief",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Refuge from worry and grief",
+        "ar": "الاستعاذة من الهم والحزن"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+      "transliteration": "Allāhumma innī a'ūdhu bika minal-hammi wal-ḥazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa ḍala'id-dayn, wa ghalabatir-rijāl",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from worry and grief, from weakness and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by others.",
+        "ar": "اللهم إني أحتمي بك من القلق على المستقبل والحزن على الماضي، ومن العجز والكسل، والبخل والجبن، وثقل الدَّين، وقهر الناس."
+      },
+      "virtue": {
+        "en": "Anas, who served the Prophet ﷺ for years, said he often heard him say this.",
+        "ar": "قال أنس رضي الله عنه وقد خدم النبي ﷺ سنين: كنت أسمعه كثيرًا يقول هذا."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih al-Bukhari 6369",
+        "refAr": "صحيح البخاري 6369",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/dua-for-anxiety",
+        "ar": "https://qurangate.app/ar/dua/dua-for-anxiety"
+      }
+    },
+    {
+      "id": "huda-tuqa",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Guidance and contentment",
+        "ar": "الهدى والتقى"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَىٰ وَالتُّقَىٰ وَالْعَفَافَ وَالْغِنَىٰ",
+      "transliteration": "Allāhumma innī as'alukal-hudā wat-tuqā wal-'afāfa wal-ghinā",
+      "meaning": {
+        "en": "O Allah, I ask You for guidance, piety, chastity and self-sufficiency.",
+        "ar": "اللهم إني أسألك الهداية، والتقوى، والعفة، والغنى عن الناس."
+      },
+      "virtue": {
+        "en": "A comprehensive dua the Prophet ﷺ used to make.",
+        "ar": "من جوامع دعاء النبي ﷺ الذي كان يدعو به."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2721",
+        "refAr": "صحيح مسلم 2721",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "ibrahim-forgive-parents",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Forgive me and my parents",
+        "ar": "اغفر لي ولوالدي"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Ibrahim included all believers in his dua, so every believer since then, including you, is in it.",
+        "ar": "جمع إبراهيم المؤمنين كلهم في دعائه، فكل مؤمن بعده، وأنت منهم، داخلٌ فيه."
+      },
+      "isQuranVerse": true,
+      "quranRef": "14:41",
+      "source": {
+        "ref": "Qur'an 14:41",
+        "refAr": "القرآن 14:41",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ibrahim#ayah-41",
+        "ar": "https://qurangate.app/ar/surah/ibrahim#ayah-41"
+      }
+    },
+    {
+      "id": "tawakkul",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Upon You we rely",
+        "ar": "عليك توكلنا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "The dua of Ibrahim and those with him, whom Allah calls “an excellent example” for us.",
+        "ar": "دعاء إبراهيم والذين معه، الذين جعلهم الله لنا ﴿أُسْوَةٌ حَسَنَةٌ﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "60:4",
+      "source": {
+        "ref": "Qur'an 60:4",
+        "refAr": "القرآن 60:4",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-mumtahanah#ayah-4",
+        "ar": "https://qurangate.app/ar/surah/al-mumtahanah#ayah-4"
+      }
+    },
+    {
+      "id": "ilm-nafi",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Beneficial knowledge",
+        "ar": "العلم النافع"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "transliteration": "Allāhumma innī as'aluka 'ilman nāfi'ā, wa rizqan ṭayyibā, wa 'amalan mutaqabbalā",
+      "meaning": {
+        "en": "O Allah, I ask You for beneficial knowledge, good provision and deeds that are accepted.",
+        "ar": "اللهم إني أسألك علمًا ينفعني، ورزقًا حلالًا طيبًا، وعملًا تقبله مني."
+      },
+      "virtue": {
+        "en": "Umm Salamah reported that the Prophet ﷺ said this after the Fajr prayer.",
+        "ar": "روت أم سلمة رضي الله عنها أن النبي ﷺ كان يقوله بعد صلاة الصبح."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sunan Ibn Majah 925",
+        "refAr": "سنن ابن ماجه 925",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "taqabbal-minna",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Accept it from us",
+        "ar": "ربنا تقبل منا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Said by Ibrahim and Ismail while building the Ka‘bah: the greatest deed, and still they asked for acceptance.",
+        "ar": "قالها إبراهيم وإسماعيل وهما يبنيان الكعبة؛ أعظم عمل، ومع ذلك سألا القبول."
+      },
+      "isQuranVerse": true,
+      "quranRef": "2:127",
+      "source": {
+        "ref": "Qur'an 2:127",
+        "refAr": "القرآن 2:127",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-baqarah#ayah-127",
+        "ar": "https://qurangate.app/ar/surah/al-baqarah#ayah-127"
+      }
+    },
+    {
+      "id": "cave-rashad",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of the youths of the cave",
+        "ar": "دعاء أصحاب الكهف"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah answered by sheltering them for over three centuries and making them a sign for all people.",
+        "ar": "استجاب الله لهم فآواهم أكثر من ثلاثة قرون، وجعلهم آية للناس."
+      },
+      "isQuranVerse": true,
+      "quranRef": "18:10",
+      "source": {
+        "ref": "Qur'an 18:10",
+        "refAr": "القرآن 18:10",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-kahf#ayah-10",
+        "ar": "https://qurangate.app/ar/surah/al-kahf#ayah-10"
+      }
+    },
+    {
+      "id": "la-tuakhidhna",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Do not take us to task",
+        "ar": "لا تؤاخذنا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "When the believers made this dua, Allah said: “I have done so.”",
+        "ar": "لما دعا المؤمنون بهذا الدعاء قال الله: «قد فعلتُ»."
+      },
+      "isQuranVerse": true,
+      "quranRef": "2:286",
+      "source": {
+        "ref": "Qur'an 2:286 · Sahih Muslim 126",
+        "refAr": "القرآن 2:286 ، صحيح مسلم 126",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-baqarah#ayah-286",
+        "ar": "https://qurangate.app/ar/surah/al-baqarah#ayah-286"
+      }
+    },
+    {
+      "id": "ya-hayyu-ya-qayyum",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "O Ever-Living, O Sustainer",
+        "ar": "يا حي يا قيوم"
+      },
+      "arabic": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَىٰ نَفْسِي طَرْفَةَ عَيْنٍ",
+      "transliteration": "Yā Ḥayyu yā Qayyūm, biraḥmatika astaghīth, aṣliḥ lī sha'nī kullah, wa lā takilnī ilā nafsī ṭarfata 'ayn",
+      "meaning": {
+        "en": "O Ever-Living, O Sustainer of all, by Your mercy I seek help. Set right all my affairs, and do not leave me to myself even for the blink of an eye.",
+        "ar": "يا حي يا قيوم، برحمتك أستغيث، أصلح لي أموري كلها، ولا تتركني لنفسي ولو لحظة."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ taught it to his daughter Fatimah to say morning and evening.",
+        "ar": "علّمه النبي ﷺ ابنته فاطمة رضي الله عنها لتقوله صباحًا ومساءً."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "an-Nasa'i, as-Sunan al-Kubra · al-Hakim",
+        "refAr": "النسائي، السنن الكبرى ، الحاكم",
+        "grade": "hasan"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/ya-hayyu-ya-qayyum",
+        "ar": "https://qurangate.app/ar/dua/ya-hayyu-ya-qayyum"
+      }
+    },
+    {
+      "id": "asiya-house",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "The dua of Asiya",
+        "ar": "دعاء آسية"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Allah gives her as an example for all believers (66:11). The Prophet ﷺ named her among the most complete of women.",
+        "ar": "ضربها الله مثلًا للذين آمنوا، وذكرها النبي ﷺ من الكُمَّل من النساء."
+      },
+      "isQuranVerse": true,
+      "quranRef": "66:11",
+      "source": {
+        "ref": "Qur'an 66:11 · Sahih al-Bukhari 3411",
+        "refAr": "القرآن 66:11 ، صحيح البخاري 3411",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tahrim#ayah-11",
+        "ar": "https://qurangate.app/ar/surah/at-tahrim#ayah-11"
+      }
+    },
+    {
+      "id": "comprehensive-five",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Five things in one dua",
+        "ar": "دعاء جامع"
+      },
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي",
+      "transliteration": "Allāhummagh-fir lī, warḥamnī, wahdinī, wa 'āfinī, warzuqnī",
+      "meaning": {
+        "en": "O Allah, forgive me, have mercy on me, guide me, give me well-being and provide for me.",
+        "ar": "اللهم اغفر لي، وارحمني، واهدني، وعافني، وارزقني."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ taught it to new Muslims and said these words gather for you the good of this world and the next.",
+        "ar": "كان النبي ﷺ يعلّمه من أسلم، وأخبر أن هؤلاء الكلمات تجمع لك دنياك وآخرتك."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2697",
+        "refAr": "صحيح مسلم 2697",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "hukm-salihin",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Join me with the righteous",
+        "ar": "ألحقني بالصالحين"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "A dua of Ibrahim. Even the friend of Allah asked to be counted among the righteous.",
+        "ar": "من دعاء إبراهيم عليه السلام؛ حتى خليل الله سأل أن يُلحق بالصالحين."
+      },
+      "isQuranVerse": true,
+      "quranRef": "26:83",
+      "source": {
+        "ref": "Qur'an 26:83",
+        "refAr": "القرآن 26:83",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ash-shuara#ayah-83",
+        "ar": "https://qurangate.app/ar/surah/ash-shuara#ayah-83"
+      }
+    },
+    {
+      "id": "musa-zalamtu",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "I have wronged myself",
+        "ar": "رب إني ظلمت نفسي"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "“So He forgave him. He is the Forgiving, the Merciful.” (28:16)",
+        "ar": "﴿فَغَفَرَ لَهُ ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "28:16",
+      "source": {
+        "ref": "Qur'an 28:16",
+        "refAr": "القرآن 28:16",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/dua-for-forgiveness-musa",
+        "ar": "https://qurangate.app/ar/dua/dua-for-forgiveness-musa"
+      }
+    },
+    {
+      "id": "sabr-talut",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Pour patience upon us",
+        "ar": "ربنا أفرغ علينا صبرًا"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "“So they defeated them by Allah’s permission, and Dawud killed Jalut.” (2:251)",
+        "ar": "﴿فَهَزَمُوهُم بِإِذْنِ اللَّهِ وَقَتَلَ دَاوُودُ جَالُوتَ﴾."
+      },
+      "isQuranVerse": true,
+      "quranRef": "2:250",
+      "source": {
+        "ref": "Qur'an 2:250",
+        "refAr": "القرآن 2:250",
+        "grade": "quran"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-baqarah#ayah-250",
+        "ar": "https://qurangate.app/ar/surah/al-baqarah#ayah-250"
+      }
+    },
+    {
+      "id": "keep-blessings",
+      "kind": "dua",
+      "group": "daily",
+      "title": {
+        "en": "Protect my blessings",
+        "ar": "الاستعاذة من زوال النعمة"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+      "transliteration": "Allāhumma innī a'ūdhu bika min zawāli ni'matik, wa taḥawwuli 'āfiyatik, wa fujā'ati niqmatik, wa jamī'i sakhaṭik",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from the loss of Your blessings, the change of the well-being You gave, Your sudden punishment and all that displeases You.",
+        "ar": "اللهم إني أحتمي بك من ذهاب نعمتك، وتبدّل عافيتك، ومن عقوبتك المفاجئة، ومن كل ما يُغضبك."
+      },
+      "virtue": {
+        "en": "One of the duas of the Prophet ﷺ, reported by Abdullah ibn Umar.",
+        "ar": "من دعاء النبي ﷺ، رواه عبد الله بن عمر رضي الله عنهما."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sahih Muslim 2739",
+        "refAr": "صحيح مسلم 2739",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "arafah-tahlil",
+      "kind": "dhikr",
+      "group": "occasion",
+      "title": {
+        "en": "The best words of Arafah",
+        "ar": "خير ما قيل يوم عرفة"
+      },
+      "arabic": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lā ilāha illallāhu waḥdahū lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr",
+      "meaning": {
+        "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
+        "ar": "لا معبود بحقٍّ إلا الله وحده لا شريك له، له المُلك كله وله الحمد كله، وهو على كل شيء قدير."
+      },
+      "virtue": {
+        "en": "“The best dua is the dua of the Day of Arafah, and the best thing that I and the prophets before me have said is: La ilaha illallahu wahdahu la sharika lah…”",
+        "ar": "«خير الدعاء دعاء يوم عرفة، وخير ما قلتُ أنا والنبيون من قبلي: لا إله إلا الله وحده لا شريك له…»."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Jami' at-Tirmidhi 3585",
+        "refAr": "جامع الترمذي 3585",
+        "grade": "hasan"
+      },
+      "repeat": [
+        100
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "arafah-dua",
+      "kind": "dua",
+      "group": "occasion",
+      "title": {
+        "en": "The dua of the Day of Arafah",
+        "ar": "دعاء يوم عرفة"
+      },
+      "arabic": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lā ilāha illallāhu waḥdahū lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr",
+      "meaning": {
+        "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
+        "ar": "لا معبود بحقٍّ إلا الله وحده لا شريك له، له المُلك كله وله الحمد كله، وهو على كل شيء قدير."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ called the dua of this day the best dua. Spend the afternoon asking Allah for everything you need.",
+        "ar": "جعل النبي ﷺ دعاء هذا اليوم خير الدعاء، فأكثِر فيه من سؤال الله كل ما تحتاج."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Jami' at-Tirmidhi 3585",
+        "refAr": "جامع الترمذي 3585",
+        "grade": "hasan"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "takbirat",
+      "kind": "dhikr",
+      "group": "occasion",
+      "title": {
+        "en": "Takbirat",
+        "ar": "التكبيرات"
+      },
+      "arabic": "اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، لَا إِلَٰهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ",
+      "transliteration": "Allāhu akbar, Allāhu akbar, lā ilāha illallāh, wallāhu akbar, Allāhu akbar, wa lillāhil-ḥamd",
+      "meaning": {
+        "en": "Allah is the Greatest, Allah is the Greatest. There is no god but Allah. Allah is the Greatest, Allah is the Greatest, and all praise is for Allah.",
+        "ar": "تكبير الله وتوحيده وحمده."
+      },
+      "virtue": {
+        "en": "Allah says: “…and glorify Allah for having guided you” (2:185) and “remember Allah during the appointed days” (2:203). In the first ten days of Dhul-Hijjah, Ibn Umar and Abu Hurayrah would go to the market saying takbir, and people would say it with them.",
+        "ar": "قال الله: ﴿وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ﴾ و﴿وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ﴾. وكان ابن عمر وأبو هريرة يخرجان إلى السوق في أيام العشر يكبّران ويكبّر الناس بتكبيرهما."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Qur'an 2:185, 2:203 · Sahih al-Bukhari (Book of the Two Eids) · wording from Ibn Mas'ud (Ibn Abi Shaybah)",
+        "refAr": "القرآن 2:185، 2:203 ، صحيح البخاري (كتاب العيدين) ، الصيغة عن ابن مسعود (ابن أبي شيبة)",
+        "grade": "athar"
+      },
+      "repeat": [
+        33
+      ],
+      "url": {
+        "en": "https://qurangate.app/dhikr",
+        "ar": "https://qurangate.app/ar/dhikr"
+      }
+    },
+    {
+      "id": "eid-greeting",
+      "kind": "dua",
+      "group": "occasion",
+      "title": {
+        "en": "Taqabbalallahu minna wa minkum",
+        "ar": "تقبل الله منا ومنكم"
+      },
+      "arabic": "تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ",
+      "transliteration": "Taqabbalallāhu minnā wa minkum",
+      "meaning": {
+        "en": "May Allah accept (our deeds) from us and from you.",
+        "ar": "نسأل الله أن يتقبّل منا ومنكم الطاعات."
+      },
+      "virtue": {
+        "en": "Jubayr ibn Nufayr reported that when the Companions met on Eid, they said this to one another.",
+        "ar": "روى جبير بن نفير أن أصحاب النبي ﷺ كانوا إذا التقوا يوم العيد يقول بعضهم لبعض: تقبّل الله منا ومنك."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Reported by al-Muhamili; isnad graded hasan by Ibn Hajar (Fath al-Bari)",
+        "refAr": "رواه المحاملي، وحسّن إسناده ابن حجر (فتح الباري)",
+        "grade": "athar"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua",
+        "ar": "https://qurangate.app/ar/dua"
+      }
+    },
+    {
+      "id": "laylat-al-qadr",
+      "kind": "dua",
+      "group": "occasion",
+      "title": {
+        "en": "The dua of Laylat al-Qadr",
+        "ar": "دعاء ليلة القدر"
+      },
+      "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "transliteration": "Allāhumma innaka 'afuwwun tuḥibbul-'afwa fa'fu 'annī",
+      "meaning": {
+        "en": "O Allah, You are the Pardoner and You love to pardon, so pardon me.",
+        "ar": "اللهم إنك كثير العفو، تحب العفو، فاعفُ عني."
+      },
+      "virtue": {
+        "en": "Laylat al-Qadr is “better than a thousand months” (97:3). Seek it in the odd nights of the last ten (Sahih al-Bukhari 2017).",
+        "ar": "ليلة القدر ﴿خَيْرٌ مِّنْ أَلْفِ شَهْرٍ﴾، فالتمسوها في الوتر من العشر الأواخر (صحيح البخاري ٢٠١٧)."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Jami' at-Tirmidhi 3513",
+        "refAr": "جامع الترمذي 3513",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/laylatul-qadr-dua",
+        "ar": "https://qurangate.app/ar/dua/laylatul-qadr-dua"
+      }
+    },
+    {
+      "id": "iftar",
+      "kind": "dua",
+      "group": "occasion",
+      "title": {
+        "en": "The dua when breaking the fast",
+        "ar": "دعاء الإفطار"
+      },
+      "arabic": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللهُ",
+      "transliteration": "Dhahabaẓ-ẓama', wabtallatil-'urūq, wa thabatal-ajru in shā' Allāh",
+      "meaning": {
+        "en": "The thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+        "ar": "ذهب العطش، وارتوت العروق، وثبت الأجر إن شاء الله."
+      },
+      "virtue": {
+        "en": "The Prophet ﷺ said this when he broke his fast. Allah placed “I am near; I answer the call of the one who calls” (2:186) right among the verses about fasting.",
+        "ar": "كان النبي ﷺ يقوله إذا أفطر. ووضع الله قوله: ﴿فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ﴾ في وسط آيات الصيام."
+      },
+      "isQuranVerse": false,
+      "quranRef": null,
+      "source": {
+        "ref": "Sunan Abi Dawud 2357",
+        "refAr": "سنن أبي داود 2357",
+        "grade": "hasan"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/dua/iftar-dua",
+        "ar": "https://qurangate.app/ar/dua/iftar-dua"
+      }
+    },
+    {
+      "id": "ashura-musa",
+      "kind": "dua",
+      "group": "occasion",
+      "title": {
+        "en": "The dua of Musa: save me",
+        "ar": "رب نجني من القوم الظالمين"
+      },
+      "arabic": null,
+      "transliteration": null,
+      "meaning": null,
+      "virtue": {
+        "en": "Fasting the Day of Ashura expiates the sins of the previous year (Sahih Muslim 1162). The Prophet ﷺ also intended to fast the 9th with it (Sahih Muslim 1134).",
+        "ar": "صيام يوم عاشوراء يكفّر السنة التي قبله (صحيح مسلم ١١٦٢)، وعزم النبي ﷺ على صيام التاسع معه (صحيح مسلم ١١٣٤)."
+      },
+      "isQuranVerse": true,
+      "quranRef": "28:21",
+      "source": {
+        "ref": "Qur'an 28:21 · Sahih al-Bukhari 2004",
+        "refAr": "القرآن 28:21 ، صحيح البخاري 2004",
+        "grade": "sahih"
+      },
+      "repeat": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qasas#ayah-21",
+        "ar": "https://qurangate.app/ar/surah/al-qasas#ayah-21"
+      }
+    }
+  ]
+}

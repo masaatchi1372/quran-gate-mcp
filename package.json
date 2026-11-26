@@ -1,0 +1,59 @@
+{
+  "name": "quran-gate-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Quran reading plans and reference data: khatam planner, surah and juz facts, Ramadan dates and sourced duas. By Quran Gate (qurangate.app).",
+  "mcpName": "io.github.masaatchi1372/quran-gate-mcp",
+  "type": "module",
+  "bin": {
+    "quran-gate-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "DATA-LICENSE.md"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', 0o755)\"",
+    "build:data": "tsx --tsconfig \"${QURAN_GATE_SITE:-../Quran Gate Website/quran-gate}/tsconfig.json\" scripts/build-data.ts",
+    "start": "node dist/index.js",
+    "test": "npm run build && node test/smoke.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "quran",
+    "islam",
+    "khatam",
+    "ramadan",
+    "dua",
+    "dhikr",
+    "juz",
+    "surah"
+  ],
+  "author": "Quran Gate (https://qurangate.app)",
+  "homepage": "https://qurangate.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masaatchi1372/quran-gate-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/masaatchi1372/quran-gate-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0"
+  }
+}

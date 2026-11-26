@@ -1,0 +1,3403 @@
+{
+  "name": "Quran Gate open dataset",
+  "description": "Metadata for the 114 surahs: revelation place, ayah count, juz and page span (Madinah Mushaf, 604 pages), reading time, Quran Gate summaries, and hadith references for virtues where the site cites them. No Quran text.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Quran Gate (https://qurangate.app)",
+  "source": "https://github.com/masaatchi1372/quran-gate-mcp",
+  "generated": "2026-11-26",
+  "notes": [
+    "Virtues are paraphrased in indirect speech; each carries its collection and hadith number. The references are pending a scholarly check and are absent for most surahs on purpose.",
+    "readingMinutes assumes recitation at about 40 Arabic words per minute."
+  ],
+  "surahs": [
+    {
+      "number": 1,
+      "slug": "al-fatiha",
+      "name": "Al-Fatiha",
+      "nameAr": "الفاتحة",
+      "aka": [
+        "Surah Fatiha",
+        "Al-Fatihah",
+        "The Opening"
+      ],
+      "meaning": "The Opening",
+      "revelation": "Meccan",
+      "ayahCount": 7,
+      "juzStart": 1,
+      "juzEnd": 1,
+      "pageStart": 1,
+      "pageEnd": 1,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Fatiha is the opening of the Quran and the surah recited in every unit of every prayer. In seven verses it praises Allah, declares that He alone is worshipped and asked for help, and asks for guidance to the straight path.",
+        "ar": "الفاتحة هي أول سور المصحف، وتُقرأ في كل ركعة من كل صلاة. في سبع آيات: حمدٌ لله وثناء عليه، وإفراده بالعبادة والاستعانة، ثم سؤاله الهداية إلى الصراط المستقيم."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ called it the greatest surah in the Quran, and said it is the seven oft-repeated verses and the great Quran that he was given.",
+          "source": "Sahih al-Bukhari 4474"
+        },
+        {
+          "text": "The Prophet ﷺ said there is no prayer for the one who does not recite the Opening of the Book.",
+          "source": "Sahih al-Bukhari 756; Sahih Muslim 394"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-fatiha",
+        "ar": "https://qurangate.app/ar/surah/al-fatiha"
+      }
+    },
+    {
+      "number": 2,
+      "slug": "al-baqarah",
+      "name": "Al-Baqarah",
+      "nameAr": "البقرة",
+      "aka": [
+        "Surah Baqarah",
+        "Surat al-Baqara",
+        "The Cow"
+      ],
+      "meaning": "The Cow",
+      "revelation": "Medinan",
+      "ayahCount": 286,
+      "juzStart": 1,
+      "juzEnd": 3,
+      "pageStart": 2,
+      "pageEnd": 49,
+      "readingMinutes": 165,
+      "summary": {
+        "en": "Al-Baqarah is the longest surah of the Quran. It covers belief and disbelief, the story of Adam, the history of the Children of Israel, the change of the qiblah, and many of the rulings of fasting, pilgrimage, marriage, charity and trade. It contains Ayat al-Kursi (2:255) and ends with two verses that many Muslims recite every night.",
+        "ar": "البقرة أطول سور القرآن. تتناول الإيمان والكفر، وقصة آدم عليه السلام، وأخبار بني إسرائيل، وتحويل القبلة، وكثيراً من أحكام الصيام والحج والنكاح والصدقة والبيع. فيها آية الكرسي (الآية 255)، وتُختم بآيتين يقرؤهما كثير من المسلمين كل ليلة."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ said not to turn houses into graveyards, and that Satan flees from the house in which Surah Al-Baqarah is recited.",
+          "source": "Sahih Muslim 780"
+        },
+        {
+          "text": "The Prophet ﷺ said that whoever recites the last two verses of Surah Al-Baqarah at night, they will suffice him.",
+          "source": "Sahih al-Bukhari 5009; Sahih Muslim 807"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-baqarah",
+        "ar": "https://qurangate.app/ar/surah/al-baqarah"
+      }
+    },
+    {
+      "number": 3,
+      "slug": "al-imran",
+      "name": "Al-Imran",
+      "nameAr": "آل عمران",
+      "aka": [
+        "Surah Ali Imran",
+        "The Family of Imran"
+      ],
+      "meaning": "The Family of Imraan",
+      "revelation": "Medinan",
+      "ayahCount": 200,
+      "juzStart": 3,
+      "juzEnd": 4,
+      "pageStart": 50,
+      "pageEnd": 76,
+      "readingMinutes": 92,
+      "summary": {
+        "en": "Al-Imran affirms the oneness of Allah and the truth of the Quran, and addresses the People of the Book. It tells of the family of Imran, of Maryam (Mary) and the birth of Isa (Jesus), and reflects on the Battle of Uhud with lessons on patience and steadfastness.",
+        "ar": "تقرر سورة آل عمران توحيد الله وصدق القرآن، وتخاطب أهل الكتاب. وفيها قصة آل عمران ومريم عليها السلام وميلاد عيسى عليه السلام، وتأملٌ في غزوة أحد وما فيها من دروس في الصبر والثبات."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-imran",
+        "ar": "https://qurangate.app/ar/surah/al-imran"
+      }
+    },
+    {
+      "number": 4,
+      "slug": "an-nisa",
+      "name": "An-Nisa",
+      "nameAr": "النساء",
+      "aka": [
+        "Surah Nisa",
+        "The Women"
+      ],
+      "meaning": "The Women",
+      "revelation": "Medinan",
+      "ayahCount": 176,
+      "juzStart": 4,
+      "juzEnd": 6,
+      "pageStart": 77,
+      "pageEnd": 106,
+      "readingMinutes": 100,
+      "summary": {
+        "en": "An-Nisa lays out many rulings of family and community life: marriage, the rights of women and orphans, and the laws of inheritance (4:11-12 and 4:176). It repeatedly calls for justice, for fulfilling trusts, and for holding firmly to belief in Allah and His messengers.",
+        "ar": "تتناول سورة النساء كثيراً من أحكام الأسرة والمجتمع: النكاح، وحقوق النساء واليتامى، وأحكام المواريث (الآيتان 11 و12 والآية 176). وتدعو مراراً إلى العدل وأداء الأمانات والتمسك بالإيمان بالله ورسله."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-nisa",
+        "ar": "https://qurangate.app/ar/surah/an-nisa"
+      }
+    },
+    {
+      "number": 5,
+      "slug": "al-maidah",
+      "name": "Al-Maidah",
+      "nameAr": "المائدة",
+      "aka": [
+        "Surah Maidah",
+        "Surat al-Ma'ida",
+        "The Table Spread"
+      ],
+      "meaning": "The Table",
+      "revelation": "Medinan",
+      "ayahCount": 120,
+      "juzStart": 6,
+      "juzEnd": 7,
+      "pageStart": 106,
+      "pageEnd": 127,
+      "readingMinutes": 75,
+      "summary": {
+        "en": "Al-Maidah opens with the command to fulfil covenants and covers lawful and unlawful foods, the method of wudu (5:6), and the call to stand firm for justice. It tells of the two sons of Adam (5:27-31) and of the disciples of Isa (Jesus) asking for a table spread from heaven.",
+        "ar": "تبدأ سورة المائدة بالأمر بالوفاء بالعقود، وتبيّن الحلال والحرام من الطعام وكيفية الوضوء (الآية 6)، وتدعو إلى القيام بالقسط. وفيها قصة ابني آدم (الآيات 27 إلى 31)، وسؤال حواريي عيسى عليه السلام أن يُنزَّل عليهم مائدة من السماء."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-maidah",
+        "ar": "https://qurangate.app/ar/surah/al-maidah"
+      }
+    },
+    {
+      "number": 6,
+      "slug": "al-anam",
+      "name": "Al-Anam",
+      "nameAr": "الأنعام",
+      "aka": [
+        "Surah Anam",
+        "Surat al-An'am",
+        "The Cattle"
+      ],
+      "meaning": "The Cattle",
+      "revelation": "Meccan",
+      "ayahCount": 165,
+      "juzStart": 7,
+      "juzEnd": 8,
+      "pageStart": 128,
+      "pageEnd": 150,
+      "readingMinutes": 82,
+      "summary": {
+        "en": "Al-Anam centres on tawhid and on answering those who worship others besides Allah. It points to signs in creation, recounts the reasoning of Ibrahim (Abraham) about the stars, moon and sun (6:75-79), names a line of prophets, and addresses rulings on animals and food.",
+        "ar": "تدور سورة الأنعام حول التوحيد والرد على المشركين، وتشير إلى آيات الله في الكون. وفيها استدلال إبراهيم عليه السلام بالكوكب والقمر والشمس (الآيات 75 إلى 79)، وذكر عدد من الأنبياء عليهم السلام، وبعض أحكام الأنعام والطعام."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-anam",
+        "ar": "https://qurangate.app/ar/surah/al-anam"
+      }
+    },
+    {
+      "number": 7,
+      "slug": "al-araf",
+      "name": "Al-Araf",
+      "nameAr": "الأعراف",
+      "aka": [
+        "Surah Araf",
+        "Surat al-A'raf",
+        "The Heights"
+      ],
+      "meaning": "The Heights",
+      "revelation": "Meccan",
+      "ayahCount": 206,
+      "juzStart": 8,
+      "juzEnd": 9,
+      "pageStart": 151,
+      "pageEnd": 176,
+      "readingMinutes": 88,
+      "summary": {
+        "en": "Al-Araf tells the story of Adam and Iblis, then the accounts of Nuh (Noah), Hud, Salih, Lut (Lot) and Shuayb, followed by a long account of Musa (Moses) and Pharaoh. It also mentions the people of Al-Araf, the heights between Paradise and the Fire (7:46).",
+        "ar": "تروي سورة الأعراف قصة آدم وإبليس، ثم قصص نوح وهود وصالح ولوط وشعيب عليهم السلام، وتفصّل بعدها قصة موسى عليه السلام مع فرعون. وفيها ذكر أصحاب الأعراف، وهو المكان المرتفع بين الجنة والنار (الآية 46)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-araf",
+        "ar": "https://qurangate.app/ar/surah/al-araf"
+      }
+    },
+    {
+      "number": 8,
+      "slug": "al-anfal",
+      "name": "Al-Anfal",
+      "nameAr": "الأنفال",
+      "aka": [
+        "Surah Anfal",
+        "The Spoils of War"
+      ],
+      "meaning": "The Spoils of War",
+      "revelation": "Medinan",
+      "ayahCount": 75,
+      "juzStart": 9,
+      "juzEnd": 10,
+      "pageStart": 177,
+      "pageEnd": 186,
+      "readingMinutes": 33,
+      "summary": {
+        "en": "Al-Anfal speaks about the Battle of Badr, the rulings on the spoils of war, and the conduct of believers in conflict. It stresses steadfastness, trust in Allah, unity, obedience to Allah and His Messenger ﷺ, and keeping to peace when the other side inclines to it.",
+        "ar": "تتحدث سورة الأنفال عن غزوة بدر وأحكام الغنائم وآداب المؤمنين عند القتال. وتؤكد الثبات والتوكل على الله والاجتماع وطاعة الله ورسوله ﷺ، وقبول السلم إذا جنح إليه الطرف الآخر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-anfal",
+        "ar": "https://qurangate.app/ar/surah/al-anfal"
+      }
+    },
+    {
+      "number": 9,
+      "slug": "at-tawbah",
+      "name": "At-Tawbah",
+      "nameAr": "التوبة",
+      "aka": [
+        "Surah Tawbah",
+        "Surah Bara'ah",
+        "Repentance"
+      ],
+      "meaning": "The Repentance",
+      "revelation": "Medinan",
+      "ayahCount": 129,
+      "juzStart": 10,
+      "juzEnd": 11,
+      "pageStart": 187,
+      "pageEnd": 207,
+      "readingMinutes": 67,
+      "summary": {
+        "en": "At-Tawbah is the only surah that does not begin with the basmalah. It deals with treaties and the expedition to Tabuk, describes the hypocrites, lists the recipients of zakat (9:60), and speaks of the three companions who stayed behind and were forgiven (9:118).",
+        "ar": "سورة التوبة هي السورة الوحيدة التي لا تبدأ بالبسملة. تتناول المعاهدات وغزوة تبوك، وتصف المنافقين، وتبيّن مصارف الزكاة (الآية 60)، وتذكر الثلاثة الذين خُلّفوا فتاب الله عليهم (الآية 118)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tawbah",
+        "ar": "https://qurangate.app/ar/surah/at-tawbah"
+      }
+    },
+    {
+      "number": 10,
+      "slug": "yunus",
+      "name": "Yunus",
+      "nameAr": "يونس",
+      "aka": [
+        "Surah Yunus",
+        "Jonah"
+      ],
+      "meaning": "Jonas",
+      "revelation": "Meccan",
+      "ayahCount": 109,
+      "juzStart": 11,
+      "juzEnd": 11,
+      "pageStart": 208,
+      "pageEnd": 221,
+      "readingMinutes": 49,
+      "summary": {
+        "en": "Yunus affirms that the Quran is a revelation from Allah and calls people to reflect on the signs in creation. It briefly recounts Nuh (Noah) and Musa (Moses) with Pharaoh, and mentions the people of Yunus (Jonah), who believed and were spared (10:98).",
+        "ar": "تؤكد سورة يونس أن القرآن وحيٌ من الله، وتدعو إلى التأمل في آيات الله في الكون. وتذكر باختصار قصة نوح وموسى عليهما السلام مع فرعون، وقوم يونس عليه السلام الذين آمنوا فنجّاهم الله (الآية 98)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/yunus",
+        "ar": "https://qurangate.app/ar/surah/yunus"
+      }
+    },
+    {
+      "number": 11,
+      "slug": "hud",
+      "name": "Hud",
+      "nameAr": "هود",
+      "aka": [
+        "Surat Hud",
+        "Prophet Hud"
+      ],
+      "meaning": "Hud",
+      "revelation": "Meccan",
+      "ayahCount": 123,
+      "juzStart": 11,
+      "juzEnd": 12,
+      "pageStart": 221,
+      "pageEnd": 235,
+      "readingMinutes": 51,
+      "summary": {
+        "en": "Hud recounts the messengers sent to earlier peoples: Nuh (Noah), Hud, Salih, Ibrahim (Abraham), Lut (Lot), Shuayb and Musa (Moses). Each called to worship Allah alone, and the surah shows the fate of those who denied. It also commands steadfastness on the straight path (11:112).",
+        "ar": "تروي سورة هود قصص الرسل مع أقوامهم: نوح وهود وصالح وإبراهيم ولوط وشعيب وموسى عليهم السلام. كلٌّ منهم دعا إلى عبادة الله وحده، وتبيّن السورة عاقبة المكذبين. وفيها الأمر بالاستقامة (الآية 112)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/hud",
+        "ar": "https://qurangate.app/ar/surah/hud"
+      }
+    },
+    {
+      "number": 12,
+      "slug": "yusuf",
+      "name": "Yusuf",
+      "nameAr": "يوسف",
+      "aka": [
+        "Surah Yousuf",
+        "Surat Yusuf",
+        "Joseph"
+      ],
+      "meaning": "Joseph",
+      "revelation": "Meccan",
+      "ayahCount": 111,
+      "juzStart": 12,
+      "juzEnd": 13,
+      "pageStart": 235,
+      "pageEnd": 248,
+      "readingMinutes": 47,
+      "summary": {
+        "en": "Surah Yusuf tells one story from start to finish: the Prophet Yusuf (Joseph), from his childhood dream and his brothers' betrayal, through slavery and prison in Egypt, to authority and the reunion with his family. The surah itself calls it the best of stories (12:3).",
+        "ar": "تروي سورة يوسف قصة واحدة من أولها إلى آخرها: قصة نبي الله يوسف عليه السلام، من رؤياه صغيراً وكيد إخوته، إلى الرق والسجن في مصر، ثم التمكين ولقاء أهله. وقد سمّاها الله أحسن القصص (الآية 3)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/yusuf",
+        "ar": "https://qurangate.app/ar/surah/yusuf"
+      }
+    },
+    {
+      "number": 13,
+      "slug": "ar-rad",
+      "name": "Ar-Rad",
+      "nameAr": "الرعد",
+      "aka": [
+        "Surah Rad",
+        "Surat ar-Ra'd",
+        "The Thunder"
+      ],
+      "meaning": "The Thunder",
+      "revelation": "Medinan",
+      "ayahCount": 43,
+      "juzStart": 13,
+      "juzEnd": 13,
+      "pageStart": 249,
+      "pageEnd": 255,
+      "readingMinutes": 23,
+      "summary": {
+        "en": "Ar-Rad points to the signs of Allah in the heavens, earth, rain and thunder (13:13) as proof of His power and of the truth of revelation. It contrasts truth with falsehood and includes the verse that hearts find rest in the remembrance of Allah (13:28).",
+        "ar": "تشير سورة الرعد إلى آيات الله في السماء والأرض والمطر والرعد (الآية 13) دليلاً على قدرته وصدق الوحي. وتقابل بين الحق والباطل، وفيها أن القلوب تطمئن بذكر الله (الآية 28)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ar-rad",
+        "ar": "https://qurangate.app/ar/surah/ar-rad"
+      }
+    },
+    {
+      "number": 14,
+      "slug": "ibrahim",
+      "name": "Ibrahim",
+      "nameAr": "إبراهيم",
+      "aka": [
+        "Surat Ibrahim",
+        "Abraham"
+      ],
+      "meaning": "Abraham",
+      "revelation": "Meccan",
+      "ayahCount": 52,
+      "juzStart": 13,
+      "juzEnd": 13,
+      "pageStart": 255,
+      "pageEnd": 261,
+      "readingMinutes": 22,
+      "summary": {
+        "en": "Ibrahim explains that every messenger spoke in the language of his people, and recalls Musa (Moses) reminding the Children of Israel of Allah's favours. It stresses gratitude (14:7) and contains the supplication of Ibrahim (Abraham) for Makkah and his offspring (14:35-41).",
+        "ar": "تبيّن سورة إبراهيم أن كل رسول أُرسل بلسان قومه، وتذكر تذكير موسى عليه السلام لبني إسرائيل بنعم الله. وتؤكد الشكر (الآية 7)، وفيها دعاء إبراهيم عليه السلام لمكة وذريته (الآيات 35 إلى 41)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ibrahim",
+        "ar": "https://qurangate.app/ar/surah/ibrahim"
+      }
+    },
+    {
+      "number": 15,
+      "slug": "al-hijr",
+      "name": "Al-Hijr",
+      "nameAr": "الحجر",
+      "aka": [
+        "Surah Hijr",
+        "Surat al-Hijr",
+        "The Rocky Tract"
+      ],
+      "meaning": "The Rock",
+      "revelation": "Meccan",
+      "ayahCount": 99,
+      "juzStart": 14,
+      "juzEnd": 14,
+      "pageStart": 262,
+      "pageEnd": 267,
+      "readingMinutes": 17,
+      "summary": {
+        "en": "Al-Hijr states that Allah Himself will preserve the Quran (15:9). It tells of the creation of Adam and the refusal of Iblis, the guests of Ibrahim (Abraham), the people of Lut (Lot), and the people of Al-Hijr, who denied their messenger.",
+        "ar": "تقرر سورة الحجر أن الله تعالى حافظٌ لهذا الذكر (الآية 9). وتروي خلق آدم وإباء إبليس، وضيف إبراهيم عليه السلام، وقوم لوط، وأصحاب الحجر الذين كذّبوا المرسلين."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-hijr",
+        "ar": "https://qurangate.app/ar/surah/al-hijr"
+      }
+    },
+    {
+      "number": 16,
+      "slug": "an-nahl",
+      "name": "An-Nahl",
+      "nameAr": "النحل",
+      "aka": [
+        "Surah Nahl",
+        "The Bee"
+      ],
+      "meaning": "The Bee",
+      "revelation": "Meccan",
+      "ayahCount": 128,
+      "juzStart": 14,
+      "juzEnd": 14,
+      "pageStart": 267,
+      "pageEnd": 281,
+      "readingMinutes": 49,
+      "summary": {
+        "en": "An-Nahl counts the many blessings of Allah in creation, including the bee (16:68-69). It commands justice, excellence and kindness to relatives (16:90), presents Ibrahim (Abraham) as an example of devotion, and calls to the way of the Lord with wisdom and good counsel (16:125).",
+        "ar": "تعدّد سورة النحل نعم الله في الخلق، ومنها النحل (الآيتان 68 و69). وفيها الأمر بالعدل والإحسان وإيتاء ذي القربى (الآية 90)، وتجعل إبراهيم عليه السلام قدوة في الطاعة، وتدعو إلى سبيل الله بالحكمة والموعظة الحسنة (الآية 125)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-nahl",
+        "ar": "https://qurangate.app/ar/surah/an-nahl"
+      }
+    },
+    {
+      "number": 17,
+      "slug": "al-isra",
+      "name": "Al-Isra",
+      "nameAr": "الإسراء",
+      "aka": [
+        "Surah Isra",
+        "Surat al-Isra",
+        "Bani Israel",
+        "The Night Journey"
+      ],
+      "meaning": "The Night Journey",
+      "revelation": "Meccan",
+      "ayahCount": 111,
+      "juzStart": 15,
+      "juzEnd": 15,
+      "pageStart": 282,
+      "pageEnd": 293,
+      "readingMinutes": 41,
+      "summary": {
+        "en": "Al-Isra opens with the Night Journey of the Prophet ﷺ from the Sacred Mosque to Al-Aqsa (17:1). It speaks of the Children of Israel and the Quran as guidance, and lays out moral commands: worship Allah alone, honour parents, and avoid wastefulness and injustice (17:23-39).",
+        "ar": "تبدأ سورة الإسراء بإسراء النبي ﷺ من المسجد الحرام إلى المسجد الأقصى (الآية 1). وتتحدث عن بني إسرائيل وعن القرآن هدايةً، وتسوق أوامر أخلاقية: عبادة الله وحده، وبرّ الوالدين، واجتناب التبذير والظلم (الآيات 23 إلى 39)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-isra",
+        "ar": "https://qurangate.app/ar/surah/al-isra"
+      }
+    },
+    {
+      "number": 18,
+      "slug": "al-kahf",
+      "name": "Al-Kahf",
+      "nameAr": "الكهف",
+      "aka": [
+        "Surah Kahf",
+        "Surat al-Kahf",
+        "The Cave"
+      ],
+      "meaning": "The Cave",
+      "revelation": "Meccan",
+      "ayahCount": 110,
+      "juzStart": 15,
+      "juzEnd": 16,
+      "pageStart": 293,
+      "pageEnd": 304,
+      "readingMinutes": 41,
+      "summary": {
+        "en": "Al-Kahf is built around four stories: the young men who fled to the cave to keep their faith (18:9–26); the owner of two gardens who forgot who gave them to him (18:32–44); Musa and the servant of Allah he followed to learn from (18:60–82); and Dhul-Qarnayn, the king who built a barrier against Gog and Magog (18:83–98).",
+        "ar": "تقوم السورة على أربع قصص: الفتية الذين فرّوا إلى الكهف بدينهم (9–26)، وصاحب الجنتين الذي نسي من أنعم عليه (32–44)، وموسى مع العبد الصالح الذي تبعه ليتعلم منه (60–82)، وذو القرنين الذي بنى السد على يأجوج ومأجوج (83–98)."
+      },
+      "virtues": [
+        {
+          "text": "“Whoever memorises ten verses from the beginning of Surat al-Kahf will be protected from the Dajjal.”",
+          "source": "Sahih Muslim 809"
+        },
+        {
+          "text": "“Whoever reads Surat al-Kahf on Friday, a light will shine for him between the two Fridays.”",
+          "source": "Al-Hakim; graded sahih by al-Albani in Sahih al-Jami' 6470"
+        },
+        {
+          "text": "A companion was reciting Al-Kahf when a cloud covered him and his horse grew restless. The Prophet ﷺ said: “That was tranquillity (sakinah), which descended because of the Quran.”",
+          "source": "Sahih al-Bukhari 5011"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-kahf",
+        "ar": "https://qurangate.app/ar/surah/al-kahf"
+      }
+    },
+    {
+      "number": 19,
+      "slug": "maryam",
+      "name": "Maryam",
+      "nameAr": "مريم",
+      "aka": [
+        "Surah Mariam",
+        "Surat Maryam",
+        "Mary"
+      ],
+      "meaning": "Mary",
+      "revelation": "Meccan",
+      "ayahCount": 98,
+      "juzStart": 16,
+      "juzEnd": 16,
+      "pageStart": 305,
+      "pageEnd": 312,
+      "readingMinutes": 25,
+      "summary": {
+        "en": "Surah Maryam opens with the prayer of Zakariyya for a child and the birth of Yahya, then tells the story of Maryam and the birth of Isa (Jesus), followed by Ibrahim, Musa, Ismail and Idris. Mercy is its recurring word.",
+        "ar": "تبدأ سورة مريم بدعاء زكريا عليه السلام وولادة يحيى، ثم قصة مريم وولادة عيسى عليهما السلام، ثم ذكر إبراهيم وموسى وإسماعيل وإدريس عليهم السلام. والرحمة هي الكلمة التي تتكرر فيها."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/maryam",
+        "ar": "https://qurangate.app/ar/surah/maryam"
+      }
+    },
+    {
+      "number": 20,
+      "slug": "taha",
+      "name": "Taha",
+      "nameAr": "طه",
+      "aka": [
+        "Surah Ta-Ha",
+        "Surat Ta Ha"
+      ],
+      "meaning": "Taa-Haa",
+      "revelation": "Meccan",
+      "ayahCount": 135,
+      "juzStart": 16,
+      "juzEnd": 16,
+      "pageStart": 312,
+      "pageEnd": 321,
+      "readingMinutes": 35,
+      "summary": {
+        "en": "Most of Surah Taha is the story of Musa (Moses): the call at the fire, the mission to Pharaoh, the contest with the magicians, the crossing of the sea and the golden calf. It ends with the story of Adam and a call to patience and prayer.",
+        "ar": "أكثر سورة طه في قصة موسى عليه السلام: النداء عند النار، والرسالة إلى فرعون، ومواجهة السحرة، وعبور البحر، وفتنة العجل. وتُختم بقصة آدم عليه السلام والأمر بالصبر والصلاة."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/taha",
+        "ar": "https://qurangate.app/ar/surah/taha"
+      }
+    },
+    {
+      "number": 21,
+      "slug": "al-anbiya",
+      "name": "Al-Anbiya",
+      "nameAr": "الأنبياء",
+      "aka": [
+        "Surah Anbiya",
+        "Surat al-Anbiya",
+        "The Prophets"
+      ],
+      "meaning": "The Prophets",
+      "revelation": "Meccan",
+      "ayahCount": 112,
+      "juzStart": 17,
+      "juzEnd": 17,
+      "pageStart": 322,
+      "pageEnd": 331,
+      "readingMinutes": 31,
+      "summary": {
+        "en": "Al-Anbiya recounts the stories of many prophets, among them Ibrahim (Abraham) and the idols, Lut (Lot), Nuh (Noah), Dawud (David), Sulayman (Solomon), Ayyub (Job), Yunus (Jonah), Zakariyya and Maryam. It stresses that all of them carried one message of tawhid (21:25).",
+        "ar": "تعرض سورة الأنبياء قصص عدد من الأنبياء، منهم إبراهيم مع الأصنام، ولوط، ونوح، وداود، وسليمان، وأيوب، ويونس، وزكريا عليهم السلام، ومريم عليها السلام. وتؤكد أن رسالتهم جميعاً واحدة هي التوحيد (الآية 25)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-anbiya",
+        "ar": "https://qurangate.app/ar/surah/al-anbiya"
+      }
+    },
+    {
+      "number": 22,
+      "slug": "al-hajj",
+      "name": "Al-Hajj",
+      "nameAr": "الحج",
+      "aka": [
+        "Surah Hajj",
+        "Surat al-Hajj",
+        "The Pilgrimage"
+      ],
+      "meaning": "The Pilgrimage",
+      "revelation": "Medinan",
+      "ayahCount": 78,
+      "juzStart": 17,
+      "juzEnd": 17,
+      "pageStart": 332,
+      "pageEnd": 341,
+      "readingMinutes": 34,
+      "summary": {
+        "en": "Al-Hajj opens with the shaking of the Hour and speaks of resurrection. It recalls Ibrahim (Abraham) building the House and calling people to pilgrimage (22:26-27), explains the rites and their meaning, and grants permission to defend against those who wrong the believers (22:39).",
+        "ar": "تبدأ سورة الحج بزلزلة الساعة وتتحدث عن البعث. وتذكر بناء إبراهيم عليه السلام للبيت ونداءه الناس بالحج (الآيتان 26 و27)، وتبيّن شعائر الحج ومعانيها، وفيها الإذن للمظلومين بالدفاع عن أنفسهم (الآية 39)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-hajj",
+        "ar": "https://qurangate.app/ar/surah/al-hajj"
+      }
+    },
+    {
+      "number": 23,
+      "slug": "al-muminun",
+      "name": "Al-Muminun",
+      "nameAr": "المؤمنون",
+      "aka": [
+        "Surah Muminun",
+        "Surat al-Mu'minun",
+        "The Believers"
+      ],
+      "meaning": "The Believers",
+      "revelation": "Meccan",
+      "ayahCount": 118,
+      "juzStart": 18,
+      "juzEnd": 18,
+      "pageStart": 342,
+      "pageEnd": 349,
+      "readingMinutes": 27,
+      "summary": {
+        "en": "Al-Muminun begins by describing the believers: humble in prayer, guarding their trusts and their chastity (23:1-11). It traces the stages of human creation, recalls Nuh (Noah) and later messengers, and warns of the Day when deeds will be weighed.",
+        "ar": "تبدأ سورة المؤمنون بوصف المؤمنين: خاشعون في صلاتهم، حافظون لأماناتهم وفروجهم (الآيات 1 إلى 11). وتبيّن مراحل خلق الإنسان، وتذكر نوحاً ومن بعده من الرسل عليهم السلام، وتحذّر من يوم توزن فيه الأعمال."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-muminun",
+        "ar": "https://qurangate.app/ar/surah/al-muminun"
+      }
+    },
+    {
+      "number": 24,
+      "slug": "an-nur",
+      "name": "An-Nur",
+      "nameAr": "النور",
+      "aka": [
+        "Surah Nur",
+        "Surah Noor",
+        "The Light"
+      ],
+      "meaning": "The Light",
+      "revelation": "Medinan",
+      "ayahCount": 64,
+      "juzStart": 18,
+      "juzEnd": 18,
+      "pageStart": 350,
+      "pageEnd": 359,
+      "readingMinutes": 35,
+      "summary": {
+        "en": "Surah An-Nur sets out rulings that protect families and society: chastity, the punishment for slander, asking permission before entering homes, lowering the gaze and modest dress. It contains the Verse of Light (24:35).",
+        "ar": "سورة النور سورة أحكام تحفظ الأسرة والمجتمع: العفة، وحدّ القذف، والاستئذان قبل دخول البيوت، وغضّ البصر والحجاب. وفيها آية النور (الآية 35)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-nur",
+        "ar": "https://qurangate.app/ar/surah/an-nur"
+      }
+    },
+    {
+      "number": 25,
+      "slug": "al-furqan",
+      "name": "Al-Furqan",
+      "nameAr": "الفرقان",
+      "aka": [
+        "Surah Furqan",
+        "The Criterion"
+      ],
+      "meaning": "The Criterion",
+      "revelation": "Meccan",
+      "ayahCount": 77,
+      "juzStart": 18,
+      "juzEnd": 19,
+      "pageStart": 359,
+      "pageEnd": 366,
+      "readingMinutes": 23,
+      "summary": {
+        "en": "Al-Furqan begins by naming the Quran as the Criterion between truth and falsehood and answers the objections of those who denied the Prophet ﷺ. It ends by describing the servants of the Most Merciful and their qualities (25:63-76).",
+        "ar": "تبدأ سورة الفرقان بتسمية القرآن فرقاناً بين الحق والباطل، وتردّ على اعتراضات المكذبين للنبي ﷺ. وتُختم بوصف عباد الرحمن وصفاتهم (الآيات 63 إلى 76)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-furqan",
+        "ar": "https://qurangate.app/ar/surah/al-furqan"
+      }
+    },
+    {
+      "number": 26,
+      "slug": "ash-shuara",
+      "name": "Ash-Shuara",
+      "nameAr": "الشعراء",
+      "aka": [
+        "Surah Shuara",
+        "Surat ash-Shu'ara",
+        "The Poets"
+      ],
+      "meaning": "The Poets",
+      "revelation": "Meccan",
+      "ayahCount": 227,
+      "juzStart": 19,
+      "juzEnd": 19,
+      "pageStart": 367,
+      "pageEnd": 376,
+      "readingMinutes": 34,
+      "summary": {
+        "en": "Ash-Shuara tells of Musa (Moses), Ibrahim (Abraham), Nuh (Noah), Hud, Salih, Lut (Lot) and Shuayb, each account ending with a similar refrain. It affirms that the Quran is a revelation from the Lord of the worlds and closes with a note on the poets (26:224-227).",
+        "ar": "تروي سورة الشعراء قصص موسى وإبراهيم ونوح وهود وصالح ولوط وشعيب عليهم السلام، وتتكرر في ختام كل قصة عبارة متشابهة. وتؤكد أن القرآن تنزيل رب العالمين، وتختم بالحديث عن الشعراء (الآيات 224 إلى 227)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ash-shuara",
+        "ar": "https://qurangate.app/ar/surah/ash-shuara"
+      }
+    },
+    {
+      "number": 27,
+      "slug": "an-naml",
+      "name": "An-Naml",
+      "nameAr": "النمل",
+      "aka": [
+        "Surah Naml",
+        "The Ant"
+      ],
+      "meaning": "The Ant",
+      "revelation": "Meccan",
+      "ayahCount": 93,
+      "juzStart": 19,
+      "juzEnd": 20,
+      "pageStart": 377,
+      "pageEnd": 385,
+      "readingMinutes": 30,
+      "summary": {
+        "en": "An-Naml recounts parts of the story of Musa (Moses) and of Sulayman (Solomon), including his understanding of the ant (27:18), the hoopoe, and the queen of Sheba who came to believe. It also briefly mentions Salih and Lut (Lot) and asks people to reflect on creation.",
+        "ar": "تروي سورة النمل جانباً من قصة موسى عليه السلام، وقصة سليمان عليه السلام وفهمه كلام النملة (الآية 18)، والهدهد، وملكة سبأ التي آمنت. وتذكر بإيجاز صالحاً ولوطاً عليهما السلام، وتدعو إلى التأمل في الخلق."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-naml",
+        "ar": "https://qurangate.app/ar/surah/an-naml"
+      }
+    },
+    {
+      "number": 28,
+      "slug": "al-qasas",
+      "name": "Al-Qasas",
+      "nameAr": "القصص",
+      "aka": [
+        "Surah Qasas",
+        "Surat al-Qasas",
+        "The Stories"
+      ],
+      "meaning": "The Stories",
+      "revelation": "Meccan",
+      "ayahCount": 88,
+      "juzStart": 20,
+      "juzEnd": 20,
+      "pageStart": 385,
+      "pageEnd": 396,
+      "readingMinutes": 38,
+      "summary": {
+        "en": "Al-Qasas tells the life of Musa (Moses) in detail: his birth, being raised in Pharaoh's house, his flight to Madyan, and his return as a messenger. It also tells of Qarun (Korah), whose wealth led him to arrogance (28:76-82).",
+        "ar": "تروي سورة القصص حياة موسى عليه السلام بالتفصيل: ولادته، ونشأته في بيت فرعون، وهروبه إلى مدين، وعودته رسولاً. وتذكر قارون الذي أطغاه ماله (الآيات 76 إلى 82)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qasas",
+        "ar": "https://qurangate.app/ar/surah/al-qasas"
+      }
+    },
+    {
+      "number": 29,
+      "slug": "al-ankabut",
+      "name": "Al-Ankabut",
+      "nameAr": "العنكبوت",
+      "aka": [
+        "Surah Ankabut",
+        "Surat al-'Ankabut",
+        "The Spider"
+      ],
+      "meaning": "The Spider",
+      "revelation": "Meccan",
+      "ayahCount": 69,
+      "juzStart": 20,
+      "juzEnd": 21,
+      "pageStart": 396,
+      "pageEnd": 404,
+      "readingMinutes": 26,
+      "summary": {
+        "en": "Al-Ankabut explains that believers are tested (29:2-3) and recounts Nuh (Noah), Ibrahim (Abraham), Lut (Lot) and Shuayb. It gives the parable of the spider's house as the weakest of homes (29:41) and directs how to discuss faith with the People of the Book (29:46).",
+        "ar": "توضح سورة العنكبوت أن المؤمنين يُبتلون (الآيتان 2 و3)، وتروي قصص نوح وإبراهيم ولوط وشعيب عليهم السلام. وتضرب مثل بيت العنكبوت أوهنَ البيوت (الآية 41)، وتوجّه إلى أدب محاورة أهل الكتاب (الآية 46)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ankabut",
+        "ar": "https://qurangate.app/ar/surah/al-ankabut"
+      }
+    },
+    {
+      "number": 30,
+      "slug": "ar-rum",
+      "name": "Ar-Rum",
+      "nameAr": "الروم",
+      "aka": [
+        "Surah Rum",
+        "The Romans",
+        "The Byzantines"
+      ],
+      "meaning": "The Romans",
+      "revelation": "Meccan",
+      "ayahCount": 60,
+      "juzStart": 21,
+      "juzEnd": 21,
+      "pageStart": 404,
+      "pageEnd": 410,
+      "readingMinutes": 22,
+      "summary": {
+        "en": "Ar-Rum opens by mentioning that the Romans were defeated and will be victorious within a few years (30:2-4). It then lists signs of Allah in creation, including the love and mercy He placed between spouses (30:21), and calls people to the upright religion.",
+        "ar": "تبدأ سورة الروم بذكر أن الروم غُلبت وأنها ستَغلب في بضع سنين (الآيات 2 إلى 4). ثم تعدّد آيات الله في الخلق، ومنها المودة والرحمة بين الزوجين (الآية 21)، وتدعو إلى الدين القيّم."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ar-rum",
+        "ar": "https://qurangate.app/ar/surah/ar-rum"
+      }
+    },
+    {
+      "number": 31,
+      "slug": "luqman",
+      "name": "Luqman",
+      "nameAr": "لقمان",
+      "aka": [
+        "Surat Luqman",
+        "Luqman the Wise"
+      ],
+      "meaning": "Luqman",
+      "revelation": "Meccan",
+      "ayahCount": 34,
+      "juzStart": 21,
+      "juzEnd": 21,
+      "pageStart": 411,
+      "pageEnd": 414,
+      "readingMinutes": 15,
+      "summary": {
+        "en": "Luqman gives the counsel of a wise man to his son (31:12-19): to worship Allah alone, to be grateful, to keep up prayer, to avoid arrogance and to speak and walk with humility. It also stresses kindness to parents and signs of Allah in creation.",
+        "ar": "تعرض سورة لقمان وصايا الرجل الحكيم لابنه (الآيات 12 إلى 19): عبادة الله وحده، والشكر، وإقامة الصلاة، واجتناب الكبر، والتواضع في المشي والكلام. وتؤكد برّ الوالدين وتذكر آيات الله في الخلق."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/luqman",
+        "ar": "https://qurangate.app/ar/surah/luqman"
+      }
+    },
+    {
+      "number": 32,
+      "slug": "as-sajdah",
+      "name": "As-Sajdah",
+      "nameAr": "السجدة",
+      "aka": [
+        "Surah Sajdah",
+        "Alif Lam Mim Tanzil",
+        "The Prostration"
+      ],
+      "meaning": "The Prostration",
+      "revelation": "Meccan",
+      "ayahCount": 30,
+      "juzStart": 21,
+      "juzEnd": 21,
+      "pageStart": 415,
+      "pageEnd": 417,
+      "readingMinutes": 10,
+      "summary": {
+        "en": "Surah As-Sajdah affirms that the Quran is revelation from the Lord of the worlds, describes the creation of the human being, and contrasts the believers who fall in prostration when reminded with those who turn away. It contains a verse of prostration (32:15).",
+        "ar": "تؤكد سورة السجدة أن القرآن تنزيل من رب العالمين، وتذكر خلق الإنسان، وتقابل بين المؤمنين الذين يخرّون سجّداً إذا ذُكّروا بآيات ربهم وبين المعرضين. وفيها سجدة تلاوة (الآية 15)."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ used to recite Surah As-Sajdah and Surah Al-Insan in the Fajr prayer on Fridays.",
+          "source": "Sahih al-Bukhari 891; Sahih Muslim 880"
+        },
+        {
+          "text": "The Prophet ﷺ would not sleep until he had recited Surah As-Sajdah and Surah Al-Mulk.",
+          "source": "Jami' at-Tirmidhi 2892"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/as-sajdah",
+        "ar": "https://qurangate.app/ar/surah/as-sajdah"
+      }
+    },
+    {
+      "number": 33,
+      "slug": "al-ahzab",
+      "name": "Al-Ahzab",
+      "nameAr": "الأحزاب",
+      "aka": [
+        "Surah Ahzab",
+        "The Confederates",
+        "The Clans"
+      ],
+      "meaning": "The Clans",
+      "revelation": "Medinan",
+      "ayahCount": 73,
+      "juzStart": 21,
+      "juzEnd": 22,
+      "pageStart": 418,
+      "pageEnd": 427,
+      "readingMinutes": 34,
+      "summary": {
+        "en": "Al-Ahzab recounts the Battle of the Trench, when the confederate tribes gathered against Madinah. It gives guidance on the household of the Prophet ﷺ, modesty and social etiquette, and describes Muhammad ﷺ as the Messenger of Allah and the seal of the prophets (33:40).",
+        "ar": "تروي سورة الأحزاب غزوة الخندق حين تحالفت القبائل على المدينة. وتقدّم توجيهات تتعلق ببيت النبي ﷺ والحشمة وآداب المجتمع، وتصف محمداً ﷺ بأنه رسول الله وخاتم النبيين (الآية 40)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ahzab",
+        "ar": "https://qurangate.app/ar/surah/al-ahzab"
+      }
+    },
+    {
+      "number": 34,
+      "slug": "saba",
+      "name": "Saba",
+      "nameAr": "سبأ",
+      "aka": [
+        "Surat Saba",
+        "Sheba"
+      ],
+      "meaning": "Sheba",
+      "revelation": "Meccan",
+      "ayahCount": 54,
+      "juzStart": 22,
+      "juzEnd": 22,
+      "pageStart": 428,
+      "pageEnd": 434,
+      "readingMinutes": 23,
+      "summary": {
+        "en": "Saba speaks of the favours given to Dawud (David) and Sulayman (Solomon), then of the people of Saba (Sheba), who had gardens and prosperity but turned away, so that the flood of the dam came upon them. It also affirms Allah's knowledge and the Resurrection.",
+        "ar": "تذكر سورة سبأ ما أنعم الله به على داود وسليمان عليهما السلام، ثم قوم سبأ الذين أنعم الله عليهم بالجنان والرخاء فأعرضوا، فأرسل عليهم سيل العرم. وتؤكد سعة علم الله وحقيقة البعث."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/saba",
+        "ar": "https://qurangate.app/ar/surah/saba"
+      }
+    },
+    {
+      "number": 35,
+      "slug": "fatir",
+      "name": "Fatir",
+      "nameAr": "فاطر",
+      "aka": [
+        "Surat Fatir",
+        "The Originator",
+        "Al-Malaikah"
+      ],
+      "meaning": "The Originator",
+      "revelation": "Meccan",
+      "ayahCount": 45,
+      "juzStart": 22,
+      "juzEnd": 22,
+      "pageStart": 434,
+      "pageEnd": 440,
+      "readingMinutes": 21,
+      "summary": {
+        "en": "Fatir begins by praising Allah, the Originator of the heavens and earth, who made the angels messengers with wings (35:1). It reminds people that they are in need of Allah while He is free of need (35:15) and notes that those with knowledge fear Him most (35:28).",
+        "ar": "تبدأ سورة فاطر بحمد الله فاطر السماوات والأرض، الذي جعل الملائكة رسلاً أولي أجنحة (الآية 1). وتذكّر الناس بأنهم الفقراء إلى الله وأنه الغني (الآية 15)، وتبيّن أن أشدّ الناس خشية له العلماء (الآية 28)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/fatir",
+        "ar": "https://qurangate.app/ar/surah/fatir"
+      }
+    },
+    {
+      "number": 36,
+      "slug": "yaseen",
+      "name": "Yaseen",
+      "nameAr": "يس",
+      "aka": [
+        "Surah Ya-Sin",
+        "Surah Yasin",
+        "Yaseen Sharif"
+      ],
+      "meaning": "Yaseen",
+      "revelation": "Meccan",
+      "ayahCount": 83,
+      "juzStart": 22,
+      "juzEnd": 23,
+      "pageStart": 440,
+      "pageEnd": 445,
+      "readingMinutes": 19,
+      "summary": {
+        "en": "Yaseen opens by swearing by the Wise Quran that the Prophet ﷺ is one of the messengers, on a straight path. It then tells of a town that rejected three messengers, and of a man who came running from the far end of the city to defend them and was admitted to Paradise after his death (36:20–27).",
+        "ar": "تبدأ السورة بالقسم بالقرآن الحكيم على أن النبي ﷺ من المرسلين على صراط مستقيم، ثم تقص خبر القرية التي كذّبت ثلاثة رسل، والرجل الذي جاء من أقصى المدينة يسعى ينصرهم، فأُدخل الجنة بعد موته (الآيات 20 إلى 27)."
+      },
+      "virtues": [
+        {
+          "text": "“Whoever recites a letter from the Book of Allah receives a good deed, and a good deed is multiplied by ten.”",
+          "source": "Jami' at-Tirmidhi 2910"
+        }
+      ],
+      "weakNote": "Two well-known sayings about Yaseen have weak chains. “Everything has a heart, and the heart of the Quran is Yasin” is in Jami' at-Tirmidhi 2887; at-Tirmidhi called it gharib and hadith scholars grade it weak. “Recite Yasin over your dying” is in Sunan Abi Dawud 3121; many scholars grade it weak, while some accepted acting on it.",
+      "url": {
+        "en": "https://qurangate.app/surah/yaseen",
+        "ar": "https://qurangate.app/ar/surah/yaseen"
+      }
+    },
+    {
+      "number": 37,
+      "slug": "as-saffat",
+      "name": "As-Saffat",
+      "nameAr": "الصافات",
+      "aka": [
+        "Surah Saffat",
+        "Those Ranged in Ranks"
+      ],
+      "meaning": "Those drawn up in Ranks",
+      "revelation": "Meccan",
+      "ayahCount": 182,
+      "juzStart": 23,
+      "juzEnd": 23,
+      "pageStart": 446,
+      "pageEnd": 452,
+      "readingMinutes": 22,
+      "summary": {
+        "en": "As-Saffat opens with an oath by those ranged in rows and affirms the oneness of Allah. It tells the story of Ibrahim (Abraham) and the command concerning his son (37:99-111), and briefly mentions Nuh (Noah), Musa (Moses), Harun, Ilyas, Lut (Lot) and Yunus (Jonah).",
+        "ar": "تبدأ سورة الصافات بالقسم بالصافات صفاً، وتقرر وحدانية الله. وتروي قصة إبراهيم عليه السلام والأمر بذبح ابنه (الآيات 99 إلى 111)، وتذكر بإيجاز نوحاً وموسى وهارون وإلياس ولوطاً ويونس عليهم السلام."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/as-saffat",
+        "ar": "https://qurangate.app/ar/surah/as-saffat"
+      }
+    },
+    {
+      "number": 38,
+      "slug": "sad",
+      "name": "Sad",
+      "nameAr": "ص",
+      "aka": [
+        "Surat Sad",
+        "Saad"
+      ],
+      "meaning": "The letter Saad",
+      "revelation": "Meccan",
+      "ayahCount": 88,
+      "juzStart": 23,
+      "juzEnd": 23,
+      "pageStart": 453,
+      "pageEnd": 458,
+      "readingMinutes": 19,
+      "summary": {
+        "en": "Sad opens with a disconnected letter and an oath by the Quran. It mentions several prophets, including Dawud (David), Sulayman (Solomon) and Ayyub (Job), and tells how Iblis refused to bow to Adam, showing the consequences of arrogance.",
+        "ar": "تبدأ سورة ص بحرف من الحروف المقطعة والقسم بالقرآن. وتذكر عدداً من الأنبياء، منهم داود وسليمان وأيوب عليهم السلام، وتروي امتناع إبليس عن السجود لآدم عليه السلام، مبيّنةً عاقبة الكبر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/sad",
+        "ar": "https://qurangate.app/ar/surah/sad"
+      }
+    },
+    {
+      "number": 39,
+      "slug": "az-zumar",
+      "name": "Az-Zumar",
+      "nameAr": "الزمر",
+      "aka": [
+        "Surah Zumar",
+        "The Groups",
+        "The Troops"
+      ],
+      "meaning": "The Groups",
+      "revelation": "Meccan",
+      "ayahCount": 75,
+      "juzStart": 23,
+      "juzEnd": 24,
+      "pageStart": 458,
+      "pageEnd": 467,
+      "readingMinutes": 31,
+      "summary": {
+        "en": "Az-Zumar calls to worship Allah alone with sincere devotion and shows the contrast between the believers and the deniers. It describes the groups led to Paradise and to the Fire on the Day of Judgement, and includes the verse calling people not to despair of Allah's mercy (39:53).",
+        "ar": "تدعو سورة الزمر إلى إخلاص العبادة لله وحده، وتقابل بين حال المؤمنين وحال المكذبين. وتصف سَوق الناس زمراً إلى الجنة وإلى النار يوم القيامة، وفيها الآية التي تنهى عن القنوط من رحمة الله (الآية 53)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/az-zumar",
+        "ar": "https://qurangate.app/ar/surah/az-zumar"
+      }
+    },
+    {
+      "number": 40,
+      "slug": "ghafir",
+      "name": "Ghafir",
+      "nameAr": "غافر",
+      "aka": [
+        "Surah Al-Mumin",
+        "Surat Ghafir",
+        "The Forgiver"
+      ],
+      "meaning": "The Forgiver",
+      "revelation": "Meccan",
+      "ayahCount": 85,
+      "juzStart": 24,
+      "juzEnd": 24,
+      "pageStart": 467,
+      "pageEnd": 476,
+      "readingMinutes": 32,
+      "summary": {
+        "en": "Ghafir opens with names of Allah, the Forgiver of sin and Acceptor of repentance. It tells of Musa (Moses) and Pharaoh, including the believing man from Pharaoh's household who spoke up (40:28), and contains the verse inviting people to call upon Allah (40:60).",
+        "ar": "تبدأ سورة غافر بأسماء الله غافر الذنب وقابل التوب. وتروي قصة موسى وفرعون، ومنها مؤمن آل فرعون الذي صدع بالحق (الآية 28)، وفيها الآية التي تدعو إلى دعاء الله وسؤاله (الآية 60)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ghafir",
+        "ar": "https://qurangate.app/ar/surah/ghafir"
+      }
+    },
+    {
+      "number": 41,
+      "slug": "fussilat",
+      "name": "Fussilat",
+      "nameAr": "فصلت",
+      "aka": [
+        "Surat Fussilat",
+        "Ha Mim Sajdah",
+        "Explained in Detail"
+      ],
+      "meaning": "Explained in detail",
+      "revelation": "Meccan",
+      "ayahCount": 54,
+      "juzStart": 24,
+      "juzEnd": 25,
+      "pageStart": 477,
+      "pageEnd": 482,
+      "readingMinutes": 21,
+      "summary": {
+        "en": "Fussilat describes the Quran as a revelation in clear Arabic and replies to those who turned away from it. It speaks of the creation of the heavens and earth, the people of Ad and Thamud, and the repelling of evil with what is better (41:34).",
+        "ar": "تصف سورة فصلت القرآن بأنه كتاب فُصّلت آياته قرآناً عربياً، وتردّ على المعرضين عنه. وتتحدث عن خلق السماوات والأرض، وعاد وثمود، والأمر بدفع السيئة بالتي هي أحسن (الآية 34)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/fussilat",
+        "ar": "https://qurangate.app/ar/surah/fussilat"
+      }
+    },
+    {
+      "number": 42,
+      "slug": "ash-shura",
+      "name": "Ash-Shura",
+      "nameAr": "الشورى",
+      "aka": [
+        "Surah Shura",
+        "Surat ash-Shura",
+        "The Consultation"
+      ],
+      "meaning": "Consultation",
+      "revelation": "Meccan",
+      "ayahCount": 53,
+      "juzStart": 25,
+      "juzEnd": 25,
+      "pageStart": 483,
+      "pageEnd": 489,
+      "readingMinutes": 23,
+      "summary": {
+        "en": "Ash-Shura teaches that revelation comes from Allah and that earlier prophets were given the same religion (42:13). It affirms that nothing is like Him (42:11) and describes believers as those who conduct their affairs by mutual consultation (42:38).",
+        "ar": "تبيّن سورة الشورى أن الوحي من عند الله وأن الدين الذي شرعه للأنبياء قبله واحد (الآية 13). وتقرر أن الله لا يشبهه شيء (الآية 11)، وتصف المؤمنين بأن أمرهم شورى بينهم (الآية 38)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ash-shura",
+        "ar": "https://qurangate.app/ar/surah/ash-shura"
+      }
+    },
+    {
+      "number": 43,
+      "slug": "az-zukhruf",
+      "name": "Az-Zukhruf",
+      "nameAr": "الزخرف",
+      "aka": [
+        "Surah Zukhruf",
+        "The Ornaments of Gold",
+        "Gold Adornments"
+      ],
+      "meaning": "Ornaments of gold",
+      "revelation": "Meccan",
+      "ayahCount": 89,
+      "juzStart": 25,
+      "juzEnd": 25,
+      "pageStart": 489,
+      "pageEnd": 495,
+      "readingMinutes": 22,
+      "summary": {
+        "en": "Az-Zukhruf criticises blind imitation of ancestors and the idea that worldly wealth shows honour before Allah. It recalls Ibrahim (Abraham) rejecting his people's worship, Musa (Moses) and Pharaoh, and Isa (Jesus), and describes the state of the righteous in Paradise.",
+        "ar": "تنتقد سورة الزخرف تقليد الآباء تقليداً أعمى، وتردّ على من جعل الغنى الدنيوي دليلاً على الكرامة عند الله. وتذكر براءة إبراهيم عليه السلام من عبادة قومه، وقصة موسى مع فرعون، وعيسى عليهما السلام، وتصف حال المتقين في الجنة."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/az-zukhruf",
+        "ar": "https://qurangate.app/ar/surah/az-zukhruf"
+      }
+    },
+    {
+      "number": 44,
+      "slug": "ad-dukhan",
+      "name": "Ad-Dukhan",
+      "nameAr": "الدخان",
+      "aka": [
+        "Surah Dukhan",
+        "The Smoke"
+      ],
+      "meaning": "The Smoke",
+      "revelation": "Meccan",
+      "ayahCount": 59,
+      "juzStart": 25,
+      "juzEnd": 25,
+      "pageStart": 496,
+      "pageEnd": 498,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Surah Ad-Dukhan opens with the blessed night in which the Quran was sent down, warns of a day when the sky brings a visible smoke, recalls Pharaoh and his people, and closes with the contrast between the tree of Zaqqum and the gardens of the God-fearing.",
+        "ar": "تبدأ سورة الدخان بذكر الليلة المباركة التي أُنزل فيها القرآن، وتنذر بيوم تأتي السماء فيه بدخان مبين، وتذكر فرعون وقومه، وتُختم بالمقابلة بين شجرة الزقوم وجنات المتقين."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ad-dukhan",
+        "ar": "https://qurangate.app/ar/surah/ad-dukhan"
+      }
+    },
+    {
+      "number": 45,
+      "slug": "al-jathiyah",
+      "name": "Al-Jathiyah",
+      "nameAr": "الجاثية",
+      "aka": [
+        "Surah Jathiyah",
+        "Surat al-Jathiya",
+        "The Crouching"
+      ],
+      "meaning": "Crouching",
+      "revelation": "Meccan",
+      "ayahCount": 37,
+      "juzStart": 25,
+      "juzEnd": 25,
+      "pageStart": 499,
+      "pageEnd": 502,
+      "readingMinutes": 13,
+      "summary": {
+        "en": "Al-Jathiyah points to signs in the heavens, the earth, the alternation of night and day, and the animals, as proof for those who reason. It mentions the Children of Israel and describes every nation kneeling on the Day of Judgement, called to its record (45:28).",
+        "ar": "تشير سورة الجاثية إلى آيات الله في السماوات والأرض واختلاف الليل والنهار والدواب لقومٍ يعقلون. وتذكر بني إسرائيل، وتصف يوم القيامة حين ترى كل أمة جاثية تُدعى إلى كتابها (الآية 28)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-jathiyah",
+        "ar": "https://qurangate.app/ar/surah/al-jathiyah"
+      }
+    },
+    {
+      "number": 46,
+      "slug": "al-ahqaf",
+      "name": "Al-Ahqaf",
+      "nameAr": "الأحقاف",
+      "aka": [
+        "Surah Ahqaf",
+        "The Wind-Curved Sandhills",
+        "The Dunes"
+      ],
+      "meaning": "The Dunes",
+      "revelation": "Meccan",
+      "ayahCount": 35,
+      "juzStart": 26,
+      "juzEnd": 26,
+      "pageStart": 502,
+      "pageEnd": 506,
+      "readingMinutes": 17,
+      "summary": {
+        "en": "Al-Ahqaf tells of the people of Ad, who lived at Al-Ahqaf and were warned by their prophet Hud. It commands kindness to parents (46:15) and recounts a group of jinn who listened to the Quran, believed, and called their people to it (46:29-32).",
+        "ar": "تروي سورة الأحقاف قصة قوم عاد الذين كانوا بالأحقاف وأنذرهم نبيهم هود عليه السلام. وفيها الوصية بالوالدين إحساناً (الآية 15)، وخبر نفر من الجن استمعوا إلى القرآن فآمنوا ودعوا قومهم (الآيات 29 إلى 32)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ahqaf",
+        "ar": "https://qurangate.app/ar/surah/al-ahqaf"
+      }
+    },
+    {
+      "number": 47,
+      "slug": "muhammad",
+      "name": "Muhammad",
+      "nameAr": "محمد",
+      "aka": [
+        "Surat Muhammad",
+        "Al-Qital",
+        "The Fighting"
+      ],
+      "meaning": "Muhammad",
+      "revelation": "Medinan",
+      "ayahCount": 38,
+      "juzStart": 26,
+      "juzEnd": 26,
+      "pageStart": 507,
+      "pageEnd": 510,
+      "readingMinutes": 14,
+      "summary": {
+        "en": "Surah Muhammad is named after the Prophet ﷺ, who is mentioned by name in verse 2. It contrasts believers with those who deny, gives rules for dealing with enemies in battle, exposes the hypocrites, and calls the believers to reflect on the Quran (47:24).",
+        "ar": "سُمّيت سورة محمد باسم النبي ﷺ المذكور في الآية الثانية. وتقابل بين المؤمنين والكافرين، وتبيّن أحكام التعامل مع الأعداء في القتال، وتكشف المنافقين، وتدعو المؤمنين إلى تدبّر القرآن (الآية 24)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/muhammad",
+        "ar": "https://qurangate.app/ar/surah/muhammad"
+      }
+    },
+    {
+      "number": 48,
+      "slug": "al-fath",
+      "name": "Al-Fath",
+      "nameAr": "الفتح",
+      "aka": [
+        "Surah Fath",
+        "The Victory"
+      ],
+      "meaning": "The Victory",
+      "revelation": "Medinan",
+      "ayahCount": 29,
+      "juzStart": 26,
+      "juzEnd": 26,
+      "pageStart": 511,
+      "pageEnd": 515,
+      "readingMinutes": 15,
+      "summary": {
+        "en": "Surah Al-Fath was revealed after the Treaty of Hudaybiyyah and calls it a clear victory. It praises those who gave the pledge under the tree, speaks of those who stayed behind, and ends with a description of the Prophet ﷺ and his companions.",
+        "ar": "نزلت سورة الفتح بعد صلح الحديبية وسمّته فتحاً مبيناً. تثني على أهل بيعة الرضوان تحت الشجرة، وتذكر المخلَّفين، وتُختم بوصف النبي ﷺ وأصحابه."
+      },
+      "virtues": [
+        {
+          "text": "When it was revealed, the Prophet ﷺ said that a surah had been sent down to him that night which was dearer to him than everything the sun rises upon, and he recited its opening.",
+          "source": "Sahih al-Bukhari 4177"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-fath",
+        "ar": "https://qurangate.app/ar/surah/al-fath"
+      }
+    },
+    {
+      "number": 49,
+      "slug": "al-hujurat",
+      "name": "Al-Hujurat",
+      "nameAr": "الحجرات",
+      "aka": [
+        "Surah Hujurat",
+        "The Private Apartments"
+      ],
+      "meaning": "The Inner Apartments",
+      "revelation": "Medinan",
+      "ayahCount": 18,
+      "juzStart": 26,
+      "juzEnd": 26,
+      "pageStart": 515,
+      "pageEnd": 517,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Surah Al-Hujurat is a short surah of manners: respect for the Prophet ﷺ, verifying news before acting on it, making peace between believers, and avoiding mockery, suspicion, spying and backbiting. It states that the most honoured with Allah is the most God-fearing (49:13).",
+        "ar": "سورة الحجرات سورة الآداب: توقير النبي ﷺ، والتثبّت من الأخبار، والإصلاح بين المؤمنين، واجتناب السخرية وسوء الظن والتجسس والغيبة. وفيها أن أكرم الناس عند الله أتقاهم (الآية 13)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-hujurat",
+        "ar": "https://qurangate.app/ar/surah/al-hujurat"
+      }
+    },
+    {
+      "number": 50,
+      "slug": "qaf",
+      "name": "Qaf",
+      "nameAr": "ق",
+      "aka": [
+        "Surah Qaaf",
+        "Surat Qaf"
+      ],
+      "meaning": "The letter Qaaf",
+      "revelation": "Meccan",
+      "ayahCount": 45,
+      "juzStart": 26,
+      "juzEnd": 26,
+      "pageStart": 518,
+      "pageEnd": 520,
+      "readingMinutes": 10,
+      "summary": {
+        "en": "Surah Qaf deals with death and resurrection: the angels who record every word, the moment of death, the blowing of the trumpet and the scene of judgement. It reminds the reader that Allah is nearer to a person than the jugular vein (50:16).",
+        "ar": "سورة ق في الموت والبعث: الملَكان اللذان يكتبان كل قول، وسكرة الموت، والنفخ في الصور، ومشهد الحساب. وفيها أن الله أقرب إلى الإنسان من حبل الوريد (الآية 16)."
+      },
+      "virtues": [
+        {
+          "text": "A woman among the companions said she learned Surah Qaf from the mouth of the Prophet ﷺ, because he recited it on the pulpit every Friday when addressing the people.",
+          "source": "Sahih Muslim 873"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/qaf",
+        "ar": "https://qurangate.app/ar/surah/qaf"
+      }
+    },
+    {
+      "number": 51,
+      "slug": "adh-dhariyat",
+      "name": "Adh-Dhariyat",
+      "nameAr": "الذاريات",
+      "aka": [
+        "Surah Dhariyat",
+        "The Winnowing Winds",
+        "The Scattering Winds"
+      ],
+      "meaning": "The Winnowing Winds",
+      "revelation": "Meccan",
+      "ayahCount": 60,
+      "juzStart": 26,
+      "juzEnd": 27,
+      "pageStart": 520,
+      "pageEnd": 523,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Adh-Dhariyat opens with oaths by the winds and affirms the certainty of the Judgement. It tells of the honoured guests of Ibrahim (Abraham), and of Lut (Lot), Musa (Moses), Ad, Thamud and Nuh (Noah), and states the purpose of creation: worship (51:56).",
+        "ar": "تبدأ سورة الذاريات بالقسم بالرياح، وتقرر يقين الجزاء. وتروي قصة ضيف إبراهيم المكرمين عليه السلام، وتذكر لوطاً وموسى وعاداً وثمود ونوحاً عليهم السلام، وتبيّن الغاية من الخلق وهي العبادة (الآية 56)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/adh-dhariyat",
+        "ar": "https://qurangate.app/ar/surah/adh-dhariyat"
+      }
+    },
+    {
+      "number": 52,
+      "slug": "at-tur",
+      "name": "At-Tur",
+      "nameAr": "الطور",
+      "aka": [
+        "Surah Tur",
+        "The Mount"
+      ],
+      "meaning": "The Mount",
+      "revelation": "Meccan",
+      "ayahCount": 49,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 523,
+      "pageEnd": 525,
+      "readingMinutes": 8,
+      "summary": {
+        "en": "At-Tur begins with an oath by Mount Sinai, the Book, and the House frequented, affirming that the punishment is certain. It describes the state of the God-fearing in Paradise and answers the accusations made against the Prophet ﷺ, that he was a poet or a soothsayer.",
+        "ar": "تبدأ سورة الطور بالقسم بالطور والكتاب المسطور والبيت المعمور، وتقرر وقوع العذاب. وتصف حال المتقين في الجنة، وتردّ على اتهامات المشركين للنبي ﷺ بأنه شاعر أو كاهن."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tur",
+        "ar": "https://qurangate.app/ar/surah/at-tur"
+      }
+    },
+    {
+      "number": 53,
+      "slug": "an-najm",
+      "name": "An-Najm",
+      "nameAr": "النجم",
+      "aka": [
+        "Surah Najm",
+        "The Star"
+      ],
+      "meaning": "The Star",
+      "revelation": "Meccan",
+      "ayahCount": 62,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 526,
+      "pageEnd": 528,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "An-Najm affirms that the Prophet ﷺ neither erred nor spoke from desire, and describes his vision of Jibril (Gabriel) (53:1-18). It rejects the idols Al-Lat, Al-Uzza and Manat (53:19-23) and ends with a verse calling to prostrate and worship (53:62).",
+        "ar": "تقرر سورة النجم أن النبي ﷺ ما ضلّ وما غوى وما ينطق عن الهوى، وتصف رؤيته لجبريل عليه السلام (الآيات 1 إلى 18). وتنكر عبادة اللات والعزى ومناة (الآيات 19 إلى 23)، وتُختم بالأمر بالسجود والعبادة (الآية 62)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-najm",
+        "ar": "https://qurangate.app/ar/surah/an-najm"
+      }
+    },
+    {
+      "number": 54,
+      "slug": "al-qamar",
+      "name": "Al-Qamar",
+      "nameAr": "القمر",
+      "aka": [
+        "Surah Qamar",
+        "The Moon"
+      ],
+      "meaning": "The Moon",
+      "revelation": "Meccan",
+      "ayahCount": 55,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 528,
+      "pageEnd": 531,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Al-Qamar opens with the nearness of the Hour and the splitting of the moon (54:1). It briefly recounts the peoples of Nuh (Noah), Ad, Thamud, Lut (Lot) and Pharaoh, and repeats the verse that Allah has made the Quran easy to remember.",
+        "ar": "تبدأ سورة القمر باقتراب الساعة وانشقاق القمر (الآية 1). وتذكر بإيجاز أقوام نوح وعاد وثمود ولوط وآل فرعون، وتكرر آية تيسير القرآن للذكر (الآيات 17 و22 و32 و40)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qamar",
+        "ar": "https://qurangate.app/ar/surah/al-qamar"
+      }
+    },
+    {
+      "number": 55,
+      "slug": "ar-rahman",
+      "name": "Ar-Rahman",
+      "nameAr": "الرحمن",
+      "aka": [
+        "Surah Rahman",
+        "Surah Rehman",
+        "Surat ar-Rahman"
+      ],
+      "meaning": "The Beneficent",
+      "revelation": "Medinan",
+      "ayahCount": 78,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 531,
+      "pageEnd": 534,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Ar-Rahman opens with a single name of Allah, then lists His favours: He taught the Quran, created man, taught him speech, set the sun and moon on their courses, raised the sky and set the balance. After each group of favours comes the refrain, addressed to both humans and jinn.",
+        "ar": "تبدأ السورة باسم الله الرحمن، ثم تعدّد نعمه: علّم القرآن، وخلق الإنسان وعلّمه البيان، والشمس والقمر بحسبان، والسماء رفعها ووضع الميزان. وبعد كل طائفة من النعم تأتي الآية المتكررة خطاباً للإنس والجن."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ recited Ar-Rahman to his companions and they stayed silent. He said: “I recited it to the jinn and they responded better than you. Every time I reached ‘Which of the favours of your Lord will you deny?’ they said: ‘We deny none of Your favours, our Lord. To You is all praise.’”",
+          "source": "Jami' at-Tirmidhi 3291"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ar-rahman",
+        "ar": "https://qurangate.app/ar/surah/ar-rahman"
+      }
+    },
+    {
+      "number": 56,
+      "slug": "al-waqiah",
+      "name": "Al-Waqiah",
+      "nameAr": "الواقعة",
+      "aka": [
+        "Surah Waqiah",
+        "Surat al-Waqi'ah",
+        "Surah Waqia"
+      ],
+      "meaning": "The Inevitable",
+      "revelation": "Meccan",
+      "ayahCount": 96,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 534,
+      "pageEnd": 537,
+      "readingMinutes": 10,
+      "summary": {
+        "en": "Al-Waqiah opens with the Event itself, the Day of Judgement, and states that its coming cannot be denied (56:1–2). People are then divided into three: the foremost, brought near to Allah; the companions of the right; and the companions of the left.",
+        "ar": "تبدأ السورة بذكر الواقعة، يوم القيامة، وأن وقوعها لا كذب فيه (الآيتان 1 و2)، ثم تقسم الناس ثلاثة أزواج: السابقون المقرّبون، وأصحاب اليمين، وأصحاب الشمال."
+      },
+      "virtues": [
+        {
+          "text": "Abu Bakr said, “O Messenger of Allah, you have gone grey.” He ﷺ said: “Hud, Al-Waqi'ah, Al-Mursalat, 'Amma yatasa'alun and Idha ash-shamsu kuwwirat have made me grey.”",
+          "source": "Jami' at-Tirmidhi 3297"
+        }
+      ],
+      "weakNote": "The widely shared report that whoever reads Al-Waqiah every night will never suffer poverty is attributed to Ibn Mas'ud, and hadith scholars grade it weak.",
+      "url": {
+        "en": "https://qurangate.app/surah/al-waqiah",
+        "ar": "https://qurangate.app/ar/surah/al-waqiah"
+      }
+    },
+    {
+      "number": 57,
+      "slug": "al-hadid",
+      "name": "Al-Hadid",
+      "nameAr": "الحديد",
+      "aka": [
+        "Surah Hadid",
+        "The Iron"
+      ],
+      "meaning": "The Iron",
+      "revelation": "Medinan",
+      "ayahCount": 29,
+      "juzStart": 27,
+      "juzEnd": 27,
+      "pageStart": 537,
+      "pageEnd": 541,
+      "readingMinutes": 15,
+      "summary": {
+        "en": "Surah Al-Hadid opens with the glorification of Allah by everything in the heavens and the earth, calls the believers to faith and to spending in His cause, describes the light of the believers on the Day of Judgement, and compares the life of this world to rain whose growth soon withers.",
+        "ar": "تبدأ سورة الحديد بتسبيح ما في السماوات والأرض لله، وتدعو المؤمنين إلى الإيمان والإنفاق في سبيله، وتصف نور المؤمنين يوم القيامة، وتمثّل الحياة الدنيا بغيث يُعجب نباتُه ثم يصير حطاماً."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-hadid",
+        "ar": "https://qurangate.app/ar/surah/al-hadid"
+      }
+    },
+    {
+      "number": 58,
+      "slug": "al-mujadila",
+      "name": "Al-Mujadila",
+      "nameAr": "المجادلة",
+      "aka": [
+        "Surah Mujadila",
+        "The Pleading Woman",
+        "The Disputer"
+      ],
+      "meaning": "The Pleading Woman",
+      "revelation": "Medinan",
+      "ayahCount": 22,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 542,
+      "pageEnd": 545,
+      "readingMinutes": 13,
+      "summary": {
+        "en": "Al-Mujadila begins with the woman who disputed with the Prophet ﷺ about her husband and Allah's hearing of her plea (58:1), and gives the ruling on zihar. It also teaches etiquette in gatherings, warns against secret plotting, and describes loyalty to Allah and His Messenger ﷺ.",
+        "ar": "تبدأ سورة المجادلة بالمرأة التي جادلت النبي ﷺ في شأن زوجها وسماع الله شكواها (الآية 1)، وتبيّن حكم الظهار. وتعلّم آداب المجالس، وتحذّر من التناجي بالإثم، وتصف الولاء لله ولرسوله ﷺ."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-mujadila",
+        "ar": "https://qurangate.app/ar/surah/al-mujadila"
+      }
+    },
+    {
+      "number": 59,
+      "slug": "al-hashr",
+      "name": "Al-Hashr",
+      "nameAr": "الحشر",
+      "aka": [
+        "Surah Hashr",
+        "The Gathering"
+      ],
+      "meaning": "The Exile",
+      "revelation": "Medinan",
+      "ayahCount": 24,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 545,
+      "pageEnd": 548,
+      "readingMinutes": 12,
+      "summary": {
+        "en": "Surah Al-Hashr recounts the expulsion of Banu an-Nadir from Madinah, sets out how the gains were to be shared, praises the Emigrants and the Helpers, and ends with three verses that list many of the names of Allah (59:22–24).",
+        "ar": "تذكر سورة الحشر إجلاء بني النضير عن المدينة، وتبيّن قسمة الفيء، وتثني على المهاجرين والأنصار، وتُختم بثلاث آيات فيها كثير من أسماء الله الحسنى (الآيات 22–24)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-hashr",
+        "ar": "https://qurangate.app/ar/surah/al-hashr"
+      }
+    },
+    {
+      "number": 60,
+      "slug": "al-mumtahanah",
+      "name": "Al-Mumtahanah",
+      "nameAr": "الممتحنة",
+      "aka": [
+        "Surah Mumtahanah",
+        "She That Is Examined"
+      ],
+      "meaning": "She that is to be examined",
+      "revelation": "Medinan",
+      "ayahCount": 13,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 549,
+      "pageEnd": 551,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Al-Mumtahanah advises believers not to take those hostile to them as close allies, and cites Ibrahim (Abraham) and his companions as an example (60:4). It affirms that Allah does not forbid kindness and justice to peaceful non-Muslims (60:8) and addresses women who migrated as believers.",
+        "ar": "توجّه سورة الممتحنة المؤمنين إلى ألا يتخذوا أعداءهم أولياء، وتضرب مثلاً بإبراهيم عليه السلام ومن معه (الآية 4). وتقرر أن الله لا ينهى عن البرّ والقسط مع المسالمين من غير المسلمين (الآية 8)، وتتناول شأن النساء المؤمنات المهاجرات."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-mumtahanah",
+        "ar": "https://qurangate.app/ar/surah/al-mumtahanah"
+      }
+    },
+    {
+      "number": 61,
+      "slug": "as-saff",
+      "name": "As-Saff",
+      "nameAr": "الصف",
+      "aka": [
+        "Surah Saff",
+        "The Ranks",
+        "The Battle Array"
+      ],
+      "meaning": "The Ranks",
+      "revelation": "Medinan",
+      "ayahCount": 14,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 551,
+      "pageEnd": 552,
+      "readingMinutes": 6,
+      "summary": {
+        "en": "As-Saff criticises saying what one does not do and praises believers who fight in Allah's cause in solid ranks (61:2-4). It recalls Musa (Moses) and Isa (Jesus) addressing the Children of Israel, and urges believers to be helpers of Allah (61:14).",
+        "ar": "تنكر سورة الصف قول ما لا يُفعل، وتثني على المؤمنين الذين يقاتلون في سبيل الله صفاً كأنهم بنيان مرصوص (الآيات 2 إلى 4). وتذكر مخاطبة موسى وعيسى عليهما السلام لبني إسرائيل، وتحثّ المؤمنين على أن يكونوا أنصار الله (الآية 14)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/as-saff",
+        "ar": "https://qurangate.app/ar/surah/as-saff"
+      }
+    },
+    {
+      "number": 62,
+      "slug": "al-jumuah",
+      "name": "Al-Jumu'ah",
+      "nameAr": "الجمعة",
+      "aka": [
+        "Surah Jumuah",
+        "Surah Juma",
+        "Friday"
+      ],
+      "meaning": "Friday",
+      "revelation": "Medinan",
+      "ayahCount": 11,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 553,
+      "pageEnd": 554,
+      "readingMinutes": 5,
+      "summary": {
+        "en": "Surah Al-Jumu'ah speaks of the sending of the Prophet ﷺ to teach the Book and wisdom, warns against carrying knowledge without acting on it, and commands the believers to leave trade and hurry to the remembrance of Allah when the call is made for the Friday prayer.",
+        "ar": "تذكر سورة الجمعة بعثة النبي ﷺ معلّماً للكتاب والحكمة، وتحذّر من حمل العلم بلا عمل، وتأمر المؤمنين بترك البيع والسعي إلى ذكر الله إذا نودي للصلاة من يوم الجمعة."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ used to recite Surah Al-Jumu'ah and Surah Al-Munafiqun in the Friday prayer.",
+          "source": "Sahih Muslim 877"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-jumuah",
+        "ar": "https://qurangate.app/ar/surah/al-jumuah"
+      }
+    },
+    {
+      "number": 63,
+      "slug": "al-munafiqun",
+      "name": "Al-Munafiqun",
+      "nameAr": "المنافقون",
+      "aka": [
+        "Surah Munafiqun",
+        "The Hypocrites"
+      ],
+      "meaning": "The Hypocrites",
+      "revelation": "Medinan",
+      "ayahCount": 11,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 554,
+      "pageEnd": 555,
+      "readingMinutes": 5,
+      "summary": {
+        "en": "Al-Munafiqun describes the hypocrites: their solemn oaths, their appearance, and the gap between what they say and what they hold inside. It ends by warning believers not to let wealth and children distract them from the remembrance of Allah (63:9-10).",
+        "ar": "تصف سورة المنافقون حال المنافقين: أيمانهم الكاذبة ومظهرهم والفرق بين ما يقولون وما يضمرون. وتُختم بتحذير المؤمنين من أن تلهيهم أموالهم وأولادهم عن ذكر الله (الآيتان 9 و10)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-munafiqun",
+        "ar": "https://qurangate.app/ar/surah/al-munafiqun"
+      }
+    },
+    {
+      "number": 64,
+      "slug": "at-taghabun",
+      "name": "At-Taghabun",
+      "nameAr": "التغابن",
+      "aka": [
+        "Surah Taghabun",
+        "Mutual Loss and Gain",
+        "The Mutual Disillusion"
+      ],
+      "meaning": "Mutual Disillusion",
+      "revelation": "Medinan",
+      "ayahCount": 18,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 556,
+      "pageEnd": 557,
+      "readingMinutes": 7,
+      "summary": {
+        "en": "At-Taghabun opens with all creation glorifying Allah and speaks of the Day of Mutual Loss and Gain (64:9). It teaches that no calamity strikes except by Allah's permission, and that spouses and children can be a test, urging reliance on Allah and fear of Him as far as one is able (64:14-16).",
+        "ar": "تبدأ سورة التغابن بتسبيح كل ما في الخلق لله، وتذكر يوم التغابن (الآية 9). وتبيّن أنه لا تصيب مصيبة إلا بإذن الله، وأن الأزواج والأولاد قد يكونون فتنة، وتحثّ على التوكل على الله وتقواه ما استطاع المرء (الآيات 14 إلى 16)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-taghabun",
+        "ar": "https://qurangate.app/ar/surah/at-taghabun"
+      }
+    },
+    {
+      "number": 65,
+      "slug": "at-talaq",
+      "name": "At-Talaq",
+      "nameAr": "الطلاق",
+      "aka": [
+        "Surah Talaq",
+        "Divorce"
+      ],
+      "meaning": "Divorce",
+      "revelation": "Medinan",
+      "ayahCount": 12,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 558,
+      "pageEnd": 559,
+      "readingMinutes": 8,
+      "summary": {
+        "en": "At-Talaq sets out rulings of divorce: the waiting period (iddah), the housing and maintenance owed to the wife, and the care of nursing children. Between these rulings it repeatedly reminds the reader to fear Allah, who provides a way out and sustenance for those who do (65:2-3).",
+        "ar": "تبيّن سورة الطلاق أحكام الطلاق: العدة، وسكنى المطلقة ونفقتها، ورعاية الأولاد الرضّع. وتذكّر في أثناء ذلك بتقوى الله الذي يجعل لمن اتقاه مخرجاً ويرزقه من حيث لا يحتسب (الآيتان 2 و3)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-talaq",
+        "ar": "https://qurangate.app/ar/surah/at-talaq"
+      }
+    },
+    {
+      "number": 66,
+      "slug": "at-tahrim",
+      "name": "At-Tahrim",
+      "nameAr": "التحريم",
+      "aka": [
+        "Surah Tahrim",
+        "The Prohibition"
+      ],
+      "meaning": "The Prohibition",
+      "revelation": "Medinan",
+      "ayahCount": 12,
+      "juzStart": 28,
+      "juzEnd": 28,
+      "pageStart": 560,
+      "pageEnd": 561,
+      "readingMinutes": 7,
+      "summary": {
+        "en": "At-Tahrim addresses matters in the household of the Prophet ﷺ and calls believers to sincere repentance (66:8) and to protect themselves and their families (66:6). It ends with examples: the wives of Nuh (Noah) and Lut (Lot), the wife of Pharaoh, and Maryam (Mary).",
+        "ar": "تتناول سورة التحريم شؤوناً في بيت النبي ﷺ، وتدعو المؤمنين إلى التوبة النصوح (الآية 8) ووقاية أنفسهم وأهليهم (الآية 6). وتُختم بضرب الأمثال: امرأتي نوح ولوط، وامرأة فرعون، ومريم عليها السلام."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tahrim",
+        "ar": "https://qurangate.app/ar/surah/at-tahrim"
+      }
+    },
+    {
+      "number": 67,
+      "slug": "al-mulk",
+      "name": "Al-Mulk",
+      "nameAr": "الملك",
+      "aka": [
+        "Surah Mulk",
+        "Tabarak",
+        "Surat al-Mulk"
+      ],
+      "meaning": "The Sovereignty",
+      "revelation": "Meccan",
+      "ayahCount": 30,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 562,
+      "pageEnd": 564,
+      "readingMinutes": 9,
+      "summary": {
+        "en": "Al-Mulk opens by declaring that all sovereignty is in Allah's hand (67:1) and spends its 30 verses pointing at creation as evidence: seven heavens without a flaw, stars as lamps, birds held up in the sky by nothing but the Most Merciful.",
+        "ar": "تبدأ السورة بتمجيد الله الذي بيده الملك (الآية 1)، ثم تلفت النظر إلى آيات الخلق: سبع سماوات طباقاً لا تفاوت فيها، ونجوم زُيّنت بها السماء، وطير صافّات في الجو ما يمسكهن إلا الرحمن."
+      },
+      "virtues": [
+        {
+          "text": "“A surah of the Quran of thirty verses interceded for a man until he was forgiven. It is: Blessed is He in whose hand is the dominion.”",
+          "source": "Sunan Abi Dawud 1400; Jami' at-Tirmidhi 2891 (graded hasan)"
+        },
+        {
+          "text": "The Prophet ﷺ would not sleep until he had recited Alif Lam Mim Tanzil (As-Sajdah) and Tabarak alladhi bi-yadihil-mulk (Al-Mulk).",
+          "source": "Jami' at-Tirmidhi 2892"
+        }
+      ],
+      "weakNote": "A narration in which the Prophet ﷺ calls Al-Mulk “the protector, the deliverer from the punishment of the grave” is in Jami' at-Tirmidhi 2890; at-Tirmidhi graded it hasan gharib and some scholars consider its chain weak.",
+      "url": {
+        "en": "https://qurangate.app/surah/al-mulk",
+        "ar": "https://qurangate.app/ar/surah/al-mulk"
+      }
+    },
+    {
+      "number": 68,
+      "slug": "al-qalam",
+      "name": "Al-Qalam",
+      "nameAr": "القلم",
+      "aka": [
+        "Surah Qalam",
+        "The Pen"
+      ],
+      "meaning": "The Pen",
+      "revelation": "Meccan",
+      "ayahCount": 52,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 564,
+      "pageEnd": 566,
+      "readingMinutes": 8,
+      "summary": {
+        "en": "Al-Qalam opens with the letter nun and an oath by the pen, and affirms that the Prophet ﷺ is not mad and is of great character (68:4). It gives the parable of the owners of the garden (68:17-33) and warns those who deny.",
+        "ar": "تبدأ سورة القلم بحرف النون والقسم بالقلم، وتنفي عن النبي ﷺ الجنون وتشهد له بخلق عظيم (الآية 4). وتضرب مثل أصحاب الجنة (الآيات 17 إلى 33)، وتحذّر المكذبين."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qalam",
+        "ar": "https://qurangate.app/ar/surah/al-qalam"
+      }
+    },
+    {
+      "number": 69,
+      "slug": "al-haqqah",
+      "name": "Al-Haqqah",
+      "nameAr": "الحاقة",
+      "aka": [
+        "Surah Haqqah",
+        "The Inevitable",
+        "The Reality"
+      ],
+      "meaning": "The Reality",
+      "revelation": "Meccan",
+      "ayahCount": 52,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 566,
+      "pageEnd": 568,
+      "readingMinutes": 7,
+      "summary": {
+        "en": "Al-Haqqah speaks of the inevitable Reality, the Day of Judgement. It recalls the destruction of Thamud, Ad, Pharaoh and the people of Nuh (Noah), describes those given their record in the right hand and the left, and affirms that the Quran is the word of a noble messenger, not of a poet.",
+        "ar": "تتحدث سورة الحاقة عن الساعة الحاقة. وتذكر إهلاك ثمود وعاد وفرعون وقوم نوح عليه السلام، وتصف من يؤتى كتابه بيمينه ومن يؤتاه بشماله، وتقرر أن القرآن قول رسول كريم وليس قول شاعر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-haqqah",
+        "ar": "https://qurangate.app/ar/surah/al-haqqah"
+      }
+    },
+    {
+      "number": 70,
+      "slug": "al-maarij",
+      "name": "Al-Maarij",
+      "nameAr": "المعارج",
+      "aka": [
+        "Surah Maarij",
+        "Surat al-Ma'arij",
+        "The Ascending Stairways"
+      ],
+      "meaning": "The Ascending Stairways",
+      "revelation": "Meccan",
+      "ayahCount": 44,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 568,
+      "pageEnd": 570,
+      "readingMinutes": 6,
+      "summary": {
+        "en": "Al-Maarij speaks of the punishment that will come to the deniers and of Allah, Lord of the ways of ascent. It describes man as restless by nature (70:19) and lists qualities of those who are saved, among them constancy in prayer, giving to the needy, and guarding their trusts (70:22-35).",
+        "ar": "تتحدث سورة المعارج عن عذاب يقع بالكافرين، وعن الله ذي المعارج. وتصف الإنسان بأنه خُلق هلوعاً (الآية 19)، وتعدّد صفات الناجين: المداومة على الصلاة، والإنفاق على المحتاجين، ورعاية الأمانات (الآيات 22 إلى 35)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-maarij",
+        "ar": "https://qurangate.app/ar/surah/al-maarij"
+      }
+    },
+    {
+      "number": 71,
+      "slug": "nuh",
+      "name": "Nuh",
+      "nameAr": "نوح",
+      "aka": [
+        "Surah Nooh",
+        "Noah"
+      ],
+      "meaning": "Noah",
+      "revelation": "Meccan",
+      "ayahCount": 28,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 570,
+      "pageEnd": 571,
+      "readingMinutes": 6,
+      "summary": {
+        "en": "Surah Nuh is the account of the Prophet Nuh (Noah) in his own words: calling his people night and day, in public and in private, promising them rain, wealth and children if they sought forgiveness, and finally his prayer when they refused.",
+        "ar": "سورة نوح هي خبر نبي الله نوح عليه السلام على لسانه: دعوته قومه ليلاً ونهاراً، سراً وجهاراً، ووعده لهم بالغيث والأموال والبنين إن استغفروا ربهم، ثم دعاؤه حين أعرضوا."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/nuh",
+        "ar": "https://qurangate.app/ar/surah/nuh"
+      }
+    },
+    {
+      "number": 72,
+      "slug": "al-jinn",
+      "name": "Al-Jinn",
+      "nameAr": "الجن",
+      "aka": [
+        "Surah Jinn",
+        "The Jinn"
+      ],
+      "meaning": "The Jinn",
+      "revelation": "Meccan",
+      "ayahCount": 28,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 572,
+      "pageEnd": 573,
+      "readingMinutes": 7,
+      "summary": {
+        "en": "Surah Al-Jinn reports what a group of jinn said after they heard the Quran and believed in it, and then states that mosques belong to Allah alone and that knowledge of the unseen is His.",
+        "ar": "تحكي سورة الجن ما قاله نفر من الجن بعد أن استمعوا إلى القرآن فآمنوا به، ثم تقرّر أن المساجد لله وحده وأن علم الغيب له سبحانه."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-jinn",
+        "ar": "https://qurangate.app/ar/surah/al-jinn"
+      }
+    },
+    {
+      "number": 73,
+      "slug": "al-muzzammil",
+      "name": "Al-Muzzammil",
+      "nameAr": "المزمل",
+      "aka": [
+        "Surah Muzammil",
+        "Surah Muzzammil",
+        "The Enshrouded One"
+      ],
+      "meaning": "The Enshrouded One",
+      "revelation": "Meccan",
+      "ayahCount": 20,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 574,
+      "pageEnd": 575,
+      "readingMinutes": 5,
+      "summary": {
+        "en": "Surah Al-Muzzammil commands the Prophet ﷺ to stand in prayer at night and to recite the Quran in a measured way, calls for patience with those who deny, and ends with a long verse that eases the night prayer and tells the believers to recite what is easy for them.",
+        "ar": "تأمر سورة المزمل النبي ﷺ بقيام الليل وترتيل القرآن ترتيلاً، وبالصبر على المكذّبين، وتُختم بآية طويلة فيها التخفيف في قيام الليل والأمر بقراءة ما تيسّر من القرآن."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-muzzammil",
+        "ar": "https://qurangate.app/ar/surah/al-muzzammil"
+      }
+    },
+    {
+      "number": 74,
+      "slug": "al-muddaththir",
+      "name": "Al-Muddaththir",
+      "nameAr": "المدثر",
+      "aka": [
+        "Surah Muddaththir",
+        "The Cloaked One",
+        "The Man Wearing a Cloak"
+      ],
+      "meaning": "The Cloaked One",
+      "revelation": "Meccan",
+      "ayahCount": 56,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 575,
+      "pageEnd": 577,
+      "readingMinutes": 7,
+      "summary": {
+        "en": "Al-Muddaththir opens by addressing the Prophet ﷺ as the one wrapped in his cloak, commanding him to rise and warn (74:1-2) and to glorify his Lord, purify himself and be patient. It also warns of the Fire and teaches that every soul is held to account for what it earned (74:38).",
+        "ar": "تبدأ سورة المدثر بخطاب النبي ﷺ والأمر بالقيام والإنذار (الآيتان 1 و2) وتكبير الرب وتطهير الثياب والصبر. وتحذّر من النار، وتقرر أن كل نفس بما كسبت رهينة (الآية 38)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-muddaththir",
+        "ar": "https://qurangate.app/ar/surah/al-muddaththir"
+      }
+    },
+    {
+      "number": 75,
+      "slug": "al-qiyamah",
+      "name": "Al-Qiyamah",
+      "nameAr": "القيامة",
+      "aka": [
+        "Surah Qiyamah",
+        "Surat al-Qiyama",
+        "The Resurrection"
+      ],
+      "meaning": "The Resurrection",
+      "revelation": "Meccan",
+      "ayahCount": 40,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 577,
+      "pageEnd": 578,
+      "readingMinutes": 4,
+      "summary": {
+        "en": "Al-Qiyamah affirms the Day of Resurrection and Allah's power to gather even the bones and fingertips of man (75:3-4). It mentions the self-reproaching soul (75:2), the moment of death, and the assurance that Allah takes responsibility for collecting and explaining the Quran (75:16-19).",
+        "ar": "تقرر سورة القيامة يوم البعث وقدرة الله على جمع عظام الإنسان وتسوية بنانه (الآيتان 3 و4). وتذكر النفس اللوامة (الآية 2) ولحظة الموت، وتطمئن النبي ﷺ بأن على الله جمع القرآن وبيانه (الآيات 16 إلى 19)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qiyamah",
+        "ar": "https://qurangate.app/ar/surah/al-qiyamah"
+      }
+    },
+    {
+      "number": 76,
+      "slug": "al-insan",
+      "name": "Al-Insan",
+      "nameAr": "الإنسان",
+      "aka": [
+        "Surah Insan",
+        "Surah Ad-Dahr",
+        "Hal Ata"
+      ],
+      "meaning": "Man",
+      "revelation": "Medinan",
+      "ayahCount": 31,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 578,
+      "pageEnd": 580,
+      "readingMinutes": 6,
+      "summary": {
+        "en": "Surah Al-Insan reminds the human being of his origin, describes the righteous who feed the poor, the orphan and the captive for the sake of Allah alone, and gives one of the Quran's longest descriptions of the reward of Paradise.",
+        "ar": "تذكّر سورة الإنسان الإنسانَ بأصل خلقه، وتصف الأبرار الذين يطعمون الطعام المسكين واليتيم والأسير لوجه الله، وفيها من أطول ما جاء في القرآن في وصف نعيم الجنة."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ used to recite Surah As-Sajdah and Surah Al-Insan in the Fajr prayer on Fridays.",
+          "source": "Sahih al-Bukhari 891; Sahih Muslim 880"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-insan",
+        "ar": "https://qurangate.app/ar/surah/al-insan"
+      }
+    },
+    {
+      "number": 77,
+      "slug": "al-mursalat",
+      "name": "Al-Mursalat",
+      "nameAr": "المرسلات",
+      "aka": [
+        "Surah Mursalat",
+        "Those Sent Forth"
+      ],
+      "meaning": "The Emissaries",
+      "revelation": "Meccan",
+      "ayahCount": 50,
+      "juzStart": 29,
+      "juzEnd": 29,
+      "pageStart": 580,
+      "pageEnd": 581,
+      "readingMinutes": 5,
+      "summary": {
+        "en": "Al-Mursalat opens with oaths by those sent forth and affirms that the promised Day will come. It reminds people of how Allah created them and the destruction of earlier peoples, and repeats the warning \"Woe on that Day to the deniers\" throughout the surah.",
+        "ar": "تبدأ سورة المرسلات بالقسم بالمرسلات عرفاً، وتقرر أن ما يوعد الناس به واقع. وتذكّرهم بخلقهم وبإهلاك الأمم السابقة، وتكرر في أثنائها الوعيد بالويل للمكذبين يوم القيامة."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-mursalat",
+        "ar": "https://qurangate.app/ar/surah/al-mursalat"
+      }
+    },
+    {
+      "number": 78,
+      "slug": "an-naba",
+      "name": "An-Naba",
+      "nameAr": "النبأ",
+      "aka": [
+        "Surah Naba",
+        "Amma Yatasa'alun",
+        "The Great News"
+      ],
+      "meaning": "The Announcement",
+      "revelation": "Meccan",
+      "ayahCount": 40,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 582,
+      "pageEnd": 583,
+      "readingMinutes": 4,
+      "summary": {
+        "en": "Surah An-Naba is the first surah of Juz Amma. It answers those who question the resurrection by pointing to the earth, the mountains, sleep, night and day, and rain, then describes the Day of Decision and the outcome of the two groups.",
+        "ar": "سورة النبأ أول سور جزء عمّ. تردّ على المتسائلين عن البعث بآيات الأرض والجبال والنوم والليل والنهار والمطر، ثم تصف يوم الفصل ومصير الفريقين."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-naba",
+        "ar": "https://qurangate.app/ar/surah/an-naba"
+      }
+    },
+    {
+      "number": 79,
+      "slug": "an-naziat",
+      "name": "An-Naziat",
+      "nameAr": "النازعات",
+      "aka": [
+        "Surah Naziat",
+        "Those Who Pull Out",
+        "Surat an-Nazi'at"
+      ],
+      "meaning": "Those who drag forth",
+      "revelation": "Meccan",
+      "ayahCount": 46,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 583,
+      "pageEnd": 584,
+      "readingMinutes": 5,
+      "summary": {
+        "en": "An-Naziat opens with oaths by those who pull out and affirms the coming of the Hour. It tells of Musa (Moses) being sent to Pharaoh, who rebelled (79:15-26), and contrasts the one who exceeded limits with the one who feared standing before his Lord and restrained his soul from desire.",
+        "ar": "تبدأ سورة النازعات بالقسم بالنازعات غرقاً، وتقرر مجيء الساعة. وتروي إرسال موسى عليه السلام إلى فرعون الذي طغى (الآيات 15 إلى 26)، وتقابل بين من طغى ومن خاف مقام ربه ونهى النفس عن الهوى."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-naziat",
+        "ar": "https://qurangate.app/ar/surah/an-naziat"
+      }
+    },
+    {
+      "number": 80,
+      "slug": "abasa",
+      "name": "Abasa",
+      "nameAr": "عبس",
+      "aka": [
+        "Surat Abasa",
+        "He Frowned"
+      ],
+      "meaning": "He frowned",
+      "revelation": "Meccan",
+      "ayahCount": 42,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 585,
+      "pageEnd": 585,
+      "readingMinutes": 3,
+      "summary": {
+        "en": "Abasa opens with a gentle reproach to the Prophet ﷺ regarding a blind man who came seeking guidance (80:1-10). It then reminds people of the origin of man, the food Allah provides from the earth, and the Day when each person will be occupied with his own affairs.",
+        "ar": "تبدأ سورة عبس بعتاب رفيق للنبي ﷺ في شأن رجل أعمى جاءه يطلب الهداية (الآيات 1 إلى 10). ثم تذكّر الإنسان بأصل خلقه وبما أخرج الله له من الأرض من طعام، وبيوم يكون لكل امرئ فيه شأن يغنيه."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/abasa",
+        "ar": "https://qurangate.app/ar/surah/abasa"
+      }
+    },
+    {
+      "number": 81,
+      "slug": "at-takwir",
+      "name": "At-Takwir",
+      "nameAr": "التكوير",
+      "aka": [
+        "Surah Takwir",
+        "The Overthrowing",
+        "The Folding Up"
+      ],
+      "meaning": "The Overthrowing",
+      "revelation": "Meccan",
+      "ayahCount": 29,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 586,
+      "pageEnd": 586,
+      "readingMinutes": 3,
+      "summary": {
+        "en": "At-Takwir describes the upheavals of the Last Day: the sun folded up, the stars falling, the mountains moved, and the buried girl being asked for what sin she was killed (81:8-9). It ends by affirming that the Quran is the word of a noble messenger, Jibril (Gabriel).",
+        "ar": "تصف سورة التكوير أهوال يوم القيامة: الشمس كُوّرت، والنجوم انكدرت، والجبال سُيّرت، والموؤودة سُئلت بأي ذنب قُتلت (الآيتان 8 و9). وتُختم بتأكيد أن القرآن قول رسول كريم هو جبريل عليه السلام."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-takwir",
+        "ar": "https://qurangate.app/ar/surah/at-takwir"
+      }
+    },
+    {
+      "number": 82,
+      "slug": "al-infitar",
+      "name": "Al-Infitar",
+      "nameAr": "الانفطار",
+      "aka": [
+        "Surah Infitar",
+        "The Cleaving",
+        "The Splitting"
+      ],
+      "meaning": "The Cleaving",
+      "revelation": "Meccan",
+      "ayahCount": 19,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 587,
+      "pageEnd": 587,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Al-Infitar begins with the sky splitting open and the stars scattering. It asks man what has deceived him about his generous Lord (82:6), reminds him that noble recording angels watch his deeds (82:10-12), and describes the righteous and the wrongdoers on the Day of Judgement.",
+        "ar": "تبدأ سورة الانفطار بانشقاق السماء وانتثار الكواكب. وتسأل الإنسان ما غرّه بربه الكريم (الآية 6)، وتذكّره بالملائكة الكرام الكاتبين الذين يحفظون أعماله (الآيات 10 إلى 12)، وتصف حال الأبرار والفجار يوم الدين."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-infitar",
+        "ar": "https://qurangate.app/ar/surah/al-infitar"
+      }
+    },
+    {
+      "number": 83,
+      "slug": "al-mutaffifin",
+      "name": "Al-Mutaffifin",
+      "nameAr": "المطففين",
+      "aka": [
+        "Surah Mutaffifin",
+        "Those Who Give Less",
+        "The Defrauders"
+      ],
+      "meaning": "Defrauding",
+      "revelation": "Meccan",
+      "ayahCount": 36,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 587,
+      "pageEnd": 589,
+      "readingMinutes": 4,
+      "summary": {
+        "en": "Al-Mutaffifin opens with a warning to those who cheat in weights and measures, reminding them they will stand before the Lord of the worlds. It describes the records of the wicked and of the righteous and the contrasting scenes of the Day of Judgement (83:7-28).",
+        "ar": "تبدأ سورة المطففين بالوعيد لمن يبخسون الكيل والميزان، وتذكّرهم بأنهم سيقومون لرب العالمين. وتصف كتاب الفجار وكتاب الأبرار، وتعرض مشاهد متقابلة من يوم القيامة (الآيات 7 إلى 28)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-mutaffifin",
+        "ar": "https://qurangate.app/ar/surah/al-mutaffifin"
+      }
+    },
+    {
+      "number": 84,
+      "slug": "al-inshiqaq",
+      "name": "Al-Inshiqaq",
+      "nameAr": "الانشقاق",
+      "aka": [
+        "Surah Inshiqaq",
+        "The Splitting Open",
+        "The Sundering"
+      ],
+      "meaning": "The Splitting Open",
+      "revelation": "Meccan",
+      "ayahCount": 25,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 589,
+      "pageEnd": 589,
+      "readingMinutes": 3,
+      "summary": {
+        "en": "Al-Inshiqaq begins with the sky splitting and the earth stretched out. It tells man that he is striving toward his Lord and will meet Him (84:6), and contrasts the one given his record in the right hand with the one given it behind his back.",
+        "ar": "تبدأ سورة الانشقاق بانشقاق السماء ومدّ الأرض. وتخاطب الإنسان بأنه كادحٌ إلى ربه كدحاً فملاقيه (الآية 6)، وتقابل بين من يؤتى كتابه بيمينه ومن يؤتاه وراء ظهره."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-inshiqaq",
+        "ar": "https://qurangate.app/ar/surah/al-inshiqaq"
+      }
+    },
+    {
+      "number": 85,
+      "slug": "al-buruj",
+      "name": "Al-Buruj",
+      "nameAr": "البروج",
+      "aka": [
+        "Surah Buruj",
+        "The Constellations",
+        "The Mansions of the Stars"
+      ],
+      "meaning": "The Constellations",
+      "revelation": "Meccan",
+      "ayahCount": 22,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 590,
+      "pageEnd": 590,
+      "readingMinutes": 3,
+      "summary": {
+        "en": "Al-Buruj opens with an oath by the sky of constellations and recounts the people of the ditch, who tormented believers for their faith (85:4-8). It reassures believers of Allah's power and promises them gardens, and mentions the armies of Pharaoh and Thamud.",
+        "ar": "تبدأ سورة البروج بالقسم بالسماء ذات البروج، وتذكر أصحاب الأخدود الذين عذّبوا المؤمنين بسبب إيمانهم (الآيات 4 إلى 8). وتطمئن المؤمنين بقدرة الله وتعدهم بالجنات، وتذكر جنود فرعون وثمود."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-buruj",
+        "ar": "https://qurangate.app/ar/surah/al-buruj"
+      }
+    },
+    {
+      "number": 86,
+      "slug": "at-tariq",
+      "name": "At-Tariq",
+      "nameAr": "الطارق",
+      "aka": [
+        "Surah Tariq",
+        "The Night Comer",
+        "The Nightly Visitor"
+      ],
+      "meaning": "The Morning Star",
+      "revelation": "Meccan",
+      "ayahCount": 17,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 591,
+      "pageEnd": 591,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "At-Tariq begins with an oath by the sky and the night-comer, the piercing star, and affirms that every soul has a guardian over it. It reminds man of his humble origin and Allah's ability to bring him back, and ends by calling the Quran a decisive word (86:13).",
+        "ar": "تبدأ سورة الطارق بالقسم بالسماء والطارق، النجم الثاقب، وتقرر أن على كل نفس حافظاً. وتذكّر الإنسان بأصل خلقه وبقدرة الله على إعادته، وتُختم بوصف القرآن بأنه قول فصل (الآية 13)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tariq",
+        "ar": "https://qurangate.app/ar/surah/at-tariq"
+      }
+    },
+    {
+      "number": 87,
+      "slug": "al-ala",
+      "name": "Al-A'la",
+      "nameAr": "الأعلى",
+      "aka": [
+        "Surah Ala",
+        "Sabbih Isma Rabbika",
+        "The Most High"
+      ],
+      "meaning": "The Most High",
+      "revelation": "Meccan",
+      "ayahCount": 19,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 591,
+      "pageEnd": 592,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Surah Al-A'la begins with the command to glorify the name of the Lord, the Most High, who created and guided. It says that the one who purifies himself has succeeded, and that the Hereafter is better and more lasting than this life.",
+        "ar": "تبدأ سورة الأعلى بالأمر بتسبيح اسم الرب الأعلى الذي خلق فسوّى وقدّر فهدى، وتبيّن أن من تزكّى فقد أفلح، وأن الآخرة خير وأبقى من الحياة الدنيا."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ used to recite Surah Al-A'la and Surah Al-Ghashiyah in the two Eid prayers and in the Friday prayer.",
+          "source": "Sahih Muslim 878"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ala",
+        "ar": "https://qurangate.app/ar/surah/al-ala"
+      }
+    },
+    {
+      "number": 88,
+      "slug": "al-ghashiyah",
+      "name": "Al-Ghashiyah",
+      "nameAr": "الغاشية",
+      "aka": [
+        "Surah Ghashiyah",
+        "The Overwhelming",
+        "The Pall"
+      ],
+      "meaning": "The Overwhelming",
+      "revelation": "Meccan",
+      "ayahCount": 26,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 592,
+      "pageEnd": 592,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Al-Ghashiyah describes the overwhelming Day and the faces of the people of the Fire and the people of Paradise. It then invites reflection on the camel, the sky, the mountains and the earth (88:17-20), and ends by reminding the Prophet ﷺ that his task is to remind.",
+        "ar": "تصف سورة الغاشية يوم القيامة، وتصور وجوه أهل النار ووجوه أهل الجنة. ثم تدعو إلى التأمل في الإبل والسماء والجبال والأرض (الآيات 17 إلى 20)، وتُختم بتذكير النبي ﷺ بأن مهمته التذكير."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ghashiyah",
+        "ar": "https://qurangate.app/ar/surah/al-ghashiyah"
+      }
+    },
+    {
+      "number": 89,
+      "slug": "al-fajr",
+      "name": "Al-Fajr",
+      "nameAr": "الفجر",
+      "aka": [
+        "Surah Fajr",
+        "The Dawn"
+      ],
+      "meaning": "The Dawn",
+      "revelation": "Meccan",
+      "ayahCount": 30,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 593,
+      "pageEnd": 594,
+      "readingMinutes": 3,
+      "summary": {
+        "en": "Al-Fajr opens with oaths by the dawn and the ten nights, and recalls Ad, Thamud and Pharaoh. It explains that both wealth and hardship are tests, rebukes neglect of orphans and the poor, and ends with the call to the soul at peace to return to its Lord (89:27-30).",
+        "ar": "تبدأ سورة الفجر بالقسم بالفجر والليالي العشر، وتذكر عاداً وثمود وفرعون. وتبيّن أن الغنى والفقر كليهما ابتلاء، وتنكر إهمال اليتيم والمسكين، وتُختم بنداء النفس المطمئنة للرجوع إلى ربها (الآيات 27 إلى 30)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-fajr",
+        "ar": "https://qurangate.app/ar/surah/al-fajr"
+      }
+    },
+    {
+      "number": 90,
+      "slug": "al-balad",
+      "name": "Al-Balad",
+      "nameAr": "البلد",
+      "aka": [
+        "Surah Balad",
+        "The City"
+      ],
+      "meaning": "The City",
+      "revelation": "Meccan",
+      "ayahCount": 20,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 594,
+      "pageEnd": 594,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Al-Balad opens with an oath by this city, Makkah, and describes man as created into hardship. It names the steep path, which is freeing a slave, feeding someone in time of hunger, and being among those who believe and urge each other to patience and compassion (90:11-17).",
+        "ar": "تبدأ سورة البلد بالقسم بهذا البلد، مكة، وتصف الإنسان بأنه خُلق في كبد. وتبيّن العقبة: فكّ رقبة، أو إطعام في يوم ذي مسغبة، والانتظام في صفوف الذين آمنوا وتواصَوا بالصبر والمرحمة (الآيات 11 إلى 17)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-balad",
+        "ar": "https://qurangate.app/ar/surah/al-balad"
+      }
+    },
+    {
+      "number": 91,
+      "slug": "ash-shams",
+      "name": "Ash-Shams",
+      "nameAr": "الشمس",
+      "aka": [
+        "Surah Shams",
+        "The Sun"
+      ],
+      "meaning": "The Sun",
+      "revelation": "Meccan",
+      "ayahCount": 15,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 595,
+      "pageEnd": 595,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Ash-Shams swears by the sun, moon, day, night, sky, earth and the soul, then declares that whoever purifies the soul succeeds and whoever corrupts it fails (91:9-10). It recalls the people of Thamud, who denied their prophet Salih and hamstrung the she-camel.",
+        "ar": "تقسم سورة الشمس بالشمس والقمر والنهار والليل والسماء والأرض والنفس، ثم تقرر أن من زكّى نفسه أفلح ومن دسّاها خاب (الآيتان 9 و10). وتذكر قوم ثمود الذين كذّبوا نبيهم صالحاً وعقروا الناقة."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ash-shams",
+        "ar": "https://qurangate.app/ar/surah/ash-shams"
+      }
+    },
+    {
+      "number": 92,
+      "slug": "al-layl",
+      "name": "Al-Layl",
+      "nameAr": "الليل",
+      "aka": [
+        "Surah Layl",
+        "The Night"
+      ],
+      "meaning": "The Night",
+      "revelation": "Meccan",
+      "ayahCount": 21,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 595,
+      "pageEnd": 596,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Al-Layl opens with oaths by the night, the day and the creation of male and female, then says that people's efforts differ. It contrasts the one who gives, fears Allah and believes in the best reward with the one who withholds and considers himself self-sufficient.",
+        "ar": "تبدأ سورة الليل بالقسم بالليل والنهار وخلق الذكر والأنثى، ثم تقرر أن سعي الناس شتى. وتقابل بين من أعطى واتقى وصدّق بالحسنى، ومن بخل واستغنى وكذّب بالحسنى."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-layl",
+        "ar": "https://qurangate.app/ar/surah/al-layl"
+      }
+    },
+    {
+      "number": 93,
+      "slug": "ad-duha",
+      "name": "Ad-Duha",
+      "nameAr": "الضحى",
+      "aka": [
+        "Surah Duha",
+        "Surah Dhuha",
+        "The Morning Brightness"
+      ],
+      "meaning": "The Morning Hours",
+      "revelation": "Meccan",
+      "ayahCount": 11,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 596,
+      "pageEnd": 596,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Ad-Duha reassures the Prophet ﷺ that his Lord has not left him, reminds him of past favours, and tells him not to be harsh with the orphan, not to turn away the one who asks, and to speak of the blessings of his Lord.",
+        "ar": "تطمئن سورة الضحى النبيَّ ﷺ بأن ربه ما ودّعه وما قلاه، وتذكّره بنعمه السابقة عليه، وتوصيه ألا يقهر اليتيم ولا ينهر السائل وأن يحدّث بنعمة ربه."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ad-duha",
+        "ar": "https://qurangate.app/ar/surah/ad-duha"
+      }
+    },
+    {
+      "number": 94,
+      "slug": "ash-sharh",
+      "name": "Ash-Sharh",
+      "nameAr": "الشرح",
+      "aka": [
+        "Surah Al-Inshirah",
+        "Alam Nashrah",
+        "Surah Inshirah"
+      ],
+      "meaning": "The Consolation",
+      "revelation": "Meccan",
+      "ayahCount": 8,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 596,
+      "pageEnd": 596,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Ash-Sharh reminds the Prophet ﷺ of how his chest was opened and his burden lifted, repeats twice that with hardship comes ease, and tells him to turn to his Lord when he is free.",
+        "ar": "تذكّر سورة الشرح النبيَّ ﷺ بشرح صدره ووضع وزره ورفع ذكره، وتكرّر مرتين أن مع العسر يسراً، وتأمره إذا فرغ أن ينصب وإلى ربه يرغب."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/ash-sharh",
+        "ar": "https://qurangate.app/ar/surah/ash-sharh"
+      }
+    },
+    {
+      "number": 95,
+      "slug": "at-tin",
+      "name": "At-Tin",
+      "nameAr": "التين",
+      "aka": [
+        "Surah Tin",
+        "The Fig"
+      ],
+      "meaning": "The Fig",
+      "revelation": "Meccan",
+      "ayahCount": 8,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 597,
+      "pageEnd": 597,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "At-Tin opens with oaths by the fig, the olive, Mount Sinai and the secure city of Makkah. It declares that man was created in the best form, then brought low if he rejects faith, while those who believe and do good receive an unending reward (95:4-6).",
+        "ar": "تبدأ سورة التين بالقسم بالتين والزيتون وطور سينين والبلد الأمين، مكة. وتقرر أن الإنسان خُلق في أحسن تقويم، ثم رُدّ أسفل سافلين إن كفر، إلا الذين آمنوا وعملوا الصالحات فلهم أجر غير ممنون (الآيات 4 إلى 6)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-tin",
+        "ar": "https://qurangate.app/ar/surah/at-tin"
+      }
+    },
+    {
+      "number": 96,
+      "slug": "al-alaq",
+      "name": "Al-Alaq",
+      "nameAr": "العلق",
+      "aka": [
+        "Surah Alaq",
+        "Iqra",
+        "The Clot"
+      ],
+      "meaning": "The Clot",
+      "revelation": "Meccan",
+      "ayahCount": 19,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 597,
+      "pageEnd": 597,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Its first five verses are widely recognised as the first revelation to the Prophet ﷺ: read in the name of your Lord who created man from a clinging clot and taught by the pen (96:1-5). The surah then warns the one who rebels and forbids prayer, and ends with the command to prostrate and draw near.",
+        "ar": "آياتها الخمس الأولى هي أول ما نزل على النبي ﷺ عند جمهور العلماء: الأمر بالقراءة باسم الرب الخالق، الذي خلق الإنسان من علق وعلّم بالقلم (الآيات 1 إلى 5). ثم تحذّر من يطغى وينهى عن الصلاة، وتُختم بالأمر بالسجود والاقتراب."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-alaq",
+        "ar": "https://qurangate.app/ar/surah/al-alaq"
+      }
+    },
+    {
+      "number": 97,
+      "slug": "al-qadr",
+      "name": "Al-Qadr",
+      "nameAr": "القدر",
+      "aka": [
+        "Surah Qadr",
+        "Inna Anzalnahu",
+        "The Night of Decree"
+      ],
+      "meaning": "The Power, Fate",
+      "revelation": "Meccan",
+      "ayahCount": 5,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 598,
+      "pageEnd": 598,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Al-Qadr is about Laylat al-Qadr, the night in which the Quran was sent down. It says the night is better than a thousand months, that the angels and the Spirit descend in it, and that it is peace until the break of dawn.",
+        "ar": "سورة القدر في ليلة القدر التي أُنزل فيها القرآن: هي خير من ألف شهر، تتنزّل الملائكة والروح فيها، وهي سلام حتى مطلع الفجر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qadr",
+        "ar": "https://qurangate.app/ar/surah/al-qadr"
+      }
+    },
+    {
+      "number": 98,
+      "slug": "al-bayyinah",
+      "name": "Al-Bayyinah",
+      "nameAr": "البينة",
+      "aka": [
+        "Surah Bayyinah",
+        "The Clear Proof"
+      ],
+      "meaning": "The Evidence",
+      "revelation": "Medinan",
+      "ayahCount": 8,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 598,
+      "pageEnd": 599,
+      "readingMinutes": 2,
+      "summary": {
+        "en": "Al-Bayyinah speaks of the People of the Book and the polytheists, who did not separate until the clear proof came to them: a messenger reciting purified scripture. It states that they were commanded only to worship Allah sincerely, keep up prayer and give zakat (98:5).",
+        "ar": "تتحدث سورة البينة عن أهل الكتاب والمشركين الذين لم يكونوا منفكين حتى تأتيهم البينة: رسولٌ من الله يتلو صحفاً مطهرة. وتبيّن أنهم ما أُمروا إلا ليعبدوا الله مخلصين له الدين، ويقيموا الصلاة ويؤتوا الزكاة (الآية 5)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-bayyinah",
+        "ar": "https://qurangate.app/ar/surah/al-bayyinah"
+      }
+    },
+    {
+      "number": 99,
+      "slug": "az-zalzalah",
+      "name": "Az-Zalzalah",
+      "nameAr": "الزلزلة",
+      "aka": [
+        "Surah Zalzalah",
+        "Surat az-Zalzala",
+        "The Earthquake"
+      ],
+      "meaning": "The Earthquake",
+      "revelation": "Medinan",
+      "ayahCount": 8,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 599,
+      "pageEnd": 599,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Az-Zalzalah describes the earth shaken with its final quake, bringing out its burdens and reporting what happened on it. People will then come forth in separate groups to be shown their deeds, so that whoever has done an atom's weight of good or evil will see it (99:7-8).",
+        "ar": "تصف سورة الزلزلة الأرض إذا زُلزلت زلزالها وأخرجت أثقالها وحدّثت أخبارها. ثم يصدر الناس أشتاتاً ليُروا أعمالهم، فمن يعمل مثقال ذرة خيراً يره ومن يعمل مثقال ذرة شراً يره (الآيتان 7 و8)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/az-zalzalah",
+        "ar": "https://qurangate.app/ar/surah/az-zalzalah"
+      }
+    },
+    {
+      "number": 100,
+      "slug": "al-adiyat",
+      "name": "Al-Adiyat",
+      "nameAr": "العاديات",
+      "aka": [
+        "Surah Adiyat",
+        "The Courser",
+        "The Charging Horses"
+      ],
+      "meaning": "The Chargers",
+      "revelation": "Meccan",
+      "ayahCount": 11,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 599,
+      "pageEnd": 600,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Adiyat opens with an oath by the charging war horses, panting, striking sparks and raiding at dawn. It then says that man is ungrateful to his Lord, bears witness to it himself, and is intense in his love of wealth, and it reminds him of the Day when graves are overturned.",
+        "ar": "تبدأ سورة العاديات بالقسم بالخيل العادية ضبحاً، الموريات قدحاً، المغيرات صبحاً. ثم تقرر أن الإنسان لربه لكنود وأنه على ذلك لشهيد وأنه لحب المال لشديد، وتذكّره بيوم تُبعثر فيه القبور."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-adiyat",
+        "ar": "https://qurangate.app/ar/surah/al-adiyat"
+      }
+    },
+    {
+      "number": 101,
+      "slug": "al-qariah",
+      "name": "Al-Qariah",
+      "nameAr": "القارعة",
+      "aka": [
+        "Surah Qariah",
+        "Surat al-Qari'a",
+        "The Striking Calamity"
+      ],
+      "meaning": "The Calamity",
+      "revelation": "Meccan",
+      "ayahCount": 11,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 600,
+      "pageEnd": 600,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Qariah describes the Striking Calamity, the Day when people will be like scattered moths and the mountains like fluffed wool. It then speaks of the weighing of deeds: the one whose scales are heavy is in a pleasant life, and the one whose scales are light has the Pit as his home.",
+        "ar": "تصف سورة القارعة يوم القيامة، حين يكون الناس كالفراش المبثوث والجبال كالعهن المنفوش. ثم تذكر وزن الأعمال: فمن ثقلت موازينه فهو في عيشة راضية، ومن خفّت موازينه فأمه هاوية."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-qariah",
+        "ar": "https://qurangate.app/ar/surah/al-qariah"
+      }
+    },
+    {
+      "number": 102,
+      "slug": "at-takathur",
+      "name": "At-Takathur",
+      "nameAr": "التكاثر",
+      "aka": [
+        "Surah Takathur",
+        "Rivalry in World Increase",
+        "Competition"
+      ],
+      "meaning": "Competition",
+      "revelation": "Meccan",
+      "ayahCount": 8,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 600,
+      "pageEnd": 600,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "At-Takathur warns that rivalry in wealth and numbers keeps people occupied until they reach their graves. It states that they will come to know, and that they will certainly see the Fire and be asked about the blessings they enjoyed (102:8).",
+        "ar": "تحذّر سورة التكاثر من أن التفاخر بالأموال والأولاد يشغل الناس حتى يزوروا المقابر. وتقرر أنهم سوف يعلمون، وأنهم سيرون الجحيم، ثم يُسألون يومئذ عن النعيم (الآية 8)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/at-takathur",
+        "ar": "https://qurangate.app/ar/surah/at-takathur"
+      }
+    },
+    {
+      "number": 103,
+      "slug": "al-asr",
+      "name": "Al-Asr",
+      "nameAr": "العصر",
+      "aka": [
+        "Surah Asr",
+        "The Declining Day",
+        "Time"
+      ],
+      "meaning": "The Declining Day, Epoch",
+      "revelation": "Meccan",
+      "ayahCount": 3,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 601,
+      "pageEnd": 601,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Asr is a very short surah of three verses. After an oath by time, it declares that mankind is in loss, except those who believe, do righteous deeds, and urge one another to truth and to patience.",
+        "ar": "سورة العصر قصيرة من ثلاث آيات. بعد القسم بالعصر تقرر أن الإنسان لفي خسر، إلا الذين آمنوا وعملوا الصالحات وتواصَوا بالحق وتواصَوا بالصبر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-asr",
+        "ar": "https://qurangate.app/ar/surah/al-asr"
+      }
+    },
+    {
+      "number": 104,
+      "slug": "al-humazah",
+      "name": "Al-Humazah",
+      "nameAr": "الهمزة",
+      "aka": [
+        "Surah Humazah",
+        "The Slanderer",
+        "The Traducer"
+      ],
+      "meaning": "The Traducer",
+      "revelation": "Meccan",
+      "ayahCount": 9,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 601,
+      "pageEnd": 601,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Humazah pronounces woe on every backbiter and slanderer who gathers wealth, counts it, and thinks it will make him last forever. It says he will be thrown into the Crushing Fire, a fire kindled by Allah that reaches the hearts.",
+        "ar": "تتوعد سورة الهمزة كل همزة لمزة الذي جمع مالاً وعدّده يحسب أن ماله أخلده. وتقرر أنه سيُنبذ في الحطمة، نار الله الموقدة التي تطّلع على الأفئدة."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-humazah",
+        "ar": "https://qurangate.app/ar/surah/al-humazah"
+      }
+    },
+    {
+      "number": 105,
+      "slug": "al-fil",
+      "name": "Al-Fil",
+      "nameAr": "الفيل",
+      "aka": [
+        "Surah Fil",
+        "The Elephant"
+      ],
+      "meaning": "The Elephant",
+      "revelation": "Meccan",
+      "ayahCount": 5,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 601,
+      "pageEnd": 601,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Fil recalls the Year of the Elephant, when an army with elephants marched against the Kaaba in Makkah. Allah sent flocks of birds against them with stones of baked clay and left them like eaten straw (105:1-5).",
+        "ar": "تذكّر سورة الفيل بعام الفيل حين سار جيش معه الفيلة لهدم الكعبة في مكة. فأرسل الله عليهم طيراً أبابيل ترميهم بحجارة من سجّيل فجعلهم كعصف مأكول (الآيات 1 إلى 5)."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-fil",
+        "ar": "https://qurangate.app/ar/surah/al-fil"
+      }
+    },
+    {
+      "number": 106,
+      "slug": "quraysh",
+      "name": "Quraysh",
+      "nameAr": "قريش",
+      "aka": [
+        "Surat Quraysh",
+        "Quraish"
+      ],
+      "meaning": "Quraysh",
+      "revelation": "Meccan",
+      "ayahCount": 4,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 602,
+      "pageEnd": 602,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Quraysh recalls the accustomed trade journeys of the tribe of Quraysh in winter and summer. It calls them to worship the Lord of this House, who fed them against hunger and secured them against fear.",
+        "ar": "تذكّر سورة قريش برحلة الشتاء والصيف المعتادة لقبيلة قريش. وتدعوهم إلى عبادة رب هذا البيت الذي أطعمهم من جوع وآمنهم من خوف."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/quraysh",
+        "ar": "https://qurangate.app/ar/surah/quraysh"
+      }
+    },
+    {
+      "number": 107,
+      "slug": "al-maun",
+      "name": "Al-Maun",
+      "nameAr": "الماعون",
+      "aka": [
+        "Surah Maun",
+        "Surat al-Ma'un",
+        "Small Kindnesses"
+      ],
+      "meaning": "Almsgiving",
+      "revelation": "Meccan",
+      "ayahCount": 7,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 602,
+      "pageEnd": 602,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Maun describes the one who denies the Judgement: he pushes away the orphan and does not urge the feeding of the poor. It then rebukes those who are heedless of their prayer, who show off, and who withhold small acts of help.",
+        "ar": "تصف سورة الماعون المكذّب بالدين: الذي يدعّ اليتيم ولا يحضّ على طعام المسكين. ثم تتوعد المصلين الساهين عن صلاتهم، الذين يراؤون ويمنعون الماعون."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-maun",
+        "ar": "https://qurangate.app/ar/surah/al-maun"
+      }
+    },
+    {
+      "number": 108,
+      "slug": "al-kawthar",
+      "name": "Al-Kawthar",
+      "nameAr": "الكوثر",
+      "aka": [
+        "Surah Kawthar",
+        "Abundance"
+      ],
+      "meaning": "Abundance",
+      "revelation": "Meccan",
+      "ayahCount": 3,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 602,
+      "pageEnd": 602,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Kawthar is the shortest surah of the Quran, with three verses. Allah tells the Prophet ﷺ that He has given him al-Kawthar, commands him to pray to his Lord and sacrifice, and says that it is the one who hates him who is cut off.",
+        "ar": "سورة الكوثر أقصر سور القرآن، وهي ثلاث آيات. يخبر الله فيها نبيه ﷺ بأنه أعطاه الكوثر، ويأمره بالصلاة لربه والنحر، ويقرر أن مبغضه هو الأبتر."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-kawthar",
+        "ar": "https://qurangate.app/ar/surah/al-kawthar"
+      }
+    },
+    {
+      "number": 109,
+      "slug": "al-kafirun",
+      "name": "Al-Kafirun",
+      "nameAr": "الكافرون",
+      "aka": [
+        "Surah Kafirun",
+        "Qul Ya Ayyuhal Kafirun",
+        "The Disbelievers"
+      ],
+      "meaning": "The Disbelievers",
+      "revelation": "Meccan",
+      "ayahCount": 6,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 603,
+      "pageEnd": 603,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Al-Kafirun is a declaration that worship belongs to Allah alone and is not shared or traded, ending with a clear separation between the believers' religion and that of those who reject it (109:6).",
+        "ar": "سورة الكافرون إعلان أن العبادة لله وحده لا مساومة فيها ولا اشتراك، وتُختم بالمفاصلة بين دين المؤمنين ودين المكذبين (الآية 6)."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ recited Surah Al-Kafirun and Surah Al-Ikhlas in the two units of prayer before Fajr.",
+          "source": "Sahih Muslim 726"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-kafirun",
+        "ar": "https://qurangate.app/ar/surah/al-kafirun"
+      }
+    },
+    {
+      "number": 110,
+      "slug": "an-nasr",
+      "name": "An-Nasr",
+      "nameAr": "النصر",
+      "aka": [
+        "Surah Nasr",
+        "The Divine Support",
+        "Help"
+      ],
+      "meaning": "Divine Support",
+      "revelation": "Medinan",
+      "ayahCount": 3,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 603,
+      "pageEnd": 603,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "An-Nasr is a three-verse surah. It speaks of the coming of Allah's help and the victory, and of people entering the religion of Allah in crowds. It instructs the Prophet ﷺ to glorify his Lord with praise and seek His forgiveness, for He is ever accepting of repentance.",
+        "ar": "سورة النصر ثلاث آيات. تذكر مجيء نصر الله والفتح، ودخول الناس في دين الله أفواجاً. وتأمر النبي ﷺ بتسبيح ربه بحمده واستغفاره، إنه كان تواباً."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-nasr",
+        "ar": "https://qurangate.app/ar/surah/an-nasr"
+      }
+    },
+    {
+      "number": 111,
+      "slug": "al-masad",
+      "name": "Al-Masad",
+      "nameAr": "المسد",
+      "aka": [
+        "Surah Masad",
+        "Surat al-Masad",
+        "Al-Lahab",
+        "The Palm Fibre"
+      ],
+      "meaning": "The Palm Fibre",
+      "revelation": "Meccan",
+      "ayahCount": 5,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 603,
+      "pageEnd": 603,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Al-Masad speaks of Abu Lahab, who opposed the Prophet ﷺ, and declares that his wealth and gains will not help him. It says he will enter a blazing Fire, and mentions his wife, carrying firewood, with a rope of palm fibre around her neck.",
+        "ar": "تتحدث سورة المسد عن أبي لهب الذي عادى النبي ﷺ، وتقرر أن ماله وكسبه لن يغنيا عنه. وتذكر أنه سيصلى ناراً ذات لهب، وامرأته حمّالة الحطب، في جيدها حبل من مسد."
+      },
+      "virtues": [],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-masad",
+        "ar": "https://qurangate.app/ar/surah/al-masad"
+      }
+    },
+    {
+      "number": 112,
+      "slug": "al-ikhlas",
+      "name": "Al-Ikhlas",
+      "nameAr": "الإخلاص",
+      "aka": [
+        "Surah Ikhlas",
+        "Qul Huwa Allahu Ahad",
+        "Surat al-Ikhlas"
+      ],
+      "meaning": "Sincerity",
+      "revelation": "Meccan",
+      "ayahCount": 4,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 604,
+      "pageEnd": 604,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Al-Ikhlas states the oneness of Allah in four short verses: He is One, the Eternal Refuge, He neither begets nor was begotten, and nothing is comparable to Him.",
+        "ar": "سورة الإخلاص تقرّر توحيد الله في أربع آيات قصيرة: هو الله أحد، الله الصمد، لم يلد ولم يولد، ولم يكن له كفواً أحد."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ swore that Surah Al-Ikhlas is equal to a third of the Quran.",
+          "source": "Sahih al-Bukhari 5013"
+        },
+        {
+          "text": "Every night when he went to bed, the Prophet ﷺ would cup his hands, recite Al-Ikhlas, Al-Falaq and An-Nas into them, and wipe over as much of his body as he could, three times.",
+          "source": "Sahih al-Bukhari 5017"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-ikhlas",
+        "ar": "https://qurangate.app/ar/surah/al-ikhlas"
+      }
+    },
+    {
+      "number": 113,
+      "slug": "al-falaq",
+      "name": "Al-Falaq",
+      "nameAr": "الفلق",
+      "aka": [
+        "Surah Falaq",
+        "Qul A'udhu bi Rabbil Falaq",
+        "The Daybreak"
+      ],
+      "meaning": "The Dawn",
+      "revelation": "Meccan",
+      "ayahCount": 5,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 604,
+      "pageEnd": 604,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah Al-Falaq is a prayer for protection: refuge in the Lord of the daybreak from the evil of what He created, from the darkness when it settles, from those who blow on knots and from the envier when he envies.",
+        "ar": "سورة الفلق استعاذة برب الفلق من شر ما خلق، ومن شر الليل إذا أظلم، ومن شر النفاثات في العقد، ومن شر حاسد إذا حسد."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ said that verses had been revealed that night the like of which had never been seen: Surah Al-Falaq and Surah An-Nas.",
+          "source": "Sahih Muslim 814"
+        },
+        {
+          "text": "Every night when he went to bed, the Prophet ﷺ would recite Al-Ikhlas, Al-Falaq and An-Nas into his cupped hands and wipe over his body, three times.",
+          "source": "Sahih al-Bukhari 5017"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/al-falaq",
+        "ar": "https://qurangate.app/ar/surah/al-falaq"
+      }
+    },
+    {
+      "number": 114,
+      "slug": "an-nas",
+      "name": "An-Nas",
+      "nameAr": "الناس",
+      "aka": [
+        "Surah Nas",
+        "Qul A'udhu bi Rabbin Nas",
+        "Mankind"
+      ],
+      "meaning": "Mankind",
+      "revelation": "Meccan",
+      "ayahCount": 6,
+      "juzStart": 30,
+      "juzEnd": 30,
+      "pageStart": 604,
+      "pageEnd": 604,
+      "readingMinutes": 1,
+      "summary": {
+        "en": "Surah An-Nas is the last surah of the Quran: a prayer for refuge in the Lord, King and God of mankind from the whisperer who withdraws, who whispers into the hearts of people, from among jinn and mankind.",
+        "ar": "سورة الناس آخر سور المصحف: استعاذة برب الناس، ملك الناس، إله الناس، من شر الوسواس الخنّاس الذي يوسوس في صدور الناس، من الجِنّة والناس."
+      },
+      "virtues": [
+        {
+          "text": "The Prophet ﷺ said that verses had been revealed that night the like of which had never been seen: Surah Al-Falaq and Surah An-Nas.",
+          "source": "Sahih Muslim 814"
+        },
+        {
+          "text": "Every night when he went to bed, the Prophet ﷺ would recite Al-Ikhlas, Al-Falaq and An-Nas into his cupped hands and wipe over his body, three times.",
+          "source": "Sahih al-Bukhari 5017"
+        }
+      ],
+      "weakNote": null,
+      "url": {
+        "en": "https://qurangate.app/surah/an-nas",
+        "ar": "https://qurangate.app/ar/surah/an-nas"
+      }
+    }
+  ]
+}

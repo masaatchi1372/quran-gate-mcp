@@ -1,0 +1,160 @@
+{
+  "name": "Quran Gate open dataset",
+  "description": "Expected Ramadan dates (first fast, first taraweeh, last ten nights, 27th night, Eid al-Fitr) with related Quran Gate reading plans.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Quran Gate (https://qurangate.app)",
+  "source": "https://github.com/masaatchi1372/quran-gate-mcp",
+  "generated": "2026-11-26",
+  "notes": [
+    "Dates follow astronomical calculation and can move by a day with local moon sighting.",
+    "Evening milestones (taraweeh, last ten nights, 27th night) begin at sunset on the date given.",
+    "Seasons with estimateOnly: true have only an approximate first fast."
+  ],
+  "countdownUrl": {
+    "en": "https://qurangate.app/ramadan-countdown",
+    "ar": "https://qurangate.app/ar/ramadan-countdown"
+  },
+  "seasons": [
+    {
+      "hijriYear": 1448,
+      "gregorianYear": 2027,
+      "firstFast": "2027-02-08",
+      "firstTaraweeh": "2027-02-07",
+      "lastTenNightsBegin": "2027-02-27",
+      "night27Begins": "2027-03-05",
+      "eidAlFitr": "2027-03-09",
+      "eidAlFitrAlt": "2027-03-10",
+      "estimateOnly": false,
+      "milestones": [
+        {
+          "key": "rajab",
+          "date": "2026-12-10",
+          "label": {
+            "en": "1 Rajab (a sacred month begins)",
+            "ar": "١ رجب (بداية شهر حرام)"
+          },
+          "note": null,
+          "url": {
+            "en": "https://qurangate.app/circles/rajab-istighfar",
+            "ar": "https://qurangate.app/ar/circles/rajab-istighfar"
+          }
+        },
+        {
+          "key": "shaban",
+          "date": "2027-01-09",
+          "label": {
+            "en": "1 Sha'ban (the month before Ramadan)",
+            "ar": "١ شعبان (الشهر الذي قبل رمضان)"
+          },
+          "note": null,
+          "url": {
+            "en": "https://qurangate.app/circles/al-baqarah-before-ramadan",
+            "ar": "https://qurangate.app/ar/circles/al-baqarah-before-ramadan"
+          }
+        },
+        {
+          "key": "taraweeh",
+          "date": "2027-02-07",
+          "label": {
+            "en": "Moon sighting and first taraweeh (evening)",
+            "ar": "تحري الهلال وأول تراويح (مساءً)"
+          },
+          "note": null,
+          "url": null
+        },
+        {
+          "key": "start",
+          "date": "2027-02-08",
+          "label": {
+            "en": "1st day of fasting",
+            "ar": "أول أيام الصيام"
+          },
+          "note": {
+            "en": "May be a day later where the crescent is not seen",
+            "ar": "قد يتأخر يوماً حيث لا يُرى الهلال"
+          },
+          "url": {
+            "en": "https://qurangate.app/circles/ramadan-khatm",
+            "ar": "https://qurangate.app/ar/circles/ramadan-khatm"
+          }
+        },
+        {
+          "key": "ten",
+          "date": "2027-02-27",
+          "label": {
+            "en": "Last ten nights begin (evening)",
+            "ar": "بداية العشر الأواخر (مساءً)"
+          },
+          "note": null,
+          "url": {
+            "en": "https://qurangate.app/circles/last-ten-nights",
+            "ar": "https://qurangate.app/ar/circles/last-ten-nights"
+          }
+        },
+        {
+          "key": "qadr",
+          "date": "2027-03-05",
+          "label": {
+            "en": "27th night, often sought as Laylat al-Qadr (evening)",
+            "ar": "ليلة السابع والعشرين، يُتحرى فيها ليلة القدر (مساءً)"
+          },
+          "note": null,
+          "url": {
+            "en": "https://qurangate.app/blog/laylat-al-qadr",
+            "ar": "https://qurangate.app/ar/blog/laylat-al-qadr"
+          }
+        },
+        {
+          "key": "eid",
+          "date": "2027-03-09",
+          "label": {
+            "en": "Eid al-Fitr",
+            "ar": "عيد الفطر"
+          },
+          "note": {
+            "en": "Or Wednesday, March 10, by moon sighting",
+            "ar": "أو الأربعاء، ١٠ مارس بحسب رؤية الهلال"
+          },
+          "url": null
+        }
+      ]
+    },
+    {
+      "hijriYear": 1449,
+      "gregorianYear": 2028,
+      "firstFast": "2028-01-28",
+      "firstTaraweeh": "2028-01-27",
+      "lastTenNightsBegin": null,
+      "night27Begins": null,
+      "eidAlFitr": null,
+      "eidAlFitrAlt": null,
+      "estimateOnly": true,
+      "milestones": [
+        {
+          "key": "taraweeh",
+          "date": "2028-01-27",
+          "label": {
+            "en": "Moon sighting and first taraweeh (evening)",
+            "ar": "تحري الهلال وأول تراويح (مساءً)"
+          },
+          "note": null,
+          "url": null
+        },
+        {
+          "key": "start",
+          "date": "2028-01-28",
+          "label": {
+            "en": "1st day of fasting",
+            "ar": "أول أيام الصيام"
+          },
+          "note": {
+            "en": "May be a day later where the crescent is not seen",
+            "ar": "قد يتأخر يوماً حيث لا يُرى الهلال"
+          },
+          "url": null
+        }
+      ]
+    }
+  ]
+}

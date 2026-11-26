@@ -1,0 +1,956 @@
+{
+  "name": "Quran Gate open dataset",
+  "description": "Boundaries of the 30 juz (ajza) of the Quran: first and last ayah, ayah count, pages in the Madinah Mushaf, surahs covered and reading time.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Quran Gate (https://qurangate.app)",
+  "source": "https://github.com/masaatchi1372/quran-gate-mcp",
+  "generated": "2026-11-26",
+  "juz": [
+    {
+      "number": 1,
+      "nameAr": "الم",
+      "nameEn": "Alif Lam Mim",
+      "start": {
+        "surah": 1,
+        "ayah": 1,
+        "surahName": "Al-Fatiha",
+        "ref": "1:1"
+      },
+      "end": {
+        "surah": 2,
+        "ayah": 141,
+        "surahName": "Al-Baqarah",
+        "ref": "2:141"
+      },
+      "ayahCount": 148,
+      "pageStart": 1,
+      "pageEnd": 21,
+      "surahs": [
+        1,
+        2
+      ],
+      "readingMinutes": 67,
+      "url": {
+        "en": "https://qurangate.app/juz/1",
+        "ar": "https://qurangate.app/ar/juz/1"
+      }
+    },
+    {
+      "number": 2,
+      "nameAr": "سيقول",
+      "nameEn": null,
+      "start": {
+        "surah": 2,
+        "ayah": 142,
+        "surahName": "Al-Baqarah",
+        "ref": "2:142"
+      },
+      "end": {
+        "surah": 2,
+        "ayah": 252,
+        "surahName": "Al-Baqarah",
+        "ref": "2:252"
+      },
+      "ayahCount": 111,
+      "pageStart": 22,
+      "pageEnd": 41,
+      "surahs": [
+        2
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/2",
+        "ar": "https://qurangate.app/ar/juz/2"
+      }
+    },
+    {
+      "number": 3,
+      "nameAr": "تلك الرسل",
+      "nameEn": null,
+      "start": {
+        "surah": 2,
+        "ayah": 253,
+        "surahName": "Al-Baqarah",
+        "ref": "2:253"
+      },
+      "end": {
+        "surah": 3,
+        "ayah": 92,
+        "surahName": "Al-Imran",
+        "ref": "3:92"
+      },
+      "ayahCount": 126,
+      "pageStart": 42,
+      "pageEnd": 62,
+      "surahs": [
+        2,
+        3
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/3",
+        "ar": "https://qurangate.app/ar/juz/3"
+      }
+    },
+    {
+      "number": 4,
+      "nameAr": "لن تنالوا",
+      "nameEn": null,
+      "start": {
+        "surah": 3,
+        "ayah": 93,
+        "surahName": "Al-Imran",
+        "ref": "3:93"
+      },
+      "end": {
+        "surah": 4,
+        "ayah": 23,
+        "surahName": "An-Nisa",
+        "ref": "4:23"
+      },
+      "ayahCount": 131,
+      "pageStart": 62,
+      "pageEnd": 81,
+      "surahs": [
+        3,
+        4
+      ],
+      "readingMinutes": 67,
+      "url": {
+        "en": "https://qurangate.app/juz/4",
+        "ar": "https://qurangate.app/ar/juz/4"
+      }
+    },
+    {
+      "number": 5,
+      "nameAr": "والمحصنات",
+      "nameEn": null,
+      "start": {
+        "surah": 4,
+        "ayah": 24,
+        "surahName": "An-Nisa",
+        "ref": "4:24"
+      },
+      "end": {
+        "surah": 4,
+        "ayah": 147,
+        "surahName": "An-Nisa",
+        "ref": "4:147"
+      },
+      "ayahCount": 124,
+      "pageStart": 82,
+      "pageEnd": 101,
+      "surahs": [
+        4
+      ],
+      "readingMinutes": 69,
+      "url": {
+        "en": "https://qurangate.app/juz/5",
+        "ar": "https://qurangate.app/ar/juz/5"
+      }
+    },
+    {
+      "number": 6,
+      "nameAr": "لا يحب الله",
+      "nameEn": null,
+      "start": {
+        "surah": 4,
+        "ayah": 148,
+        "surahName": "An-Nisa",
+        "ref": "4:148"
+      },
+      "end": {
+        "surah": 5,
+        "ayah": 81,
+        "surahName": "Al-Maidah",
+        "ref": "5:81"
+      },
+      "ayahCount": 110,
+      "pageStart": 102,
+      "pageEnd": 121,
+      "surahs": [
+        4,
+        5
+      ],
+      "readingMinutes": 67,
+      "url": {
+        "en": "https://qurangate.app/juz/6",
+        "ar": "https://qurangate.app/ar/juz/6"
+      }
+    },
+    {
+      "number": 7,
+      "nameAr": "وإذا سمعوا",
+      "nameEn": null,
+      "start": {
+        "surah": 5,
+        "ayah": 82,
+        "surahName": "Al-Maidah",
+        "ref": "5:82"
+      },
+      "end": {
+        "surah": 6,
+        "ayah": 110,
+        "surahName": "Al-Anam",
+        "ref": "6:110"
+      },
+      "ayahCount": 149,
+      "pageStart": 121,
+      "pageEnd": 141,
+      "surahs": [
+        5,
+        6
+      ],
+      "readingMinutes": 75,
+      "url": {
+        "en": "https://qurangate.app/juz/7",
+        "ar": "https://qurangate.app/ar/juz/7"
+      }
+    },
+    {
+      "number": 8,
+      "nameAr": "ولو أننا",
+      "nameEn": null,
+      "start": {
+        "surah": 6,
+        "ayah": 111,
+        "surahName": "Al-Anam",
+        "ref": "6:111"
+      },
+      "end": {
+        "surah": 7,
+        "ayah": 87,
+        "surahName": "Al-Araf",
+        "ref": "7:87"
+      },
+      "ayahCount": 142,
+      "pageStart": 142,
+      "pageEnd": 161,
+      "surahs": [
+        6,
+        7
+      ],
+      "readingMinutes": 69,
+      "url": {
+        "en": "https://qurangate.app/juz/8",
+        "ar": "https://qurangate.app/ar/juz/8"
+      }
+    },
+    {
+      "number": 9,
+      "nameAr": "قال الملأ",
+      "nameEn": null,
+      "start": {
+        "surah": 7,
+        "ayah": 88,
+        "surahName": "Al-Araf",
+        "ref": "7:88"
+      },
+      "end": {
+        "surah": 8,
+        "ayah": 40,
+        "surahName": "Al-Anfal",
+        "ref": "8:40"
+      },
+      "ayahCount": 159,
+      "pageStart": 162,
+      "pageEnd": 181,
+      "surahs": [
+        7,
+        8
+      ],
+      "readingMinutes": 66,
+      "url": {
+        "en": "https://qurangate.app/juz/9",
+        "ar": "https://qurangate.app/ar/juz/9"
+      }
+    },
+    {
+      "number": 10,
+      "nameAr": "واعلموا",
+      "nameEn": null,
+      "start": {
+        "surah": 8,
+        "ayah": 41,
+        "surahName": "Al-Anfal",
+        "ref": "8:41"
+      },
+      "end": {
+        "surah": 9,
+        "ayah": 92,
+        "surahName": "At-Tawbah",
+        "ref": "9:92"
+      },
+      "ayahCount": 127,
+      "pageStart": 182,
+      "pageEnd": 201,
+      "surahs": [
+        8,
+        9
+      ],
+      "readingMinutes": 64,
+      "url": {
+        "en": "https://qurangate.app/juz/10",
+        "ar": "https://qurangate.app/ar/juz/10"
+      }
+    },
+    {
+      "number": 11,
+      "nameAr": "يعتذرون",
+      "nameEn": null,
+      "start": {
+        "surah": 9,
+        "ayah": 93,
+        "surahName": "At-Tawbah",
+        "ref": "9:93"
+      },
+      "end": {
+        "surah": 11,
+        "ayah": 5,
+        "surahName": "Hud",
+        "ref": "11:5"
+      },
+      "ayahCount": 151,
+      "pageStart": 201,
+      "pageEnd": 221,
+      "surahs": [
+        9,
+        10,
+        11
+      ],
+      "readingMinutes": 71,
+      "url": {
+        "en": "https://qurangate.app/juz/11",
+        "ar": "https://qurangate.app/ar/juz/11"
+      }
+    },
+    {
+      "number": 12,
+      "nameAr": "وما من دابة",
+      "nameEn": null,
+      "start": {
+        "surah": 11,
+        "ayah": 6,
+        "surahName": "Hud",
+        "ref": "11:6"
+      },
+      "end": {
+        "surah": 12,
+        "ayah": 52,
+        "surahName": "Yusuf",
+        "ref": "12:52"
+      },
+      "ayahCount": 170,
+      "pageStart": 222,
+      "pageEnd": 241,
+      "surahs": [
+        11,
+        12
+      ],
+      "readingMinutes": 72,
+      "url": {
+        "en": "https://qurangate.app/juz/12",
+        "ar": "https://qurangate.app/ar/juz/12"
+      }
+    },
+    {
+      "number": 13,
+      "nameAr": "وما أبرئ",
+      "nameEn": null,
+      "start": {
+        "surah": 12,
+        "ayah": 53,
+        "surahName": "Yusuf",
+        "ref": "12:53"
+      },
+      "end": {
+        "surah": 14,
+        "ayah": 52,
+        "surahName": "Ibrahim",
+        "ref": "14:52"
+      },
+      "ayahCount": 154,
+      "pageStart": 242,
+      "pageEnd": 261,
+      "surahs": [
+        12,
+        13,
+        14
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/13",
+        "ar": "https://qurangate.app/ar/juz/13"
+      }
+    },
+    {
+      "number": 14,
+      "nameAr": "ربما",
+      "nameEn": null,
+      "start": {
+        "surah": 15,
+        "ayah": 1,
+        "surahName": "Al-Hijr",
+        "ref": "15:1"
+      },
+      "end": {
+        "surah": 16,
+        "ayah": 128,
+        "surahName": "An-Nahl",
+        "ref": "16:128"
+      },
+      "ayahCount": 227,
+      "pageStart": 262,
+      "pageEnd": 281,
+      "surahs": [
+        15,
+        16
+      ],
+      "readingMinutes": 66,
+      "url": {
+        "en": "https://qurangate.app/juz/14",
+        "ar": "https://qurangate.app/ar/juz/14"
+      }
+    },
+    {
+      "number": 15,
+      "nameAr": "سبحان الذي",
+      "nameEn": null,
+      "start": {
+        "surah": 17,
+        "ayah": 1,
+        "surahName": "Al-Isra",
+        "ref": "17:1"
+      },
+      "end": {
+        "surah": 18,
+        "ayah": 74,
+        "surahName": "Al-Kahf",
+        "ref": "18:74"
+      },
+      "ayahCount": 185,
+      "pageStart": 282,
+      "pageEnd": 301,
+      "surahs": [
+        17,
+        18
+      ],
+      "readingMinutes": 71,
+      "url": {
+        "en": "https://qurangate.app/juz/15",
+        "ar": "https://qurangate.app/ar/juz/15"
+      }
+    },
+    {
+      "number": 16,
+      "nameAr": "قال ألم",
+      "nameEn": null,
+      "start": {
+        "surah": 18,
+        "ayah": 75,
+        "surahName": "Al-Kahf",
+        "ref": "18:75"
+      },
+      "end": {
+        "surah": 20,
+        "ayah": 135,
+        "surahName": "Taha",
+        "ref": "20:135"
+      },
+      "ayahCount": 269,
+      "pageStart": 302,
+      "pageEnd": 321,
+      "surahs": [
+        18,
+        19,
+        20
+      ],
+      "readingMinutes": 72,
+      "url": {
+        "en": "https://qurangate.app/juz/16",
+        "ar": "https://qurangate.app/ar/juz/16"
+      }
+    },
+    {
+      "number": 17,
+      "nameAr": "اقترب للناس",
+      "nameEn": null,
+      "start": {
+        "surah": 21,
+        "ayah": 1,
+        "surahName": "Al-Anbiya",
+        "ref": "21:1"
+      },
+      "end": {
+        "surah": 22,
+        "ayah": 78,
+        "surahName": "Al-Hajj",
+        "ref": "22:78"
+      },
+      "ayahCount": 190,
+      "pageStart": 322,
+      "pageEnd": 341,
+      "surahs": [
+        21,
+        22
+      ],
+      "readingMinutes": 65,
+      "url": {
+        "en": "https://qurangate.app/juz/17",
+        "ar": "https://qurangate.app/ar/juz/17"
+      }
+    },
+    {
+      "number": 18,
+      "nameAr": "قد أفلح",
+      "nameEn": null,
+      "start": {
+        "surah": 23,
+        "ayah": 1,
+        "surahName": "Al-Muminun",
+        "ref": "23:1"
+      },
+      "end": {
+        "surah": 25,
+        "ayah": 20,
+        "surahName": "Al-Furqan",
+        "ref": "25:20"
+      },
+      "ayahCount": 202,
+      "pageStart": 342,
+      "pageEnd": 361,
+      "surahs": [
+        23,
+        24,
+        25
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/18",
+        "ar": "https://qurangate.app/ar/juz/18"
+      }
+    },
+    {
+      "number": 19,
+      "nameAr": "وقال الذين",
+      "nameEn": null,
+      "start": {
+        "surah": 25,
+        "ayah": 21,
+        "surahName": "Al-Furqan",
+        "ref": "25:21"
+      },
+      "end": {
+        "surah": 27,
+        "ayah": 55,
+        "surahName": "An-Naml",
+        "ref": "27:55"
+      },
+      "ayahCount": 339,
+      "pageStart": 362,
+      "pageEnd": 381,
+      "surahs": [
+        25,
+        26,
+        27
+      ],
+      "readingMinutes": 67,
+      "url": {
+        "en": "https://qurangate.app/juz/19",
+        "ar": "https://qurangate.app/ar/juz/19"
+      }
+    },
+    {
+      "number": 20,
+      "nameAr": "أمّن خلق",
+      "nameEn": null,
+      "start": {
+        "surah": 27,
+        "ayah": 56,
+        "surahName": "An-Naml",
+        "ref": "27:56"
+      },
+      "end": {
+        "surah": 29,
+        "ayah": 45,
+        "surahName": "Al-Ankabut",
+        "ref": "29:45"
+      },
+      "ayahCount": 171,
+      "pageStart": 382,
+      "pageEnd": 401,
+      "surahs": [
+        27,
+        28,
+        29
+      ],
+      "readingMinutes": 68,
+      "url": {
+        "en": "https://qurangate.app/juz/20",
+        "ar": "https://qurangate.app/ar/juz/20"
+      }
+    },
+    {
+      "number": 21,
+      "nameAr": "اتل ما أوحي",
+      "nameEn": null,
+      "start": {
+        "surah": 29,
+        "ayah": 46,
+        "surahName": "Al-Ankabut",
+        "ref": "29:46"
+      },
+      "end": {
+        "surah": 33,
+        "ayah": 30,
+        "surahName": "Al-Ahzab",
+        "ref": "33:30"
+      },
+      "ayahCount": 178,
+      "pageStart": 402,
+      "pageEnd": 421,
+      "surahs": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "readingMinutes": 69,
+      "url": {
+        "en": "https://qurangate.app/juz/21",
+        "ar": "https://qurangate.app/ar/juz/21"
+      }
+    },
+    {
+      "number": 22,
+      "nameAr": "ومن يقنت",
+      "nameEn": null,
+      "start": {
+        "surah": 33,
+        "ayah": 31,
+        "surahName": "Al-Ahzab",
+        "ref": "33:31"
+      },
+      "end": {
+        "surah": 36,
+        "ayah": 27,
+        "surahName": "Yaseen",
+        "ref": "36:27"
+      },
+      "ayahCount": 169,
+      "pageStart": 422,
+      "pageEnd": 441,
+      "surahs": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/22",
+        "ar": "https://qurangate.app/ar/juz/22"
+      }
+    },
+    {
+      "number": 23,
+      "nameAr": "وما لي",
+      "nameEn": null,
+      "start": {
+        "surah": 36,
+        "ayah": 28,
+        "surahName": "Yaseen",
+        "ref": "36:28"
+      },
+      "end": {
+        "surah": 39,
+        "ayah": 31,
+        "surahName": "Az-Zumar",
+        "ref": "39:31"
+      },
+      "ayahCount": 357,
+      "pageStart": 442,
+      "pageEnd": 461,
+      "surahs": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "readingMinutes": 69,
+      "url": {
+        "en": "https://qurangate.app/juz/23",
+        "ar": "https://qurangate.app/ar/juz/23"
+      }
+    },
+    {
+      "number": 24,
+      "nameAr": "فمن أظلم",
+      "nameEn": null,
+      "start": {
+        "surah": 39,
+        "ayah": 32,
+        "surahName": "Az-Zumar",
+        "ref": "39:32"
+      },
+      "end": {
+        "surah": 41,
+        "ayah": 46,
+        "surahName": "Fussilat",
+        "ref": "41:46"
+      },
+      "ayahCount": 175,
+      "pageStart": 462,
+      "pageEnd": 481,
+      "surahs": [
+        39,
+        40,
+        41
+      ],
+      "readingMinutes": 67,
+      "url": {
+        "en": "https://qurangate.app/juz/24",
+        "ar": "https://qurangate.app/ar/juz/24"
+      }
+    },
+    {
+      "number": 25,
+      "nameAr": "إليه يُرد",
+      "nameEn": null,
+      "start": {
+        "surah": 41,
+        "ayah": 47,
+        "surahName": "Fussilat",
+        "ref": "41:47"
+      },
+      "end": {
+        "surah": 45,
+        "ayah": 37,
+        "surahName": "Al-Jathiyah",
+        "ref": "45:37"
+      },
+      "ayahCount": 246,
+      "pageStart": 482,
+      "pageEnd": 502,
+      "surahs": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "readingMinutes": 71,
+      "url": {
+        "en": "https://qurangate.app/juz/25",
+        "ar": "https://qurangate.app/ar/juz/25"
+      }
+    },
+    {
+      "number": 26,
+      "nameAr": "حم",
+      "nameEn": null,
+      "start": {
+        "surah": 46,
+        "ayah": 1,
+        "surahName": "Al-Ahqaf",
+        "ref": "46:1"
+      },
+      "end": {
+        "surah": 51,
+        "ayah": 30,
+        "surahName": "Adh-Dhariyat",
+        "ref": "51:30"
+      },
+      "ayahCount": 195,
+      "pageStart": 502,
+      "pageEnd": 521,
+      "surahs": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "readingMinutes": 69,
+      "url": {
+        "en": "https://qurangate.app/juz/26",
+        "ar": "https://qurangate.app/ar/juz/26"
+      }
+    },
+    {
+      "number": 27,
+      "nameAr": "قال فما خطبكم",
+      "nameEn": null,
+      "start": {
+        "surah": 51,
+        "ayah": 31,
+        "surahName": "Adh-Dhariyat",
+        "ref": "51:31"
+      },
+      "end": {
+        "surah": 57,
+        "ayah": 29,
+        "surahName": "Al-Hadid",
+        "ref": "57:29"
+      },
+      "ayahCount": 399,
+      "pageStart": 522,
+      "pageEnd": 541,
+      "surahs": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "readingMinutes": 65,
+      "url": {
+        "en": "https://qurangate.app/juz/27",
+        "ar": "https://qurangate.app/ar/juz/27"
+      }
+    },
+    {
+      "number": 28,
+      "nameAr": "قد سمع",
+      "nameEn": "Qad Sami'a",
+      "start": {
+        "surah": 58,
+        "ayah": 1,
+        "surahName": "Al-Mujadila",
+        "ref": "58:1"
+      },
+      "end": {
+        "surah": 66,
+        "ayah": 12,
+        "surahName": "At-Tahrim",
+        "ref": "66:12"
+      },
+      "ayahCount": 137,
+      "pageStart": 542,
+      "pageEnd": 561,
+      "surahs": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "readingMinutes": 70,
+      "url": {
+        "en": "https://qurangate.app/juz/28",
+        "ar": "https://qurangate.app/ar/juz/28"
+      }
+    },
+    {
+      "number": 29,
+      "nameAr": "تبارك",
+      "nameEn": "Tabarak",
+      "start": {
+        "surah": 67,
+        "ayah": 1,
+        "surahName": "Al-Mulk",
+        "ref": "67:1"
+      },
+      "end": {
+        "surah": 77,
+        "ayah": 50,
+        "surahName": "Al-Mursalat",
+        "ref": "77:50"
+      },
+      "ayahCount": 431,
+      "pageStart": 562,
+      "pageEnd": 581,
+      "surahs": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "readingMinutes": 68,
+      "url": {
+        "en": "https://qurangate.app/juz/29",
+        "ar": "https://qurangate.app/ar/juz/29"
+      }
+    },
+    {
+      "number": 30,
+      "nameAr": "عمّ",
+      "nameEn": "Juz Amma",
+      "start": {
+        "surah": 78,
+        "ayah": 1,
+        "surahName": "An-Naba",
+        "ref": "78:1"
+      },
+      "end": {
+        "surah": 114,
+        "ayah": 6,
+        "surahName": "An-Nas",
+        "ref": "114:6"
+      },
+      "ayahCount": 564,
+      "pageStart": 582,
+      "pageEnd": 604,
+      "surahs": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "readingMinutes": 58,
+      "url": {
+        "en": "https://qurangate.app/juz/30",
+        "ar": "https://qurangate.app/ar/juz/30"
+      }
+    }
+  ]
+}

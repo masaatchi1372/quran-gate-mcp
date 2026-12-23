@@ -12,6 +12,24 @@ until you have read a few verses of the Quran.
 
 It runs locally over stdio, needs no API key and makes no network calls.
 
+## Use the data (no install)
+
+The five JSON files in [`data/`](data/) are free to use in your app, site or research,
+including commercially, under [CC BY 4.0](DATA-LICENSE.md). Fetch them straight from GitHub:
+
+```js
+const res = await fetch("https://raw.githubusercontent.com/masaatchi1372/quran-gate-mcp/main/data/surahs.json");
+const { surahs } = await res.json();
+const mulk = surahs.find((s) => s.slug === "al-mulk");
+console.log(mulk.nameAr, mulk.ayahCount, mulk.pageStart); // الملك 30 562
+```
+
+Credit line: `Data: Quran Gate (https://qurangate.app), CC BY 4.0`. File list and details:
+[Open dataset](#open-dataset) below, or [qurangate.app/developers](https://qurangate.app/developers).
+
+بالعربية: ملفات JSON مجانية عن السور والأجزاء وجداول الختمة ومواعيد رمضان والأدعية بمصادرها، برخصة
+CC BY 4.0. الشرح وأمثلة الاستخدام في [qurangate.app/ar/developers](https://qurangate.app/ar/developers).
+
 ## Tools
 
 | Tool | What it does | Example prompt |
